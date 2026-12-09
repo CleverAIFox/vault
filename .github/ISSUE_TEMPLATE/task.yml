@@ -1,0 +1,22 @@
+name: 작업
+description: 볼트에 쓰거나 정리할 일
+labels: [task]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇을
+      description: 만들거나 고칠 노트
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 근거
+      description: 포트폴리오 쪽 번호, 커밋, 링크

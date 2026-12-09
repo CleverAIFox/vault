@@ -1,6 +1,17 @@
 # vault
 
-빅테크 문서를 SWEBOK v4 체계로 정리하는 개인 소프트웨어 공학 지식 베이스. 지금은 골격만 있고, 작성 파이프라인을 다시 설계하는 중이다.
+프로젝트를 시작할 때마다 처음부터 다시 배우지 않도록 원칙·결정·교훈·템플릿의 원본을 모아 두는 개인 소프트웨어 공학 지식 베이스. 주제 분류는 SWEBOK v4 영역을 쓴다. Obsidian 볼트로 열어 쓴다.
+
+## 쓰는 법
+
+```sh
+just setup                      # 클론 직후 한 번: 훅 설치
+just ship "docs: 무엇을 했나"   # 브랜치 → PR → CI 통과 시 자동 병합
+just sync                       # 병합 뒤 main 최신화
+just update                     # 훅·액션 버전 최신화
+```
+
+main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 저장소 설정은 `.github/ruleset.json`과 `scripts/github-settings.sh`에 코드로 남긴다.
 
 ## 구조
 
