@@ -10,7 +10,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v5
       # 훅과 같은 검사를 다시 돌린다. 브랜치 검사는 main에서 실패하므로,
       # 비밀값은 GitHub push protection이 서버에서 막으므로 여기서는 뺀다.
