@@ -3,28 +3,19 @@ type: area
 created: {{date:YYYY-MM-DD}}
 area: []
 tags: [swebok]
-source:
+source: "[[SWEBOK v4.0a]]"
 publish: false
 ---
 # {{title}}
 
-> 한 줄 정의(SWEBOK v4 기준):
+> 한 줄 정의(SWEBOK v4.0a 기준):
+
+- 원래 이름:
 
 ## 이 영역이 다루는 주제
 
-## 빅테크별 관점
-| 회사 | 관점 | 자료 |
-| --- | --- | --- |
-| 아마존 |  | [[ ]] |
-| 구글 |  | [[ ]] |
-| 마이크로소프트 |  | [[ ]] |
-| 메타 |  | [[ ]] |
-| 애플 |  | [[ ]] |
-| 엔비디아 |  | [[ ]] |
-| 테슬라 |  | [[ ]] |
-| 넷플릭스(보충) |  | [[ ]] |
-
 ## 이 영역의 노트
+
 ```base
 filters:
   and:
