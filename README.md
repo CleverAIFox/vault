@@ -2,7 +2,7 @@
 
 프로젝트를 시작할 때마다 처음부터 다시 배우지 않도록 원칙·결정·교훈·템플릿의 원본을 모아 두는 개인 소프트웨어 공학 지식 베이스.
 
-주제 분류는 SWEBOK v4 영역을 쓴다. Obsidian 볼트로 열어 쓴다.
+주제 분류는 SWEBOK v4.0a 영역을 쓴다. Obsidian 볼트로 열어 쓴다.
 
 ## 설치
 
@@ -38,7 +38,7 @@ main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 
 | 90-templates | — | 템플릿 |
 | private | — | 공개 안 함(git 제외) |
 
-## area 값(SWEBOK v4)
+## area 값(SWEBOK v4.0a)
 
 requirements · architecture · design · construction · testing · operations · maintenance · configuration · management · process · methods · quality · security · practice · economics · computing · math · engineering
 
