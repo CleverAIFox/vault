@@ -3,9 +3,9 @@ type: decision
 created: {{date:YYYY-MM-DD}}
 area: []
 tags: []
-source:
-publish: false
-status: 제안됨
+status: proposed
+derives_from: []
+supersedes: []
 ---
 # {{title}}
 

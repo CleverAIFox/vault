@@ -3,8 +3,7 @@ type: concept
 created: {{date:YYYY-MM-DD}}
 area: []
 tags: []
-source:
-publish: false
+derives_from: []
 ---
 # {{title}}
 

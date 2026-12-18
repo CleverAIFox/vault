@@ -2,9 +2,8 @@
 type: area
 created: {{date:YYYY-MM-DD}}
 area: []
-tags: [swebok]
-source: "[[SWEBOK v4.0a]]"
-publish: false
+tags: []
+derives_from: ["[[SWEBOK v4.0a]]"]
 ---
 # {{title}}
 

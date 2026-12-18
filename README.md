@@ -26,17 +26,19 @@ main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 
 
 ## 구조
 
-| 폴더 | 노트 종류(type) | 내용 |
+| 폴더 | 노트 유형(type) | 내용 |
 | --- | --- | --- |
 | 10-areas | area | SWEBOK 영역 허브 |
-| 20-concepts | concept | 개념 |
-| 30-decisions | decision | 결정(ADR) |
-| 40-incidents | incident | 장애·회고(COE) |
-| 50-sources | source | 자료 요약 |
-| 60-journal | journal | 일지 |
+| 20-principles | principle | 원칙 |
+| 30-concepts | concept | 개념 |
+| 40-decisions | decision | 결정, 다른 저장소 ADR 색인 |
+| 50-incidents | incident | 사고와 교훈 |
+| 60-sources | source | 판단에 쓴 자료 |
 | 70-projects | project | 프로젝트 허브 |
-| 90-templates | — | 템플릿 |
+| 90-templates | — | 노트 템플릿 |
 | private | — | 공개 안 함(git 제외) |
+
+시작점은 [00-map](00-map.md), 노트 규칙은 [00-schema](00-schema.md)와 [schema.yaml](schema.yaml)이다.
 
 ## area 값(SWEBOK v4.0a)
 
@@ -45,7 +47,7 @@ requirements · architecture · design · construction · testing · operations 
 ## 기여
 
 1. 노트 하나에 개념 하나. 같은 내용은 복사하지 않고 링크한다.
-2. 새 노트는 90-templates의 템플릿으로 만들고 머리 정보를 채운다.
+2. 새 노트는 90-templates의 템플릿으로 만들고 머리 정보를 [00-schema](00-schema.md)대로 채운다.
 3. 맨 위에 한 줄 요약. 줄글보다 짧은 목록.
 4. 비밀값은 적지 않는다. 공개하면 안 되는 메모는 private/에.
 5. 커밋은 `<종류>(<범위>): <요약>` (docs · chore · ci · build).

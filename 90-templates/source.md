@@ -3,8 +3,10 @@ type: source
 created: {{date:YYYY-MM-DD}}
 area: []
 tags: []
-source:
-publish: false
+url:
+claim:
+checked: {{date:YYYY-MM-DD}}
+archive:
 ---
 # {{title}}
 
@@ -12,8 +14,7 @@ publish: false
 
 ## 출처
 - 저자·기관:
-- 날짜:
-- 링크:
+- 발행일:
 
 ## 핵심 세 줄
 1.
