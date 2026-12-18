@@ -18,11 +18,11 @@ just setup
 
 | 명령 | 하는 일 |
 | --- | --- |
+| `just check` | 커밋 전 검사 전체 실행 |
 | `just ship "docs: 무엇을 했나"` | 브랜치 생성 → 커밋 → PR → CI 통과 시 자동 병합 |
-| `just sync` | 병합 뒤 main 최신화 |
-| `just update` | 훅·액션 버전 최신화 |
+| `just sync` | 병합 뒤 main 최신화, 지워진 브랜치 정리 |
 
-main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 저장소 설정은 `.github/ruleset.json`과 `scripts/github-settings.sh`에 코드로 남긴다.
+main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 저장소 설정, 훅, CI는 [aind](https://github.com/CleverAIFox/aind) 템플릿에서 오고 `uvx copier update`(또는 Renovate PR)로 갱신된다.
 
 ## 구조
 

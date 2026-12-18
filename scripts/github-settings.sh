@@ -4,19 +4,32 @@ set -euo pipefail
 
 # 병합 방식: 스쿼시만, PR 제목이 커밋 제목, 자동 병합 허용, 병합 후 브랜치 삭제
 gh repo edit \
+  --description "원칙·결정·교훈을 모은 개인 소프트웨어 공학 지식 베이스" \
   --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false \
   --enable-auto-merge --delete-branch-on-merge --enable-wiki=false
 gh api -X PATCH 'repos/{owner}/{repo}' \
   -f squash_merge_commit_title=PR_TITLE -f squash_merge_commit_message=PR_BODY >/dev/null
 
-# 비밀값 스캔과 푸시 차단(공개 저장소 무료)
+# 보안: 비밀값 스캔과 푸시 차단, 취약점 알림, 비공개 취약점 신고
 gh api -X PATCH 'repos/{owner}/{repo}' \
   -f 'security_and_analysis[secret_scanning][status]=enabled' \
   -f 'security_and_analysis[secret_scanning_push_protection][status]=enabled' >/dev/null
+gh api -X PUT 'repos/{owner}/{repo}/vulnerability-alerts' >/dev/null
+gh api -X PUT 'repos/{owner}/{repo}/private-vulnerability-reporting' >/dev/null
 
 # 라벨
-gh label create task --color 0E8A16 --description "볼트 작업" --force
-gh label create escaped-defect --color B60205 --description "새어 나간 결함" --force
+gh label create task --color 0E8A16 --description "작업" --force
+gh label create escaped-defect --color B60205 --description "검사를 빠져나간 결함" --force
+gh label create dependencies --color 0366D6 --description "의존성 갱신" --force
+
+# Renovate 앱에 이 저장소 등록. gh 로그인 토큰으로 안 되면 수동 추가 안내를 띄운다.
+iid=$(gh api /user/installations --jq '.installations[] | select(.app_slug=="renovate") | .id' 2>/dev/null || true)
+rid=$(gh api 'repos/{owner}/{repo}' --jq .id)
+if [[ -n "$iid" ]] && gh api -X PUT "/user/installations/$iid/repositories/$rid" >/dev/null 2>&1; then
+  echo "Renovate 등록 완료"
+else
+  echo "Renovate 자동 등록 실패: GitHub 설정 → Applications → Renovate → Configure에서 이 저장소를 추가하세요."
+fi
 
 # main 룰셋(이미 있으면 갱신)
 id=$(gh api 'repos/{owner}/{repo}/rulesets' --jq '.[] | select(.name=="main") | .id')
