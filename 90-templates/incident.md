@@ -3,8 +3,10 @@ type: incident
 created: {{date:YYYY-MM-DD}}
 area: []
 tags: []
-source:
-publish: false
+detected_by: human
+project: []
+prevented_by: []
+derives_from: []
 ---
 # {{title}}
 
