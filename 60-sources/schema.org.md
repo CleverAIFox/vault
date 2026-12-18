@@ -13,7 +13,6 @@ checked: 2026-12-19
 
 ## 출처
 - 저자·기관: Google, Microsoft, Yahoo, Yandex 공동 창립. 지금은 W3C 커뮤니티 그룹에서 논의
-- 발행일: 확인 필요
 
 ## 핵심 세 줄
 1. `CreativeWork` 유형에 `isBasedOn`(무엇에서 파생됐나), `creativeWorkStatus`(생애 주기 단계), `keywords`, `about`, `isPartOf`, `dateCreated` 같은 속성이 있다.
