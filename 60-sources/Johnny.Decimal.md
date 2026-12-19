@@ -2,6 +2,7 @@
 type: source
 created: 2026-12-19
 area: []
+domain: []
 tags: []
 url: https://johnnydecimal.com/documentation/the-numbers/
 claim: 폴더 영역은 00-09부터 90-99까지 10 단위로 최대 10개 둔다. 볼트 폴더 번호 규칙의 근거다.

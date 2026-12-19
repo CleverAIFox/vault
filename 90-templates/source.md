@@ -2,6 +2,7 @@
 type: source
 created: {{date:YYYY-MM-DD}}
 area: []
+domain: []
 tags: []
 url:
 claim:

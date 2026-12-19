@@ -2,6 +2,7 @@
 type: principle
 created: {{date:YYYY-MM-DD}}
 area: []
+domain: []
 tags: []
 derives_from: []
 enforced_by: []
