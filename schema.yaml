@@ -1,6 +1,6 @@
 # 볼트 노트 스키마(기계용). 사람용 설명은 00-schema.md.
 # 바꿀 때는 00-schema.md의 "스키마 변경 절차"를 따른다.
-version: 1
+version: 2
 
 # 검사 대상 폴더. 00-* 파일과 90-templates는 검사하지 않는다.
 scope:
@@ -32,6 +32,10 @@ vocabularies:
     - computing
     - math
     - engineering
+  # 문제 영역. SWEBOK 영역(area)과 다른 축이다.
+  domain:
+    - law
+    - llm
   tags:
     - company/amazon
     - company/google
@@ -48,6 +52,7 @@ fields:
   type: {kind: enum, values: [area, principle, concept, decision, incident, source, project]}
   created: {kind: date}
   area: {kind: list, vocabulary: area}
+  domain: {kind: list, vocabulary: domain}
   tags: {kind: list, vocabulary: tags}
   derives_from: {kind: links}
   enforced_by: {kind: links}
@@ -64,7 +69,7 @@ fields:
   started: {kind: date}
 
 # 모든 노트에 있어야 하는 필드
-common: [type, created, area, tags]
+common: [type, created, area, domain, tags]
 
 # 유형별 폴더와 필드. 여기 없는 필드는 쓰지 않는다.
 types:

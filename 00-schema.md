@@ -1,6 +1,6 @@
-# 노트 스키마 v1
+# 노트 스키마 v2
 
-볼트 노트의 유형, 필드, 관계, 어휘 규칙이다. 기계용 원본은 [schema.yaml](schema.yaml)이고, 이 문서는 그 설명이다. 둘이 다르면 `schema.yaml`이 맞다. 결정의 이유는 [[볼트 온톨로지 v1]].
+볼트 노트의 유형, 필드, 관계, 어휘 규칙이다. 기계용 원본은 [schema.yaml](schema.yaml)이고, 이 문서는 그 설명이다. 둘이 다르면 `schema.yaml`이 맞다. 결정의 이유는 [[볼트 온톨로지 v1]], [[도메인 축 추가]].
 
 ## 노트 입장 기준
 
@@ -24,7 +24,7 @@
 
 ## 필드
 
-**모든 노트:** `type`, `created`(YYYY-MM-DD), `area`(아래 목록), `tags`(아래 목록)
+**모든 노트:** `type`, `created`(YYYY-MM-DD), `area`(아래 목록), `domain`(아래 목록), `tags`(아래 목록). 해당 값이 없으면 빈 목록 `[]`을 쓴다.
 
 | 유형 | 필수 | 선택 |
 | --- | --- | --- |
@@ -61,7 +61,8 @@
 
 닫힌 목록만 쓴다. 목록에 없는 값이 필요하면 스키마 변경 절차를 거친다.
 
-- **area:** README의 "area 값" 18개
+- **area:** README의 "area 값" 18개. 공학 지식 축(SWEBOK)
+- **domain:** law · llm. 문제 영역 축. 마아트가 없어져도 참인 범용 지식만 둔다
 - **tags:** company/amazon · company/google · company/microsoft · company/meta · company/apple · company/nvidia · company/tesla · company/netflix
 
 ## schema.org 대응
@@ -73,6 +74,7 @@
 | type | @type |
 | created | dateCreated |
 | area | about |
+| domain | about |
 | tags | keywords |
 | status | creativeWorkStatus |
 | derives_from | isBasedOn |

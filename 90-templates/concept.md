@@ -2,6 +2,7 @@
 type: concept
 created: {{date:YYYY-MM-DD}}
 area: []
+domain: []
 tags: []
 derives_from: []
 ---

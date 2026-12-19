@@ -2,6 +2,7 @@
 type: source
 created: 2026-12-19
 area: []
+domain: []
 tags: [company/google, company/microsoft]
 url: https://schema.org/docs/about.html
 claim: 구글·마이크로소프트·야후·얀덱스가 함께 만든 웹 공통 어휘다. 볼트 필드 이름을 대응시키는 기준이다.

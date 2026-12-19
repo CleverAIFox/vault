@@ -2,6 +2,7 @@
 type: source
 created: 2026-12-09
 area: []
+domain: []
 tags: []
 url: https://www.computer.org/education/bodies-of-knowledge/software-engineering/v4
 claim: 소프트웨어 공학에서 일반적으로 받아들여진 지식의 범위를 18개 영역으로 정의한다. 볼트 area 값의 근거다.
