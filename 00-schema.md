@@ -83,7 +83,7 @@
 | 필드 | 표준 대응 | 뜻 |
 | --- | --- | --- |
 | dc_type | dcterms:type ([[DCMI Type]]) | 자료 종류. Collection · Dataset · Event · Image · InteractiveResource · MovingImage · PhysicalObject · Service · Software · Sound · StillImage · Text |
-| access | — | public(누구나 무료로 읽음) · restricted(구독·구매·로그인 필요) |
+| access | — | **원본 자료**에 접근할 수 있는 조건. 노트의 공개 여부가 아니다(노트는 저장소와 함께 모두 공개다). public: 원본을 누구나 무료로 읽을 수 있다 · restricted: 원본을 읽으려면 구독·구매·로그인이 필요하다 |
 | basis | — | claim · definition(위 표) |
 | url | dcterms:identifier | 자료 주소. 판본이 따로 있으면 최신판 주소 |
 | creator | dcterms:creator | 저자·기관. 글 목록 |
