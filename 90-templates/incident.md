@@ -2,7 +2,7 @@
 type: incident
 created: {{date:YYYY-MM-DD}}
 area: []
-domain: []
+subject: []
 tags: []
 detected_by: human
 project: []

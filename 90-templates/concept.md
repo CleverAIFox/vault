@@ -2,8 +2,17 @@
 type: concept
 created: {{date:YYYY-MM-DD}}
 area: []
-domain: []
+subject: []
 tags: []
+alt_labels: []
+en_label:
+definition:
+scope_note:
+broader_generic: []
+broader_partitive: []
+broader_instantial: []
+related: []
+prerequisites: []
 derives_from: []
 ---
 # {{title}}

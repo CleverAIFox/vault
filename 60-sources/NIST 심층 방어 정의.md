@@ -2,8 +2,11 @@
 type: source
 created: 2026-12-19
 area: [security]
-domain: []
+subject: []
 tags: []
+dc_type: Text
+access: public
+basis: definition
 url: https://csrc.nist.gov/glossary/term/defense_in_depth
 claim: NIST 용어집은 심층 방어를 사람·기술·운영을 통합해 조직의 여러 층에 다양한 장벽을 세우는 정보보안 전략으로 정의한다.
 checked: 2026-12-19

@@ -2,9 +2,14 @@
 type: source
 created: {{date:YYYY-MM-DD}}
 area: []
-domain: []
+subject: []
 tags: []
+dc_type: Text
+access: public
+basis: claim
 url:
+creator: []
+part_of: []
 claim:
 checked: {{date:YYYY-MM-DD}}
 archive:

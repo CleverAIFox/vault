@@ -1,6 +1,6 @@
 # 볼트 노트 스키마(기계용). 사람용 설명은 00-schema.md.
 # 바꿀 때는 00-schema.md의 "스키마 변경 절차"를 따른다.
-version: 2
+version: 3
 
 # 검사 대상 폴더. 00-* 파일과 90-templates는 검사하지 않는다.
 scope:
@@ -32,10 +32,22 @@ vocabularies:
     - computing
     - math
     - engineering
-  # 문제 영역. SWEBOK 영역(area)과 다른 축이다.
-  domain:
-    - law
-    - llm
+  # 주제축. ACM CCS 2012 최상위 13개(ccs/)와 CCS로 나누기 어려운 지역 값(local/).
+  subject:
+    - ccs/general-and-reference
+    - ccs/hardware
+    - ccs/computer-systems-organization
+    - ccs/networks
+    - ccs/software-and-its-engineering
+    - ccs/theory-of-computation
+    - ccs/mathematics-of-computing
+    - ccs/information-systems
+    - ccs/security-and-privacy
+    - ccs/human-centered-computing
+    - ccs/computing-methodologies
+    - ccs/applied-computing
+    - ccs/social-and-professional-topics
+    - local/law
   tags:
     - company/amazon
     - company/google
@@ -47,20 +59,38 @@ vocabularies:
     - company/netflix
 
 # 필드 종류: enum(값 목록), date(YYYY-MM-DD), list(어휘 목록 안의 값),
-# links(위키링크 "[[노트]]" 또는 https 주소 목록), url, text
+# links(위키링크 "[[노트]]" 또는 https 주소 목록. target_types가 있으면 그 유형의 노트만),
+# url, text(글 하나), texts(글 목록)
 fields:
   type: {kind: enum, values: [area, principle, concept, decision, incident, source, project]}
   created: {kind: date}
   area: {kind: list, vocabulary: area}
-  domain: {kind: list, vocabulary: domain}
+  subject: {kind: list, vocabulary: subject}
   tags: {kind: list, vocabulary: tags}
+  # 개념(SKOS). 대표 이름은 노트 이름이다.
+  alt_labels: {kind: texts}
+  en_label: {kind: text}
+  definition: {kind: text}
+  scope_note: {kind: text}
+  broader_generic: {kind: links, target_types: [concept]}
+  broader_partitive: {kind: links, target_types: [concept]}
+  broader_instantial: {kind: links, target_types: [concept]}
+  related: {kind: links, target_types: [concept]}
+  prerequisites: {kind: links, target_types: [concept]}
+  # 관계
   derives_from: {kind: links}
   enforced_by: {kind: links}
-  supersedes: {kind: links}
-  project: {kind: links}
+  supersedes: {kind: links, target_types: [decision]}
+  project: {kind: links, target_types: [project]}
   prevented_by: {kind: links}
   status: {kind: enum}
   detected_by: {kind: enum, values: [hook, ci, review, human]}
+  # 자료
+  dc_type: {kind: enum, values: [Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text]}
+  access: {kind: enum, values: [public, restricted]}
+  basis: {kind: enum, values: [claim, definition]}
+  creator: {kind: texts}
+  part_of: {kind: links, target_types: [source]}
   url: {kind: url}
   claim: {kind: text}
   checked: {kind: date}
@@ -69,7 +99,13 @@ fields:
   started: {kind: date}
 
 # 모든 노트에 있어야 하는 필드
-common: [type, created, area, domain, tags]
+common: [type, created, area, subject, tags]
+
+# 노트 이름과 함께 겹치면 안 되는 이름 필드
+unique_labels: [alt_labels]
+
+# 순환하면 안 되는 위계 필드. 세 종류를 한 그래프로 본다.
+acyclic: [broader_generic, broader_partitive, broader_instantial]
 
 # 유형별 폴더와 필드. 여기 없는 필드는 쓰지 않는다.
 types:
@@ -81,20 +117,26 @@ types:
     optional: [derives_from, enforced_by]
   concept:
     folder: 30-concepts
-    optional: [derives_from]
+    optional: [alt_labels, en_label, definition, scope_note, broader_generic, broader_partitive, broader_instantial, related, prerequisites, derives_from]
   decision:
     folder: 40-decisions
-    required: [status]
-    optional: [derives_from, supersedes]
+    required: [status, derives_from]
+    optional: [supersedes]
     status: [proposed, accepted, rejected, deprecated, superseded]
+    # 결정은 주장 근거 자료를 하나 이상 딛는다.
+    require_link_where:
+      derives_from: {type: source, basis: claim}
   incident:
     folder: 50-incidents
     required: [detected_by]
     optional: [project, prevented_by, derives_from]
   source:
     folder: 60-sources
-    required: [url, claim, checked]
-    optional: [archive]
+    required: [dc_type, access, basis, url, claim]
+    optional: [creator, part_of, checked, archive]
+    # 주장 근거는 최신본을 확인한 날짜가 있어야 한다.
+    required_if:
+      checked: {basis: claim}
   project:
     folder: 70-projects
     required: [repo, started, status]
