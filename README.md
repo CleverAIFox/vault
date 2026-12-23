@@ -52,7 +52,7 @@ requirements · architecture · design · construction · testing · operations 
 4. 비밀값은 적지 않는다. 공개하면 안 되는 메모는 private/에.
 5. 커밋은 `<종류>(<범위>): <요약>` (docs · chore · ci · build).
 
-에이전트용 지침은 [AGENTS.md](AGENTS.md)에 있다.
+에이전트용 지침은 [AGENTS.md](AGENTS.md)(공통 규칙)와 [PROJECT.md](PROJECT.md)(vault 맥락)에 있다.
 
 ## 라이선스
 
