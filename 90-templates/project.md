@@ -2,7 +2,7 @@
 type: project
 created: {{date:YYYY-MM-DD}}
 area: []
-domain: []
+subject: []
 tags: []
 repo: https://github.com/CleverAIFox/
 started: {{date:YYYY-MM-DD}}

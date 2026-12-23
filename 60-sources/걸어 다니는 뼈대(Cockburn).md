@@ -2,8 +2,11 @@
 type: source
 created: 2026-12-19
 area: [construction]
-domain: []
+subject: []
 tags: []
+dc_type: Text
+access: public
+basis: claim
 url: https://www.oreilly.com/library/view/97-things-every/9780596800611/ch60.html
 claim: 앨리스터 코오번이 이름 붙인 방법으로, 시스템의 주요 구성 요소를 처음부터 끝까지 잇는 최소 구현을 먼저 만들고 그것을 키워 간다.
 checked: 2026-12-19

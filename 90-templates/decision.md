@@ -2,7 +2,7 @@
 type: decision
 created: {{date:YYYY-MM-DD}}
 area: []
-domain: []
+subject: []
 tags: []
 status: proposed
 derives_from: []
