@@ -36,7 +36,6 @@ main에는 직접 푸시할 수 없다. 모든 변경은 PR과 CI를 거친다. 
 | 60-sources | source | 판단에 쓴 자료 |
 | 70-projects | project | 프로젝트 허브 |
 | 90-templates | — | 노트 템플릿 |
-| private | — | 공개 안 함(git 제외) |
 
 시작점은 [00-map](00-map.md), 노트 규칙은 [00-schema](00-schema.md)와 [schema.yaml](schema.yaml)이다.
 
@@ -49,7 +48,7 @@ requirements · architecture · design · construction · testing · operations 
 1. 노트 하나에 개념 하나. 같은 내용은 복사하지 않고 링크한다.
 2. 새 노트는 90-templates의 템플릿으로 만들고 머리 정보를 [00-schema](00-schema.md)대로 채운다.
 3. 맨 위에 한 줄 요약. 줄글보다 짧은 목록.
-4. 비밀값은 적지 않는다. 공개하면 안 되는 메모는 private/에.
+4. 비밀값은 적지 않는다.
 5. 커밋은 `<종류>(<범위>): <요약>` (docs · chore · ci · build).
 
 에이전트용 지침은 [AGENTS.md](AGENTS.md)(공통 규칙)와 [PROJECT.md](PROJECT.md)(vault 맥락)에 있다.

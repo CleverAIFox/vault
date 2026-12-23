@@ -87,6 +87,7 @@ fields:
   detected_by: {kind: enum, values: [hook, ci, review, human]}
   # 자료
   dc_type: {kind: enum, values: [Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text]}
+  # 원본 자료의 접근성(노트의 공개 여부가 아님)
   access: {kind: enum, values: [public, restricted]}
   basis: {kind: enum, values: [claim, definition]}
   creator: {kind: texts}
