@@ -20,14 +20,32 @@ GitHub 저장소(기본: `CleverAIFox/vault`의 `main`)를 Obsidian 보관함으
 
 Obsidian 1.11.4 이상이 필요하다(비밀 저장소 API).
 
-## 토큰(선택)
+## 토큰(권장)
 
-토큰 없이도 공개 저장소를 읽는다. 비인증 API 한도는 시간당 60회이고 동기화 한 번에 많아야 2회 쓴다. 파일 본문은 `raw.githubusercontent.com`에서 받는다.
+토큰을 넣기를 권한다. 토큰 없이도 공개 저장소를 읽지만, 토큰 없는 API 요청은 같은 IP 주소에서 시간당 60회로 묶인다(GitHub 문서 "Rate limits for the REST API"). 동기화 한 번에 API를 많아야 2회 쓰니 혼자서는 넉넉하지만, 같은 공유기를 쓰는 다른 기기·프로그램과 한도를 나눈다. 토큰을 쓰면 시간당 5,000회다. 파일 본문은 `raw.githubusercontent.com`에서 받고 토큰을 보내지 않는다.
 
-토큰을 쓰려면:
-- GitHub에서 fine-grained 토큰을 만든다. 저장소 접근은 공개 저장소 읽기 전용, 만료는 1년이다.
-- 플러그인 설정의 "GitHub 토큰"에 넣는다. 토큰은 Obsidian의 비밀 저장소(`app.secretStorage`)에만 저장되고, 플러그인 설정 파일(`data.json`)이나 보관함 파일에는 쓰이지 않는다. 토큰은 `api.github.com` 요청에만 붙는다.
-- 토큰이 만료되거나 거부되면(401, 403 Bad credentials) 토큰 없이 다시 읽고 알림을 띄운다.
+### 만드는 순서(fine-grained, 공개 저장소 읽기 전용, 만료 1년)
+
+GitHub 문서 "Managing your personal access tokens"(2026-12-25 확인)의 화면 이름을 따른다.
+
+1. GitHub 오른쪽 위 프로필 사진 → **Settings**
+2. 왼쪽 메뉴 **Developer settings** → **Personal access tokens** → **Fine-grained tokens**
+3. **Generate new token**
+4. **Token name**: `vault-readonly-sync`(기기 이름을 붙여도 된다)
+5. **Expiration**: 1년 뒤 날짜(**Custom**에서 고르거나 366일 이하 기간)
+6. **Description**(선택): `Obsidian 읽기 전용 동기화`
+7. **Resource owner**: 자기 계정
+8. **Repository access**: **Public repositories**(공개 저장소 읽기 전용). 이 항목 이름은 문서에 없어 화면에서 확인한다(「확인 필요」). 문서는 "토큰은 늘 모든 공개 저장소의 읽기 전용 권한을 가진다"고 적는다.
+9. **Permissions**: 아무것도 더하지 않는다
+10. **Generate token** → 나온 토큰을 복사한다.
+
+같은 설정을 미리 채운 주소(문서의 URL 매개변수 기능): `https://github.com/settings/personal-access-tokens/new?name=vault-readonly-sync&description=Obsidian+readonly+sync&expires_in=365`
+
+### 넣기와 만료
+
+- Obsidian 설정 → 커뮤니티 플러그인 → Vault Readonly Sync → **GitHub 토큰**에 붙여 넣는다. 토큰은 Obsidian의 비밀 저장소(`app.secretStorage`)에만 저장되고, 플러그인 설정 파일(`data.json`)이나 보관함 파일에는 쓰이지 않는다. 토큰은 `api.github.com` 요청에만 붙는다.
+- 기기마다 따로 넣는다. 비밀 저장소는 기기 밖으로 동기화되지 않는다고 가정하고 쓴다(Obsidian 문서에서 확인하지 못함, 「확인 필요」).
+- 토큰이 없거나, 만료되거나 거부되면(401, 403 Bad credentials) 토큰 없이 읽는다. 거부되면 알림을 띄운다. 만료 전에 새 토큰을 만들어 바꿔 넣는다.
 
 ## 개발
 
@@ -37,7 +55,7 @@ npm ci
 npm run check   # 형식 검사, 시험, 빌드
 ```
 
-빌드 결과 `main.js`는 커밋하지 않는다. 릴리스: `manifest.json`과 `package.json`의 `version`을 올리고 병합한 뒤 같은 이름의 태그(예: `0.1.0`)를 푸시하면 워크플로가 릴리스를 만든다.
+빌드 결과 `main.js`는 커밋하지 않는다. 릴리스: `manifest.json`과 `package.json`의 `version`을 올려 병합한 뒤, 저장소 맨 위에서 `just release-sync`를 실행한다. 레시피가 검사하고 같은 이름의 태그(예: `0.1.0`)를 만들어 올리면, 워크플로가 릴리스를 만들고 레시피가 `main.js`와 `manifest.json`이 붙었는지 확인한다. 태그를 손으로 푸시하지 않는다.
 
 ## 라이선스
 
