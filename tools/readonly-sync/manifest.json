@@ -1,0 +1,10 @@
+{
+  "id": "vault-readonly-sync",
+  "name": "Vault Readonly Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Pull-only sync of a public GitHub repository into this vault. Never writes to GitHub.",
+  "author": "CleverAIFox",
+  "authorUrl": "https://github.com/CleverAIFox",
+  "isDesktopOnly": false
+}
