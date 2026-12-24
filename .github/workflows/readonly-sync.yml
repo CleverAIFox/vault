@@ -1,0 +1,25 @@
+# tools/readonly-sync(Obsidian 읽기 전용 동기화 플러그인)의 형식 검사, 시험, 빌드.
+name: readonly-sync
+on:
+  pull_request:
+    paths: [tools/readonly-sync/**, .github/workflows/readonly-sync*.yml]
+  push:
+    branches: [main]
+    paths: [tools/readonly-sync/**, .github/workflows/readonly-sync*.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/readonly-sync
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run check

@@ -4,3 +4,6 @@
 .trash/
 private/
 .DS_Store
+
+# 플러그인 설정 파일은 기기마다 다르다. 읽기 전용 동기화 플러그인이 작업용 보관함에서 켜져도 커밋되지 않게 한다.
+.obsidian/plugins/*/data.json

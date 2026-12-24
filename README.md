@@ -56,3 +56,5 @@ requirements · architecture · design · construction · testing · operations 
 ## 라이선스
 
 [CC BY 4.0](LICENSE). 출처를 밝히면 자유롭게 쓸 수 있다.
+
+단, `tools/readonly-sync/`(Obsidian 읽기 전용 동기화 플러그인)의 코드는 [MIT](tools/readonly-sync/LICENSE)다.

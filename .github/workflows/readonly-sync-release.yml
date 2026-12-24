@@ -1,0 +1,40 @@
+# 태그 X.Y.Z를 푸시하면 플러그인을 빌드해 릴리스에 올린다. BRAT이 이 릴리스에서 설치한다.
+# vault 릴리스는 이 플러그인 전용이다(BRAT은 저장소의 모든 릴리스 중 버전이 가장 높은 것을 고른다).
+name: readonly-sync-release
+on:
+  push:
+    tags: ["[0-9]+.[0-9]+.[0-9]+"]
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: tools/readonly-sync
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run check
+      - name: 태그와 manifest 버전이 같은지 확인
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          v="$(node -p 'require("./manifest.json").version')"
+          if [ "$v" != "$TAG" ]; then echo "manifest.json version($v) != tag($TAG)"; exit 1; fi
+      - name: 릴리스 만들기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" main.js manifest.json \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "readonly-sync $TAG" \
+            --notes "Obsidian 읽기 전용 동기화 플러그인 $TAG. BRAT에 CleverAIFox/vault를 추가해 설치한다."
