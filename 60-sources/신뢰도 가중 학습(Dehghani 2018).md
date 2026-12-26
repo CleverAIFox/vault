@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/1711.02799
 creator: ["Mostafa Dehghani", "Arash Mehrjou", "Stephan Gouws", "Jaap Kamps", "Bernhard Schölkopf"]
-part_of: []
 claim: 약한 라벨을 모두 같은 무게로 믿지 않는다. 적은 정답으로 학습한 선생 모델이 약한 라벨마다 믿을 만한 정도를 추정하고, 학생 모델은 믿을 만한 예에서 더 크게, 의심스러운 예에서 더 작게 배운다(Fidelity-Weighted Learning).
 checked: 2026-12-25
-archive:
 ---
 # 신뢰도 가중 학습(Dehghani 2018)
 
@@ -22,7 +20,7 @@ archive:
 - Mostafa Dehghani, Arash Mehrjou, Stephan Gouws, Jaap Kamps, Bernhard Schölkopf. "Fidelity-Weighted Learning". ICLR 2018(arXiv 설명과 쪽 머리말). arXiv 1711.02799 v2(2018-05-23).
 - 읽은 방법: 전문을 읽은 보조 에이전트의 보고를 받고 표 1 숫자를 원문 추출본에서 확인했다(2026-12-25).
 
-## 핵심 세 줄
+## 핵심
 1. 세 단계(알고리즘 1, 3쪽): ① 학생 신경망을 약한 라벨 묶음(규칙·사전으로 붙인 라벨)으로 학습 ② 학생의 표현층을 얼리고, 그 표현 위에서 선생(가우스 과정)을 적은 정답으로만 학습. 선생은 모든 예에 부드러운 라벨과 불확실성을 준다 ③ 학생을 그 라벨로 다시 학습하되, 예마다 학습 보폭을 exp(−β×불확실성)로 줄인다(식 1, 4쪽).
 2. β: 작으면 학생이 선생을 따르고, 크면 약한 라벨에서 배운 것을 지킨다. 순위·감성 과제 모두 β=1이 가장 좋았다(그림 5).
 3. 결과(표 1·2): 문서 순위 Robust04 MAP — 정답만 0.1790, 약한 라벨만 0.2702, 약한 라벨 뒤 정답으로 파인튜닝 0.2810, 이 방법 0.3124. 감성 분석 SemEval-14 Macro-F1 — 약한 뒤 정답 0.7080, 이 방법 0.7470.

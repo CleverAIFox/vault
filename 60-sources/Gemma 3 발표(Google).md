@@ -9,12 +9,10 @@ access: public
 basis: claim
 url: https://blog.google/technology/developers/gemma-3/
 creator: ["Google DeepMind"]
-part_of: []
 claim: Gemma 3는 1B~27B 크기의 오픈 가중치 모델로 GPU 한 장에서 돌도록 만들었고, Apache가 아니라 Gemma Terms of Use를 따른다.
 checked: 2026-12-25
-archive:
 ---
-# Gemma 3 발표(Google 2025)
+# Gemma 3 발표(Google)
 
 > 한 줄 요약: Google이 2025-03-12에 낸 오픈 모델 계열. 1B·4B·12B·27B 네 크기, 140개 넘는 언어, 128k 문맥. 라이선스는 Google의 Gemma Terms of Use다.
 
@@ -24,7 +22,7 @@ archive:
 - Gemma Terms of Use(ai.google.dev/gemma/terms → gemma.ai/resources/terms/), Last modified: April 1, 2026.
 - 기술 보고서: arXiv 2503.19786(모델 카드의 인용. 본문은 읽지 않음).
 
-## 핵심 세 줄
+## 핵심
 1. 크기는 1B, 4B, 12B, 27B이고, 전화기·노트북·워크스테이션에서 돌도록 만들었다고 적었다. 공식 양자화판도 냈다(발표문).
 2. 문맥은 4B·12B·27B가 128K, 1B와 나중에 나온 270M이 32K다. 4B 이상은 이미지도 입력으로 받는다(모델 카드 Inputs and outputs).
 3. 라이선스는 Gemma Terms of Use다. 금지 사용 정책(Prohibited Use Policy)을 계약에 끌어들이고, Google이 위반으로 보는 사용을 원격 등으로 제한할 권리를 둔다(약관 3.2). 출력물에는 권리를 주장하지 않는다(3.3).
@@ -35,7 +33,7 @@ archive:
 | 언어 | 140개 넘는 언어 | 발표문 |
 | 기능 | 함수 호출, 구조화 출력 | 발표문 |
 | 내려받기 | Hugging Face google/gemma-3-27b-it 등은 약관에 동의해야 받는 저장소(gated: manual) | Hugging Face API |
-| Bedrock | 4B IT, 12B IT, 27B PT가 도쿄 등 In-Region, 서울 없음 | [[Bedrock 리전별 모델 제공(AWS 2026)]] |
+| Bedrock | 4B IT, 12B IT, 27B PT가 도쿄 등 In-Region, 서울 없음 | [[Bedrock 리전별 모델 제공(AWS)]] |
 
 ## Gemma 4와의 관계
 - 지금 Gemma 문서의 기본 모델은 Gemma 4이고, Gemma 3는 이전 세대로 옮겨졌다.
@@ -49,4 +47,4 @@ archive:
 ## 어디에 쓸까
 - [[AI 리뷰 층 설계]]
 - [[maat 판단 보류와 재시도 정책]]
-- [[Bedrock 리전별 모델 제공(AWS 2026)]]
+- [[Bedrock 리전별 모델 제공(AWS)]]
