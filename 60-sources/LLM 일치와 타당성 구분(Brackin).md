@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 개인정보 처리방침을 세 LLM으로 분류하면서, 모델 간 일치와 사람 기준 타당성을 따로 보고한 연구. "여러 LLM 일치 ≠ 전문가 합의"의 근거다.
 
 ## 출처
-- 저자·기관: Thomas Brackin. Jurisdiction as Structural Barrier: How Privacy Policy Organization May Reduce Visibility of Substantive Disclosures. arXiv 2601.20792 v1(2026-01-28), cs.CY
+- 저자·기관: Thomas Brackin. Jurisdiction as Structural Barrier: How Privacy Policy Organization May Reduce Visibility of Substantive Disclosures. arXiv 2601.20792 v1(2026-01-28), cs.CY. 심사 전. 게재판은 못 찾음(2026-12-26, arXiv·Crossref 검색).
 
 ## 핵심
 1. 세 모델의 일치는 만장일치 78.3%, Fleiss κ 0.858이었고, 사람 주석(OPP-115)과의 Cohen κ는 0.629였다.

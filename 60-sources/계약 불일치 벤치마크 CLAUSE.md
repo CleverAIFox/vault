@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 계약서에 일부러 모순·결함을 심어 LLM이 찾고 법적으로 설명하는지 보는 벤치마크. 찾기도 약하고 설명은 더 약했다.
 
 ## 출처
-- 저자·기관: Manan Roy Choudhury, Adithya Chandramouli, Mannan Anand, Vivek Gupta(Arizona State University). Better Call CLAUSE: A Discrepancy Benchmark for Auditing LLMs Legal Reasoning Capabilities. arXiv 2511.00340 v2(2026-01-07). 게재처는 **확인 필요**.
+- 저자·기관: Manan Roy Choudhury, Adithya Chandramouli, Mannan Anand, Vivek Gupta(Arizona State University). Better Call CLAUSE: A Discrepancy Benchmark for Auditing LLMs Legal Reasoning Capabilities. arXiv 2511.00340 v2(2026-01-07). 게재: Findings of the Association for Computational Linguistics: EACL 2026, DOI 10.18653/v1/2026.findings-eacl.305. 읽은 판은 arXiv v2다.
 - 연도: 2025(arXiv 2511.00340 첫 판)
 
 ## 핵심

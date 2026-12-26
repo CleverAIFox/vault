@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: MATTER를 실제 작업 단위로 풀어 쓴 핸드북 장. 주석 단계 안에서 무엇을 하고, 일치도를 언제·무엇에 대해 재야 하는지 물을 목록을 준다.
 
 ## 출처
-- 저자·기관: Mark A. Finlayson, Tomaž Erjavec. Overview of Annotation Creation: Processes & Tools. arXiv 1602.05753. Pustejovsky·Ide(2016 출간 예정) Handbook of Linguistic Annotation(Springer)에 실릴 원고라고 밝힌다.
+- 저자·기관: Mark A. Finlayson, Tomaž Erjavec. Overview of Annotation Creation: Processes & Tools. arXiv 1602.05753. Pustejovsky·Ide(2016 출간 예정) Handbook of Linguistic Annotation(Springer)에 실릴 원고라고 밝힌다. 게재: Handbook of Linguistic Annotation(Springer, 2017), DOI 10.1007/978-94-024-0881-2_5. 읽은 판은 arXiv 원고다.
 
 ## 핵심
 1. 주석(Annotate) 단계의 하위 작업: 지침 작성, 받아들일 만한 일치도에 이를 때까지 주석자 훈련, 일치도 추적, 지침 버전 추적, 여러 주석을 조정해 정답(gold standard) 만들기.

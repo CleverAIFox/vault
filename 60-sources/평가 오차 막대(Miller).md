@@ -16,7 +16,7 @@ checked: 2026-12-20
 > 한 줄 요약: 평가 점수를 "높은 숫자가 이긴다"로 읽지 말고 표준오차와 짝지은 비교로 읽으라는 Anthropic의 권고.
 
 ## 출처
-- 저자·기관: Evan Miller, Anthropic
+- 저자·기관: Evan Miller, Anthropic. arXiv 2411.00640. 심사 전. 게재판은 못 찾음(2026-12-26, arXiv·Crossref 검색).
 - 연도: 2024(arXiv 2411.00640 첫 판)
 
 ## 핵심

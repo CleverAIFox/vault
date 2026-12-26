@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 규범 충돌의 세 유형(Ross의 분류)을 형식 논리로 정의하고, 기각 가능한 의무 상속 계산(DDIC)으로 해소한다. 특별법 우선은 "red herring"(허수)이라고 주장한다.
 
 ## 출처
-- 저자·기관: Taylor Olson, Roberto Salas-Damian, Kenneth D. Forbus(Northwestern University 컴퓨터과학과). A Defeasible Deontic Calculus for Resolving Norm Conflicts. arXiv 2407.04869 v1(2024-07-05), 16쪽. 게재처는 arXiv에 적혀 있지 않다(**확인 필요**).
+- 저자·기관: Taylor Olson, Roberto Salas-Damian, Kenneth D. Forbus(Northwestern University 컴퓨터과학과). A Defeasible Deontic Calculus for Resolving Norm Conflicts. arXiv 2407.04869 v1(2024-07-05), 16쪽. 심사 전. 게재판은 못 찾음(2026-12-26, arXiv·Crossref 검색).
 - 증명 중심 논문이다. 구현·실험 평가는 없고 후속 과제로 남겼다(6절).
 
 ## 핵심
