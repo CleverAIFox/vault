@@ -9,8 +9,6 @@ en_label: LoRA
 definition: 사전학습 모델의 가중치는 얼려 두고, 고른 가중치 행렬 옆에 작은 저랭크 행렬 둘(B·A)만 학습해 모델을 특정 작업에 맞추는 파인튜닝 방법.
 scope_note: 파인튜닝의 한 종류다. 모델 전체를 다시 학습하는 전체 파인튜닝, 입력만 바꾸는 프롬프트와 구분한다.
 broader_generic: ["[[파인튜닝]]"]
-broader_partitive: []
-broader_instantial: []
 related: ["[[학습률]]", "[[약지도 학습]]"]
 prerequisites: ["[[파인튜닝]]", "[[학습률]]"]
 derives_from: ["[[LoRA(Hu)]]", "[[LoRA 학습량과 망각(Biderman)]]"]

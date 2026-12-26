@@ -4,16 +4,11 @@ created: 2026-12-25
 area: [methods]
 subject: [ccs/computing-methodologies]
 tags: []
-alt_labels: ["k-fold cross-validation", "교차검증"]
+alt_labels: ["k-fold cross-validation"]
 en_label: k-fold cross-validation
 definition: 데이터를 k등분해 각 조각을 한 번씩 검증용으로 쓰고 나머지로 학습해 k번의 성능을 평균 내는 검증 방법.
 scope_note: 한 번만 나눠 재는 홀드아웃 검증과 다르다. 교차검증에 쓴 데이터와 따로, 마지막 성능을 잴 시험 데이터를 남긴다([[검증 세트]]).
-broader_generic: []
-broader_partitive: []
-broader_instantial: []
 related: ["[[그리드 서치]]", "[[검증 세트]]"]
-prerequisites: []
-derives_from: []
 ---
 # k-겹 교차검증
 
