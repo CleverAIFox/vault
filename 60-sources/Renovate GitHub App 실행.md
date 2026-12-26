@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://docs.renovatebot.com/modules/platform/github/
 creator: ["Mend"]
-part_of: []
 claim: 자체 실행하는 Renovate는 GitHub App으로 돌 수 있고, 그때 1시간 뒤 만료되는 App 설치 토큰을 써야 하며 주기적으로 새로 받아야 한다.
 checked: 2026-12-23
-archive:
 ---
 # Renovate GitHub App 실행
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: Mend, Renovate 문서(Mend Renovate 45.49.6 기준). platform/github의 Running as a GitHub App 절, getting-started/running
 
-## 핵심 세 줄
+## 핵심
 1. Renovate를 자체 실행 GitHub App으로 돌릴 수 있고, 이때 GitHub App 설치 토큰을 써야 한다.
 2. 설치 토큰은 1시간 뒤 만료돼 주기적으로 새로 받아야 한다.
 3. 저장소 권한: Administration·Metadata·Dependabot alerts 읽기, Checks·Commit statuses·Contents·Issues·Merge queues·Pull requests·Workflows 읽기·쓰기. 조직 권한: Members 읽기.

@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://support.apple.com/en-us/102338
 creator: ["Apple"]
-part_of: []
 claim: Mac의 Charge Limit은 macOS Tahoe 26.4 이상과 Apple 실리콘 Mac에서 80~100% 사이로 완충 기준을 정하는 기능이며, 배터리 잔량 추정을 맞추려고 가끔 100%까지 충전한다.
 checked: 2026-12-25
-archive:
 ---
 # Mac 충전 한도(Apple)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - Apple, "About Optimized Battery Charging and Charge Limit on Mac"(support.apple.com 102338), Published Date April 06, 2026. 2026-12-25에 페이지를 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. Charge Limit은 macOS Tahoe 26.4 이상과 Apple 실리콘 Mac이 필요하다. 최적화된 배터리 충전은 macOS Big Sur 11 이상이 필요하다.
 2. 설정 경로는 Apple 메뉴 > 시스템 설정 > 배터리 > 충전 옆 정보(ⓘ) 버튼 > Charge Limit을 80%에서 100% 사이로 고름 > 완료.
 3. 한도 근처(몇 %p 이내)까지 충전하고 멈추며 배터리 메뉴에 "Charged to [%] Limit"을 보인다. 전원에 연결된 채 5% 넘게 떨어지면 다시 충전한다. 두 기능 모두 잔량 추정을 맞추려고 가끔 100%까지 충전한다.
