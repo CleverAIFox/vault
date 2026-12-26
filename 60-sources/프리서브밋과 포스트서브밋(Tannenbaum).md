@@ -10,7 +10,7 @@ basis: claim
 url: https://abseil.io/resources/swe-book/html/ch23.html
 creator: ["Rachel Tannenbaum"]
 claim: 병합 전(presubmit)에는 빠르고 믿을 만한 시험만 돌리고, 크고 느린 시험은 병합 뒤(post-submit)에 돌린다.
-checked: 2026-12-25
+checked: 2026-12-26
 ---
 # 프리서브밋과 포스트서브밋(Tannenbaum)
 
@@ -19,7 +19,7 @@ checked: 2026-12-25
 ## 출처
 - 저자: Rachel Tannenbaum. 편집 Lisa Carey
 - 원제: Continuous Integration (Software Engineering at Google 23장)
-- 연도: 읽은 페이지에 판 연도가 없다. 확인 필요다.
+- 연도: 2020년 3월에 나왔다. 엮은이는 Titus Winters, Tom Manshreck, Hyrum Wright다. 책 소개 페이지(https://abseil.io/resources/swe-book)의 "In March, 2020, we published a book titled "Software Engineering at Google""로 확인했다(2026-12-26).
 - 확인 범위: 2026-12-25에 웹판 앞쪽 약 4만 자를 읽었다. 뒤쪽은 읽지 못했다.
 
 ## 핵심
