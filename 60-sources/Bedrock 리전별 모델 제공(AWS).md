@@ -67,4 +67,4 @@ checked: 2026-12-25
 - [[maat 판단 보류와 재시도 정책]]
 - [[gpt-oss 발표(OpenAI)]]
 - [[Gemma 3 발표(Google)]]
-- [[Mistral Large 3 발표(Mistral 2025)]]
+- [[Mistral Large 3 발표(Mistral)]]
