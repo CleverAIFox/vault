@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/1911.03809
 creator: ["Guoqing Zheng", "Ahmed Hassan Awadallah", "Susan Dumais"]
-part_of: []
 claim: 틀린 라벨의 영향을 줄이기만 하는 가중치 방식과 달리, 따로 둔 라벨 교정 신경망이 잡음 섞인 라벨을 다른 클래스로 고쳐 준다. 교정망은 적은 깨끗한 라벨에서 본 모델의 성능이 좋아지도록 함께 학습된다(Meta Label Correction).
 checked: 2026-12-25
-archive:
 ---
 # 메타 라벨 교정(Zheng)
 
@@ -22,7 +20,7 @@ archive:
 - Guoqing Zheng, Ahmed Hassan Awadallah, Susan Dumais(Microsoft Research). "Meta Label Correction for Noisy Label Learning". AAAI 2021(arXiv 설명과 1쪽 저작권 표기). arXiv 1911.03809 v2(2021-08-06).
 - 읽은 방법: 전문을 읽은 보조 에이전트의 보고를 받고 저자·판·Clothing1M 결과를 원문 추출본에서 확인했다(2026-12-25). 표 2는 추출 과정에서 열 순서가 섞여 이 노트에 숫자를 옮기지 않는다.
 
-## 핵심 세 줄
+## 핵심
 1. 구조(3~4쪽): 교정망(LCN)이 본 모델의 특징과 잡음 라벨을 받아 고친 라벨(부드러운 확률)을 낸다. 본 모델은 고친 라벨로 배운다.
 2. 교정망 학습: 본 모델을 k걸음 미리 갱신해 본 뒤, 깨끗한 라벨 묶음에서의 손실이 작아지도록 교정망을 고친다. 논문은 깨끗한 라벨이 잡음 묶음에 대한 검증 세트 구실을 한다고 쓴다(2쪽). 모든 실험에서 k=5.
 3. 결과: 실제 잡음이 있는 Clothing1M(깨끗 5만, 잡음 100만)에서 정확도 75.78로 MW-Net 73.72, GLC 73.69보다 높다(표 3). 깨끗한 라벨은 텍스트 과제에서 클래스당 100개였다(표 1).

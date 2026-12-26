@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2505.00039
 creator: ["Hudson de Martim"]
-part_of: []
 claim: 평면 텍스트 검색은 법의 위계·시점·인과 구조를 보지 못해 시대착오적 답을 내므로, 추상 Work와 판이 붙은 Expression을 나누고 개정 행위를 노드로 둔 그래프로 시점 검색, 위계 영향 분석, 출처 재구성을 결정론적으로 할 수 있다.
 checked: 2026-12-24
-archive:
 ---
 # 법령 시점 Graph RAG(de Martim)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: Hudson de Martim(Federal Senate of Brazil). An Ontology-Driven Graph RAG for Legal Norms: A Structural, Temporal, and Deterministic Approach. arXiv 2505.00039 v5(2025-09-11). 게재처는 **확인 필요**.
 
-## 핵심 세 줄
+## 핵심
 1. 문제: 평면 텍스트 검색은 법의 위계(편·장·조), 상호 참조, 개정·폐지·통합에 따른 변천을 보지 못해 시대착오적 답을 낸다(1절).
 2. LRMoo에서 영감을 받은 모델로 추상 법적 Work와 판이 붙은 Expression을 나눈다. 새 시점의 상태는 바뀌지 않은 구성요소의 판(CTV)을 재사용하는 집합으로 만든다. 개정 행위(Action)를 노드로 둬 변경 원인을 질의할 수 있다.
 3. 계획기가 이끄는 질의로 시점 검색, 위계 영향 분석, 감사 가능한 출처 재구성을 결정론적으로 처리한다. 사례는 브라질 헌법이다.
