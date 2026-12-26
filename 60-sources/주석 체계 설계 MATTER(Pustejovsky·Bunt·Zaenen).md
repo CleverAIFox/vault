@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://let.uvt.nl/general/people/bunt/docs/AnnotationHandbookChapter2.pdf
 creator: ["James Pustejovsky", "Harry Bunt", "Annie Zaenen"]
-part_of: []
 claim: 주석 체계는 MATTER 순환(Model, Annotate, Train, Test, Evaluate, Revise)으로 만들고, 그 앞단에서는 작은 표본으로 모델과 지침을 고치는 MAMA 반복을 여러 번 돈다. 주석자가 정확히 달기 어려운 범주는 체계에서 뺀다.
 checked: 2026-12-24
-archive:
 ---
 # 주석 체계 설계 MATTER(Pustejovsky·Bunt·Zaenen)
 
@@ -23,7 +21,7 @@ archive:
 - PDF에는 책 서지와 쪽 번호가 없다. [[주석 작업 과정 개요(Finlayson·Erjavec)]]가 같은 핸드북을 "2016 출간 예정"으로 인용한다. 실제 출간 연도와 쪽은 **확인 필요**.
 - MATTER의 원래 출처는 Pustejovsky & Stubbs, Natural Language Annotation for Machine Learning(O'Reilly, 2012)이다. 이 장은 그 책을 인용한다. 책은 자동 접속이 막혀 확인하지 못했다.
 
-## 핵심 세 줄
+## 핵심
 1. §2.1 MATTER: Model(현상 모델), Annotate(주석), Train(학습), Test(시험), Evaluate(평가), Revise(수정). Revise는 "주석을 더 튼튼하고 믿을 만하게 하려고 모델, 주석 명세, 알고리즘을 다시 본다".
 2. MAMA(Model-Annotate-Model-Annotate) 단계: 모델을 제안하고, 작은 표본에 달아 보고, 평가하고, 고친다. 그림 2의 하위 순환은 "모델과 지침 → 주석 → 평가 → 수정"이다.
 3. §2.2 CASCADES: 개념 분석 → 추상 구문 → 의미 → 구체 구문의 순서로 체계를 설계하고, 단계 사이에 되먹임 고리를 둔다.
