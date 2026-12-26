@@ -1,0 +1,2186 @@
+{
+ "설명": "용어 판정 골든셋. 교안 개념 쌍마다 같은 개념인지 사람이 확정한 판정과 짧은 이유다.",
+ "출처": "교안 개념 합치기 판정 기록(decisions_pairs_1~4, 2026-12-23)에서 same·different만 옮겼다.",
+ "수": {
+  "같다": 69,
+  "다르다": 203
+ },
+ "쌍": [
+  {
+   "a": "abstract-base-class",
+   "a_이름": "추상 클래스",
+   "b": "abstract-class",
+   "b_이름": "추상 클래스",
+   "판정": "같다",
+   "이유": "파이썬 ABC와 자바 abstract class 모두 인스턴스화 불가·구현 강제하는 추상 클래스"
+  },
+  {
+   "a": "access-modifier",
+   "a_이름": "접근 제어자",
+   "b": "repository-visibility",
+   "b_이름": "저장소 공개 범위",
+   "판정": "다르다",
+   "이유": "코드 멤버 가시성과 GitHub 저장소 공개 설정은 동음이의"
+  },
+  {
+   "a": "accuracy",
+   "a_이름": "정확도",
+   "b": "accuracy-metric",
+   "b_이름": "정확도(분류)",
+   "판정": "같다",
+   "이유": "둘 다 전체 예측 중 맞힌 비율"
+  },
+  {
+   "a": "accuracy",
+   "a_이름": "정확도",
+   "b": "model-accuracy",
+   "b_이름": "정확도",
+   "판정": "같다",
+   "이유": "둘 다 전체 예측 중 맞힌 비율"
+  },
+  {
+   "a": "accuracy-metric",
+   "a_이름": "정확도(분류)",
+   "b": "model-accuracy",
+   "b_이름": "정확도",
+   "판정": "같다",
+   "이유": "둘 다 전체 예측 중 맞힌 비율인 분류 지표"
+  },
+  {
+   "a": "agentic-ai",
+   "a_이름": "에이전틱 AI",
+   "b": "ai-agent",
+   "b_이름": "AI 에이전트",
+   "판정": "같다",
+   "이유": "두 정의 모두 스스로 판단해 도구를 호출·실행하는 자율 AI 시스템"
+  },
+  {
+   "a": "ai-api",
+   "a_이름": "AI API",
+   "b": "llm-api",
+   "b_이름": "LLM API",
+   "판정": "같다",
+   "이유": "둘 다 원격 LLM을 호출하는 API"
+  },
+  {
+   "a": "alb",
+   "a_이름": "ALB",
+   "b": "application-load-balancer",
+   "b_이름": "애플리케이션 로드밸런서",
+   "판정": "같다",
+   "이유": "같은 AWS L7 로드 밸런서"
+  },
+  {
+   "a": "amazon-cloudwatch-logs",
+   "a_이름": "Amazon CloudWatch Logs",
+   "b": "cloudwatch-logs",
+   "b_이름": "CloudWatch Logs",
+   "판정": "같다",
+   "이유": "같은 AWS 로그 서비스"
+  },
+  {
+   "a": "amazon-ecs",
+   "a_이름": "Amazon ECS",
+   "b": "service-layer",
+   "b_이름": "서비스 계층",
+   "판정": "다르다",
+   "이유": "ECS 서비스와 스프링 서비스 계층은 동음이의"
+  },
+  {
+   "a": "amazon-ecs",
+   "a_이름": "Amazon ECS",
+   "b": "stereotype-annotation",
+   "b_이름": "스테레오타입 어노테이션",
+   "판정": "다르다",
+   "이유": "ECS 서비스와 @Service 어노테이션은 동음이의"
+  },
+  {
+   "a": "amount-chart",
+   "a_이름": "양 시각화",
+   "b": "amount-visualization",
+   "b_이름": "양 시각화",
+   "판정": "같다",
+   "이유": "범주별 수치 크기 비교 시각화로 같음"
+  },
+  {
+   "a": "annotation-based-configuration",
+   "a_이름": "어노테이션 기반 설정",
+   "b": "aop-pointcut",
+   "b_이름": "포인트컷",
+   "판정": "다르다",
+   "이유": "설정 방식과 포인트컷 bean() 지시자는 무관"
+  },
+  {
+   "a": "aop-pointcut",
+   "a_이름": "포인트컷",
+   "b": "spring-bean",
+   "b_이름": "스프링 빈",
+   "판정": "다르다",
+   "이유": "포인트컷 식과 스프링 빈 객체는 다름"
+  },
+  {
+   "a": "aop-pointcut",
+   "a_이름": "포인트컷",
+   "b": "xml-bean-configuration",
+   "b_이름": "XML 빈 설정",
+   "판정": "다르다",
+   "이유": "포인트컷 식과 XML 빈 설정은 다름"
+  },
+  {
+   "a": "aop-target",
+   "a_이름": "타깃 객체",
+   "b": "label",
+   "b_이름": "레이블",
+   "판정": "다르다",
+   "이유": "AOP 타깃 객체와 ML 정답 레이블은 동음이의"
+  },
+  {
+   "a": "api",
+   "a_이름": "API",
+   "b": "application-programming-interface",
+   "b_이름": "API",
+   "판정": "같다",
+   "이유": "같은 응용 프로그래밍 인터페이스"
+  },
+  {
+   "a": "api-endpoint",
+   "a_이름": "API 엔드포인트",
+   "b": "estimator-api",
+   "b_이름": "추정기 API",
+   "판정": "다르다",
+   "이유": "웹 API 진입점과 scikit-learn predict 메서드는 다름"
+  },
+  {
+   "a": "api-endpoint",
+   "a_이름": "API 엔드포인트",
+   "b": "inference-ml",
+   "b_이름": "추론(머신러닝)",
+   "판정": "다르다",
+   "이유": "웹 API 진입점과 모델 추론 행위는 다름"
+  },
+  {
+   "a": "api-key-management",
+   "a_이름": "API 키·비밀값 관리",
+   "b": "dockerfile",
+   "b_이름": "도커파일",
+   "판정": "다르다",
+   "이유": ".env 비밀값 관리와 Dockerfile ENV 명령은 다름"
+  },
+  {
+   "a": "api-key-management",
+   "a_이름": "API 키·비밀값 관리",
+   "b": "workflow-env-variable",
+   "b_이름": "워크플로 환경 변수",
+   "판정": "다르다",
+   "이유": "비밀값 관리 관행과 GitHub Actions env 설정은 다른 개념"
+  },
+  {
+   "a": "apply-function",
+   "a_이름": "함수 적용",
+   "b": "collection-injection",
+   "b_이름": "컬렉션 주입",
+   "판정": "다르다",
+   "이유": "pandas apply/map과 XML <map> 주입은 동음이의"
+  },
+  {
+   "a": "approval-gate",
+   "a_이름": "승인 게이트",
+   "b": "required-reviewers",
+   "b_이름": "필수 검토자 승인 게이트",
+   "판정": "같다",
+   "이유": "둘 다 지정된 사람의 승인을 기다리게 하는 배포 보호 규칙"
+  },
+  {
+   "a": "array-concatenation",
+   "a_이름": "배열 결합·분할",
+   "b": "http-method",
+   "b_이름": "HTTP 메서드",
+   "판정": "다르다",
+   "이유": "NumPy delete와 HTTP DELETE는 동음이의"
+  },
+  {
+   "a": "array-concatenation",
+   "a_이름": "배열 결합·분할",
+   "b": "mapper-xml",
+   "b_이름": "매퍼 XML",
+   "판정": "다르다",
+   "이유": "NumPy insert/delete와 MyBatis 태그는 동음이의"
+  },
+  {
+   "a": "array-concatenation",
+   "a_이름": "배열 결합·분할",
+   "b": "sql",
+   "b_이름": "SQL",
+   "판정": "다르다",
+   "이유": "NumPy insert/delete와 SQL DML은 동음이의"
+  },
+  {
+   "a": "array-creation",
+   "a_이름": "배열 생성 함수",
+   "b": "el-operators",
+   "b_이름": "EL 연산자",
+   "판정": "다르다",
+   "이유": "np.empty와 EL empty 연산자는 동음이의"
+  },
+  {
+   "a": "array-creation",
+   "a_이름": "배열 생성 함수",
+   "b": "eye-plot",
+   "b_이름": "눈·반쪽 눈 그림",
+   "판정": "다르다",
+   "이유": "np.eye(단위행렬)와 eye plot은 동음이의"
+  },
+  {
+   "a": "artificial-neural-network",
+   "a_이름": "인공 신경망",
+   "b": "neural-network",
+   "b_이름": "신경망",
+   "판정": "같다",
+   "이유": "같은 인공 신경망"
+  },
+  {
+   "a": "artificial-neuron",
+   "a_이름": "인공 뉴런",
+   "b": "nodejs",
+   "b_이름": "Node.js",
+   "판정": "다르다",
+   "이유": "신경망 노드와 Node.js는 동음이의"
+  },
+  {
+   "a": "attack-success-rate",
+   "a_이름": "공격 성공률",
+   "b": "speech-to-text",
+   "b_이름": "음성 인식",
+   "판정": "다르다",
+   "이유": "공격 성공률 ASR과 음성 인식 ASR은 약어 동음이의"
+  },
+  {
+   "a": "attribute",
+   "a_이름": "속성",
+   "b": "column",
+   "b_이름": "열",
+   "판정": "다르다",
+   "이유": "파이썬 객체 속성과 테이블 열은 다른 개념"
+  },
+  {
+   "a": "attribute",
+   "a_이름": "속성",
+   "b": "data-attribute",
+   "b_이름": "속성(데이터)",
+   "판정": "다르다",
+   "이유": "파이썬 객체 속성과 데이터 속성(변수)은 동음이의"
+  },
+  {
+   "a": "attribute",
+   "a_이름": "속성",
+   "b": "feature",
+   "b_이름": "특성",
+   "판정": "다르다",
+   "이유": "파이썬 객체 속성과 ML 특성은 동음이의"
+  },
+  {
+   "a": "attribute",
+   "a_이름": "속성",
+   "b": "html-attribute",
+   "b_이름": "HTML 속성",
+   "판정": "다르다",
+   "이유": "파이썬 객체 속성과 HTML 속성은 동음이의"
+  },
+  {
+   "a": "auc",
+   "a_이름": "AUC",
+   "b": "roc-auc",
+   "b_이름": "ROC-AUC",
+   "판정": "같다",
+   "이유": "같은 ROC 곡선 아래 면적"
+  },
+  {
+   "a": "authentication",
+   "a_이름": "인증",
+   "b": "thymeleaf-security-dialect",
+   "b_이름": "타임리프 시큐리티 방언",
+   "판정": "다르다",
+   "이유": "인증 개념과 타임리프 시큐리티 확장은 다름"
+  },
+  {
+   "a": "aws-fargate",
+   "a_이름": "AWS Fargate",
+   "b": "fargate",
+   "b_이름": "AWS Fargate",
+   "판정": "같다",
+   "이유": "같은 AWS 서버리스 컨테이너 엔진"
+  },
+  {
+   "a": "axis-scale",
+   "a_이름": "축 스케일",
+   "b": "position-scale",
+   "b_이름": "위치 척도",
+   "판정": "같다",
+   "이유": "데이터 단위와 그림 거리의 대응으로 같음"
+  },
+  {
+   "a": "bean-scope",
+   "a_이름": "빈 스코프",
+   "b": "singleton-pattern",
+   "b_이름": "싱글톤 패턴",
+   "판정": "다르다",
+   "이유": "빈 스코프 singleton과 싱글톤 디자인 패턴은 동음이의"
+  },
+  {
+   "a": "bean-scope",
+   "a_이름": "빈 스코프",
+   "b": "ux-prototype",
+   "b_이름": "UX 프로토타입",
+   "판정": "다르다",
+   "이유": "빈 스코프 prototype과 UX 프로토타입은 동음이의"
+  },
+  {
+   "a": "box-plot",
+   "a_이름": "상자 그림",
+   "b": "boxplot",
+   "b_이름": "상자 그림",
+   "판정": "같다",
+   "이유": "같은 상자 그림"
+  },
+  {
+   "a": "brightness",
+   "a_이름": "밝기",
+   "b": "lightness",
+   "b_이름": "명도",
+   "판정": "다르다",
+   "이유": "밝기(광원)와 명도(표면 반사율)는 구별되는 심리량"
+  },
+  {
+   "a": "builder-pattern",
+   "a_이름": "빌더 패턴",
+   "b": "multi-stage-build",
+   "b_이름": "멀티 스테이지 빌드",
+   "판정": "다르다",
+   "이유": "빌더 패턴과 Docker builder 스테이지는 동음이의"
+  },
+  {
+   "a": "built-in-function",
+   "a_이름": "내장 함수",
+   "b": "eye-anatomy",
+   "b_이름": "눈의 구조",
+   "판정": "다르다",
+   "이유": "len 함수와 수정체 lens는 무관"
+  },
+  {
+   "a": "built-in-function",
+   "a_이름": "내장 함수",
+   "b": "package",
+   "b_이름": "패키지",
+   "판정": "다르다",
+   "이유": "all 내장 함수와 __all__ 패키지 변수는 다름"
+  },
+  {
+   "a": "byte-type",
+   "a_이름": "byte 자료형",
+   "b": "byte-unit",
+   "b_이름": "바이트(단위)",
+   "판정": "다르다",
+   "이유": "byte 자료형과 바이트 정보 단위는 동음이의"
+  },
+  {
+   "a": "bytecode",
+   "a_이름": "바이트코드",
+   "b": "class",
+   "b_이름": "클래스",
+   "판정": "다르다",
+   "이유": "바이트코드(.class 파일)와 클래스 개념은 다름"
+  },
+  {
+   "a": "canvas-element",
+   "a_이름": "canvas 요소",
+   "b": "design-tool",
+   "b_이름": "디자인 도구",
+   "판정": "다르다",
+   "이유": "canvas 요소와 Canva 도구는 무관"
+  },
+  {
+   "a": "centralized-vcs",
+   "a_이름": "중앙집중형 버전 관리",
+   "b": "k-fold-cross-validation",
+   "b_이름": "k-겹 교차검증",
+   "판정": "다르다",
+   "이유": "CVS 버전 관리와 교차검증 cv는 약어 동음이의"
+  },
+  {
+   "a": "chart-type",
+   "a_이름": "차트 유형",
+   "b": "visualization-type",
+   "b_이름": "시각화 유형",
+   "판정": "같다",
+   "이유": "둘 다 데이터 관계에 맞춘 정형화된 시각화 형식"
+  },
+  {
+   "a": "chunk",
+   "a_이름": "청크",
+   "b": "text-chunk",
+   "b_이름": "청크(RAG)",
+   "판정": "다르다",
+   "이유": "기억 청크와 RAG 텍스트 청크는 동음이의"
+  },
+  {
+   "a": "chunk",
+   "a_이름": "청크",
+   "b": "timestamped-transcript",
+   "b_이름": "타임스탬프 전사문",
+   "판정": "다르다",
+   "이유": "기억 청크와 전사문 chunks는 동음이의"
+  },
+  {
+   "a": "ci-cd",
+   "a_이름": "CI/CD",
+   "b": "ci-cd-pipeline",
+   "b_이름": "CI/CD 파이프라인",
+   "판정": "같다",
+   "이유": "둘 다 CI와 CD를 잇는 자동화 파이프라인"
+  },
+  {
+   "a": "ci-cd-pipeline",
+   "a_이름": "CI/CD 파이프라인",
+   "b": "ml-pipeline",
+   "b_이름": "파이프라인",
+   "판정": "다르다",
+   "이유": "CI/CD 파이프라인과 scikit-learn Pipeline은 동음이의"
+  },
+  {
+   "a": "ci-cd-pipeline",
+   "a_이름": "CI/CD 파이프라인",
+   "b": "pipeline",
+   "b_이름": "파이프라인",
+   "판정": "같다",
+   "이유": "검사·빌드·배포 단계를 순서대로 잇는 같은 자동화 흐름"
+  },
+  {
+   "a": "class-method",
+   "a_이름": "클래스 메서드",
+   "b": "static-method",
+   "b_이름": "static 메서드",
+   "판정": "다르다",
+   "이유": "파이썬 classmethod(cls 받음)와 자바 static 메서드는 다름"
+  },
+  {
+   "a": "closure",
+   "a_이름": "클로저",
+   "b": "closure-principle",
+   "b_이름": "폐쇄성 원리",
+   "판정": "다르다",
+   "이유": "함수 클로저와 게슈탈트 폐쇄성 원리는 동음이의"
+  },
+  {
+   "a": "coefficient-of-determination",
+   "a_이름": "결정계수",
+   "b": "server-side-rendering",
+   "b_이름": "서버 측 렌더링",
+   "판정": "다르다",
+   "이유": "회귀 제곱합 SSR과 서버 측 렌더링 SSR은 약어 동음이의"
+  },
+  {
+   "a": "collection",
+   "a_이름": "컬렉션",
+   "b": "container",
+   "b_이름": "컨테이너",
+   "판정": "다르다",
+   "이유": "파이썬 컨테이너 자료형과 Docker 컨테이너는 동음이의"
+  },
+  {
+   "a": "collection-injection",
+   "a_이름": "컬렉션 주입",
+   "b": "dynamic-sql",
+   "b_이름": "동적 SQL",
+   "판정": "다르다",
+   "이유": "XML <set> 주입과 MyBatis <set> 태그는 동음이의"
+  },
+  {
+   "a": "collection-injection",
+   "a_이름": "컬렉션 주입",
+   "b": "list-type",
+   "b_이름": "리스트",
+   "판정": "다르다",
+   "이유": "XML <list> 주입과 파이썬 list 자료형은 다름"
+  },
+  {
+   "a": "collection-injection",
+   "a_이름": "컬렉션 주입",
+   "b": "props",
+   "b_이름": "props",
+   "판정": "다르다",
+   "이유": "스프링 <props>와 React props는 동음이의"
+  },
+  {
+   "a": "collection-injection",
+   "a_이름": "컬렉션 주입",
+   "b": "set-type",
+   "b_이름": "집합형",
+   "판정": "다르다",
+   "이유": "XML <set> 주입과 파이썬 set 자료형은 다름"
+  },
+  {
+   "a": "column",
+   "a_이름": "열",
+   "b": "field",
+   "b_이름": "멤버 변수(필드)",
+   "판정": "다르다",
+   "이유": "DB 테이블 열과 자바 클래스 필드는 다른 개념"
+  },
+  {
+   "a": "column",
+   "a_이름": "열",
+   "b": "html-attribute",
+   "b_이름": "HTML 속성",
+   "판정": "다르다",
+   "이유": "DB 열과 HTML 속성은 동음이의"
+  },
+  {
+   "a": "column",
+   "a_이름": "열",
+   "b": "pydantic",
+   "b_이름": "Pydantic",
+   "판정": "다르다",
+   "이유": "DB 열과 Pydantic Field는 다름"
+  },
+  {
+   "a": "column",
+   "a_이름": "열",
+   "b": "thymeleaf-utility-objects",
+   "b_이름": "타임리프 유틸리티 객체",
+   "판정": "다르다",
+   "이유": "DB 열과 타임리프 #fields 객체는 다름"
+  },
+  {
+   "a": "column-alias",
+   "a_이름": "별칭",
+   "b": "model-alias",
+   "b_이름": "모델 별칭",
+   "판정": "다르다",
+   "이유": "SQL 열·테이블 별칭과 MLflow 모델 버전 별칭은 동음이의어"
+  },
+  {
+   "a": "commit",
+   "a_이름": "커밋",
+   "b": "transaction",
+   "b_이름": "트랜잭션",
+   "판정": "다르다",
+   "이유": "Git 커밋 객체와 DB 트랜잭션은 다름; commit·rollback은 트랜잭션의 연산이지 동의어 아님"
+  },
+  {
+   "a": "commit-amend",
+   "a_이름": "커밋 수정",
+   "b": "git-amend",
+   "b_이름": "git commit --amend",
+   "판정": "같다",
+   "이유": "둘 다 git commit --amend로 직전 커밋을 교체하는 작업"
+  },
+  {
+   "a": "comparison-operator",
+   "a_이름": "비교 연산자",
+   "b": "relational-operator",
+   "b_이름": "관계 연산자",
+   "판정": "같다",
+   "이유": "비교 연산자와 관계 연산자는 같은 >,<,== 류 연산자"
+  },
+  {
+   "a": "compilation",
+   "a_이름": "컴파일",
+   "b": "sequence-io-configuration",
+   "b_이름": "시퀀스 입출력 구성",
+   "판정": "다르다",
+   "이유": "컴파일의 번역과 RNN 응용인 기계 번역은 동음이의어"
+  },
+  {
+   "a": "computation-graph",
+   "a_이름": "계산 그래프",
+   "b": "orm-session",
+   "b_이름": "세션(작업 단위)",
+   "판정": "다르다",
+   "이유": "TF 계산 그래프와 ORM 세션은 다름; tf.Session은 그래프가 아닌 실행 객체"
+  },
+  {
+   "a": "computation-graph",
+   "a_이름": "계산 그래프",
+   "b": "web-scope",
+   "b_이름": "웹 스코프",
+   "판정": "다르다",
+   "이유": "TF Session과 스프링 세션 스코프는 동음이의어"
+  },
+  {
+   "a": "conditional-statement",
+   "a_이름": "조건문",
+   "b": "dynamic-sql",
+   "b_이름": "동적 SQL",
+   "판정": "다르다",
+   "이유": "제어문 if와 MyBatis 동적 SQL은 다름; <if>는 동적 SQL의 태그일 뿐"
+  },
+  {
+   "a": "confidence-interval",
+   "a_이름": "신뢰구간",
+   "b": "continuous-integration",
+   "b_이름": "지속적 통합",
+   "판정": "다르다",
+   "이유": "CI는 신뢰구간과 지속적 통합의 공통 약어인 동음이의어"
+  },
+  {
+   "a": "console-io",
+   "a_이름": "콘솔 입출력",
+   "b": "workflow-dispatch",
+   "b_이름": "수동 실행 트리거",
+   "판정": "다르다",
+   "이유": "콘솔 input 함수와 워크플로 수동 실행 트리거는 무관"
+  },
+  {
+   "a": "constant",
+   "a_이름": "상수",
+   "b": "tensor-container",
+   "b_이름": "텐서 객체(TensorFlow)",
+   "판정": "다르다",
+   "이유": "일반 상수 개념과 TF 텐서 자료형은 다름; tf.constant는 텐서 종류명"
+  },
+  {
+   "a": "continuous-delivery",
+   "a_이름": "지속적 전달·배포",
+   "b": "continuous-deployment",
+   "b_이름": "지속적 배포",
+   "판정": "같다",
+   "이유": "두 항목 모두 지속적 전달·배포를 함께 정의함"
+  },
+  {
+   "a": "convolution-kernel",
+   "a_이름": "필터(합성곱 커널)",
+   "b": "servlet-filter",
+   "b_이름": "서블릿 필터",
+   "판정": "다르다",
+   "이유": "CNN 필터와 서블릿 필터는 동음이의어"
+  },
+  {
+   "a": "css-cascade",
+   "a_이름": "캐스케이드와 명시도",
+   "b": "specificity-metric",
+   "b_이름": "특이도",
+   "판정": "다르다",
+   "이유": "CSS 명시도와 분류 지표 특이도는 동음이의어"
+  },
+  {
+   "a": "css-positioning",
+   "a_이름": "CSS 위치 지정",
+   "b": "float-type",
+   "b_이름": "float 자료형",
+   "판정": "다르다",
+   "이유": "CSS float 속성과 float 자료형은 동음이의어"
+  },
+  {
+   "a": "css-positioning",
+   "a_이름": "CSS 위치 지정",
+   "b": "floating-point-number",
+   "b_이름": "부동소수점 수",
+   "판정": "다르다",
+   "이유": "CSS float 속성과 부동소수점 수는 동음이의어"
+  },
+  {
+   "a": "cursor",
+   "a_이름": "커서",
+   "b": "database-cursor",
+   "b_이름": "커서",
+   "판정": "같다",
+   "이유": "PL/SQL 커서와 DB-API 커서 모두 질의 결과 행을 하나씩 처리하는 DB 커서"
+  },
+  {
+   "a": "dao",
+   "a_이름": "데이터 접근 객체",
+   "b": "dao-pattern",
+   "b_이름": "DAO 패턴",
+   "판정": "같다",
+   "이유": "데이터 접근 객체와 DAO 패턴은 같은 개념"
+  },
+  {
+   "a": "dao",
+   "a_이름": "데이터 접근 객체",
+   "b": "git-repository",
+   "b_이름": "저장소",
+   "판정": "다르다",
+   "이유": "DAO와 Git 저장소는 동음이의어 repository로만 겹침"
+  },
+  {
+   "a": "data-attribute",
+   "a_이름": "속성(데이터)",
+   "b": "design-variables",
+   "b_이름": "디자인 변수",
+   "판정": "다르다",
+   "이유": "데이터 모델의 속성과 Figma 디자인 변수는 무관"
+  },
+  {
+   "a": "data-attribute",
+   "a_이름": "속성(데이터)",
+   "b": "field",
+   "b_이름": "멤버 변수(필드)",
+   "판정": "다르다",
+   "이유": "데이터 모델의 속성과 Java 클래스 필드는 다른 영역의 개념"
+  },
+  {
+   "a": "data-attribute",
+   "a_이름": "속성(데이터)",
+   "b": "html-attribute",
+   "b_이름": "HTML 속성",
+   "판정": "다르다",
+   "이유": "데이터 속성과 HTML 속성은 동음이의어"
+  },
+  {
+   "a": "data-attribute",
+   "a_이름": "속성(데이터)",
+   "b": "tensor-container",
+   "b_이름": "텐서 객체(TensorFlow)",
+   "판정": "다르다",
+   "이유": "데이터 속성과 TF 텐서 자료형은 다름; tf.Variable은 텐서 종류명"
+  },
+  {
+   "a": "data-attribute",
+   "a_이름": "속성(데이터)",
+   "b": "variable",
+   "b_이름": "변수",
+   "판정": "다르다",
+   "이유": "통계적 변수(속성)와 프로그래밍 변수(저장 공간)는 동음이의어"
+  },
+  {
+   "a": "data-combining",
+   "a_이름": "데이터 결합",
+   "b": "merge",
+   "b_이름": "병합",
+   "판정": "다르다",
+   "이유": "pandas merge와 Git 병합은 동음이의어"
+  },
+  {
+   "a": "data-entity",
+   "a_이름": "개체",
+   "b": "html-entity",
+   "b_이름": "HTML 문자 참조",
+   "판정": "다르다",
+   "이유": "데이터 개체와 HTML 문자 엔티티는 동음이의어"
+  },
+  {
+   "a": "data-entity",
+   "a_이름": "개체",
+   "b": "jpa",
+   "b_이름": "자바 영속성 API",
+   "판정": "다르다",
+   "이유": "데이터 개체와 JPA는 다름; @Entity는 JPA 어노테이션"
+  },
+  {
+   "a": "data-type",
+   "a_이름": "자료형",
+   "b": "variable-type",
+   "b_이름": "변수 유형",
+   "판정": "다르다",
+   "이유": "프로그래밍 자료형과 통계적 변수 유형(정량·정성)은 다른 분류"
+  },
+  {
+   "a": "database-normalization",
+   "a_이름": "정규화(데이터베이스)",
+   "b": "min-max-normalization",
+   "b_이름": "정규화(최소-최대)",
+   "판정": "다르다",
+   "이유": "DB 정규화와 최소-최대 정규화는 동음이의어"
+  },
+  {
+   "a": "database-normalization",
+   "a_이름": "정규화(데이터베이스)",
+   "b": "normalization",
+   "b_이름": "정규화",
+   "판정": "같다",
+   "이유": "같은 릴레이션 분해 설계 과정"
+  },
+  {
+   "a": "database-normalization",
+   "a_이름": "정규화(데이터베이스)",
+   "b": "regularization",
+   "b_이름": "규제(머신러닝)",
+   "판정": "다르다",
+   "이유": "DB 정규화와 머신러닝 규제는 동음이의어"
+  },
+  {
+   "a": "database-transaction",
+   "a_이름": "트랜잭션",
+   "b": "transaction",
+   "b_이름": "트랜잭션",
+   "판정": "같다",
+   "이유": "모두 전부 반영 또는 전부 취소되는 작업 단위"
+  },
+  {
+   "a": "dataset",
+   "a_이름": "데이터셋",
+   "b": "design-component",
+   "b_이름": "컴포넌트",
+   "판정": "다르다",
+   "이유": "데이터셋 행과 Figma 컴포넌트 인스턴스는 동음이의어"
+  },
+  {
+   "a": "dataset",
+   "a_이름": "데이터셋",
+   "b": "instance",
+   "b_이름": "인스턴스",
+   "판정": "다르다",
+   "이유": "데이터셋 행 인스턴스와 클래스 인스턴스는 다름; 인스턴스는 데이터셋의 동의어 아님"
+  },
+  {
+   "a": "date-time-variable",
+   "a_이름": "날짜·시간 변수",
+   "b": "magic-command",
+   "b_이름": "매직 명령",
+   "판정": "다르다",
+   "이유": "날짜·시간 변수와 IPython 매직 명령은 무관"
+  },
+  {
+   "a": "db-session",
+   "a_이름": "세션",
+   "b": "http-session",
+   "b_이름": "HTTP 세션",
+   "판정": "다르다",
+   "이유": "DB 세션과 HTTP 세션은 동음이의어"
+  },
+  {
+   "a": "default-method",
+   "a_이름": "디폴트 메서드",
+   "b": "package-private-access",
+   "b_이름": "default 접근(패키지 접근)",
+   "판정": "다르다",
+   "이유": "디폴트 메서드와 default 패키지 접근은 동음이의어"
+  },
+  {
+   "a": "default-method",
+   "a_이름": "디폴트 메서드",
+   "b": "switch-statement",
+   "b_이름": "switch-case 문",
+   "판정": "다르다",
+   "이유": "디폴트 메서드와 switch의 default 레이블은 동음이의어"
+  },
+  {
+   "a": "deployment-environment",
+   "a_이름": "배포 환경(GitHub Environment)",
+   "b": "model-stage",
+   "b_이름": "모델 스테이지",
+   "판정": "다르다",
+   "이유": "GitHub 배포 환경과 모델 레지스트리 스테이지는 동음이의어 production"
+  },
+  {
+   "a": "deployment-rollback",
+   "a_이름": "배포 롤백",
+   "b": "rollback",
+   "b_이름": "롤백",
+   "판정": "같다",
+   "이유": "둘 다 배포를 이전 정상 버전으로 되돌리는 것; DB rollback과 구별되는 이름 유지"
+  },
+  {
+   "a": "design-component",
+   "a_이름": "컴포넌트",
+   "b": "instance",
+   "b_이름": "인스턴스",
+   "판정": "다르다",
+   "이유": "Figma 인스턴스와 클래스 인스턴스는 동음이의어"
+  },
+  {
+   "a": "design-component",
+   "a_이름": "컴포넌트",
+   "b": "stereotype-annotation",
+   "b_이름": "스테레오타입 어노테이션",
+   "판정": "다르다",
+   "이유": "Figma 컴포넌트와 @Component 어노테이션은 동음이의어"
+  },
+  {
+   "a": "design-variables",
+   "a_이름": "디자인 변수",
+   "b": "mode-statistics",
+   "b_이름": "최빈값",
+   "판정": "다르다",
+   "이유": "Figma 모드와 최빈값은 동음이의어"
+  },
+  {
+   "a": "design-variables",
+   "a_이름": "디자인 변수",
+   "b": "tensor-container",
+   "b_이름": "텐서 객체(TensorFlow)",
+   "판정": "다르다",
+   "이유": "Figma 변수와 tf.Variable은 동음이의어"
+  },
+  {
+   "a": "design-variables",
+   "a_이름": "디자인 변수",
+   "b": "variable",
+   "b_이름": "변수",
+   "판정": "다르다",
+   "이유": "Figma 디자인 변수와 프로그래밍 변수는 다름"
+  },
+  {
+   "a": "dimension-reduction",
+   "a_이름": "차원 축소",
+   "b": "dimensionality-reduction",
+   "b_이름": "차원 축소",
+   "판정": "같다",
+   "이유": "같은 차원 축소"
+  },
+  {
+   "a": "distributed-version-control-system",
+   "a_이름": "분산 버전 관리 시스템",
+   "b": "dvcs",
+   "b_이름": "분산 버전 관리 시스템",
+   "판정": "같다",
+   "이유": "같은 분산 버전 관리 시스템"
+  },
+  {
+   "a": "distribution-chart",
+   "a_이름": "분포 시각화",
+   "b": "distribution-visualization",
+   "b_이름": "분포 시각화",
+   "판정": "같다",
+   "이유": "같은 분포 시각화 유형"
+  },
+  {
+   "a": "dockerfile",
+   "a_이름": "도커파일",
+   "b": "environment-variable",
+   "b_이름": "환경 변수",
+   "판정": "다르다",
+   "이유": "Dockerfile과 환경 변수는 다름; ENV는 Dockerfile 명령어일 뿐"
+  },
+  {
+   "a": "dockerfile",
+   "a_이름": "도커파일",
+   "b": "ml-run",
+   "b_이름": "실행",
+   "판정": "다르다",
+   "이유": "Dockerfile RUN 명령과 MLflow run은 동음이의어"
+  },
+  {
+   "a": "dockerfile",
+   "a_이름": "도커파일",
+   "b": "step",
+   "b_이름": "스텝",
+   "판정": "다르다",
+   "이유": "Dockerfile RUN과 워크플로 스텝 run 키는 다름"
+  },
+  {
+   "a": "dockerfile",
+   "a_이름": "도커파일",
+   "b": "workflow-env-variable",
+   "b_이름": "워크플로 환경 변수",
+   "판정": "다르다",
+   "이유": "Dockerfile과 워크플로 환경 변수는 다름"
+  },
+  {
+   "a": "dockerfile",
+   "a_이름": "도커파일",
+   "b": "workflow-step",
+   "b_이름": "스텝",
+   "판정": "다르다",
+   "이유": "Dockerfile RUN과 워크플로 스텝 run 키는 다름"
+  },
+  {
+   "a": "dynamic-sql",
+   "a_이름": "동적 SQL",
+   "b": "hyperparameter",
+   "b_이름": "하이퍼파라미터",
+   "판정": "다르다",
+   "이유": "MyBatis _parameter와 하이퍼파라미터는 동음이의어"
+  },
+  {
+   "a": "dynamic-sql",
+   "a_이름": "동적 SQL",
+   "b": "model-weights",
+   "b_이름": "가중치",
+   "판정": "다르다",
+   "이유": "MyBatis _parameter와 모델 가중치는 동음이의어"
+  },
+  {
+   "a": "dynamic-sql",
+   "a_이름": "동적 SQL",
+   "b": "parameter",
+   "b_이름": "매개변수",
+   "판정": "다르다",
+   "이유": "MyBatis _parameter와 모수·매개변수는 다름"
+  },
+  {
+   "a": "dynamic-sql",
+   "a_이름": "동적 SQL",
+   "b": "set-type",
+   "b_이름": "집합형",
+   "판정": "다르다",
+   "이유": "MyBatis <set> 태그와 파이썬 집합형은 동음이의어"
+  },
+  {
+   "a": "dynamic-sql",
+   "a_이름": "동적 SQL",
+   "b": "tool-schema",
+   "b_이름": "도구 정의 스키마",
+   "판정": "다르다",
+   "이유": "MyBatis _parameter와 도구 스키마 parameters는 다름"
+  },
+  {
+   "a": "ecdf",
+   "a_이름": "경험적 누적분포함수",
+   "b": "ecdf-plot",
+   "b_이름": "경험적 누적 분포 함수 그래프",
+   "판정": "같다",
+   "이유": "둘 다 경험적 누적분포함수 그래프"
+  },
+  {
+   "a": "el-implicit-objects",
+   "a_이름": "EL 기본 객체",
+   "b": "mybatis-parameter-mapping",
+   "b_이름": "파라미터 매핑",
+   "판정": "다르다",
+   "이유": "EL param 객체와 MyBatis 파라미터 매핑은 다름"
+  },
+  {
+   "a": "el-operators",
+   "a_이름": "EL 연산자",
+   "b": "lts-release",
+   "b_이름": "장기 지원 릴리스",
+   "판정": "다르다",
+   "이유": "EL lt 연산자와 LTS 릴리스는 무관"
+  },
+  {
+   "a": "entity-relationship",
+   "a_이름": "엔티티와 관계",
+   "b": "html-entity",
+   "b_이름": "HTML 문자 참조",
+   "판정": "다르다",
+   "이유": "ER 엔티티와 HTML 문자 엔티티는 동음이의어"
+  },
+  {
+   "a": "entity-relationship",
+   "a_이름": "엔티티와 관계",
+   "b": "jpa",
+   "b_이름": "자바 영속성 API",
+   "판정": "다르다",
+   "이유": "ER 모형과 JPA는 다름; @Entity는 JPA 어노테이션"
+  },
+  {
+   "a": "error-bar",
+   "a_이름": "오차 막대",
+   "b": "error-bars",
+   "b_이름": "오차 막대",
+   "판정": "같다",
+   "이유": "같은 오차 막대"
+  },
+  {
+   "a": "error-handling",
+   "a_이름": "예외 처리",
+   "b": "exception-handling",
+   "b_이름": "예외 처리",
+   "판정": "같다",
+   "이유": "같은 예외 처리"
+  },
+  {
+   "a": "feature",
+   "a_이름": "특성",
+   "b": "feature-branch",
+   "b_이름": "기능 브랜치",
+   "판정": "다르다",
+   "이유": "ML 특성과 기능 브랜치는 동음이의어"
+  },
+  {
+   "a": "feature",
+   "a_이름": "특성",
+   "b": "field",
+   "b_이름": "멤버 변수(필드)",
+   "판정": "다르다",
+   "이유": "ML 특성과 Java 필드는 다른 영역의 속성"
+  },
+  {
+   "a": "feature",
+   "a_이름": "특성",
+   "b": "html-attribute",
+   "b_이름": "HTML 속성",
+   "판정": "다르다",
+   "이유": "ML 특성과 HTML 속성은 동음이의어"
+  },
+  {
+   "a": "field",
+   "a_이름": "멤버 변수(필드)",
+   "b": "html-attribute",
+   "b_이름": "HTML 속성",
+   "판정": "다르다",
+   "이유": "Java 필드와 HTML 속성은 동음이의어"
+  },
+  {
+   "a": "field",
+   "a_이름": "멤버 변수(필드)",
+   "b": "property",
+   "b_이름": "프로퍼티",
+   "판정": "다르다",
+   "이유": "자바 필드와 파이썬 @property 관리 속성은 다름"
+  },
+  {
+   "a": "field",
+   "a_이름": "멤버 변수(필드)",
+   "b": "pydantic",
+   "b_이름": "Pydantic",
+   "판정": "다르다",
+   "이유": "클래스 필드와 Pydantic 라이브러리는 다름; Field는 Pydantic의 함수명일 뿐"
+  },
+  {
+   "a": "field",
+   "a_이름": "멤버 변수(필드)",
+   "b": "thymeleaf-utility-objects",
+   "b_이름": "타임리프 유틸리티 객체",
+   "판정": "다르다",
+   "이유": "자바 필드와 타임리프 #fields 유틸리티 객체는 표기만 겹침"
+  },
+  {
+   "a": "figma-frame-layer",
+   "a_이름": "프레임과 레이어",
+   "b": "layer-caching",
+   "b_이름": "레이어 캐싱",
+   "판정": "다르다",
+   "이유": "Figma 레이어와 Docker 레이어 캐싱은 동음이의"
+  },
+  {
+   "a": "figma-frame-layer",
+   "a_이름": "프레임과 레이어",
+   "b": "maven-coordinates",
+   "b_이름": "메이븐 좌표",
+   "판정": "다르다",
+   "이유": "Figma 그룹과 Maven groupId는 동음이의"
+  },
+  {
+   "a": "final-variable",
+   "a_이름": "상수(final 변수)",
+   "b": "tensor-container",
+   "b_이름": "텐서 객체(TensorFlow)",
+   "판정": "다르다",
+   "이유": "자바 final 상수와 tf.constant 텐서 자료형은 다름"
+  },
+  {
+   "a": "function-calling",
+   "a_이름": "함수 호출(LLM)",
+   "b": "method-call",
+   "b_이름": "함수 호출",
+   "판정": "다르다",
+   "이유": "LLM 함수 호출(tool use)과 프로그래밍 언어의 함수 호출식은 동음이의"
+  },
+  {
+   "a": "generalization",
+   "a_이름": "일반화",
+   "b": "is-a-relationship",
+   "b_이름": "IS-A 관계",
+   "판정": "다르다",
+   "이유": "ML 일반화 성능과 객체지향 일반화(is-a) 관계는 동음이의"
+  },
+  {
+   "a": "git-config",
+   "a_이름": "Git 환경 설정",
+   "b": "image-tag",
+   "b_이름": "이미지 태그",
+   "판정": "다르다",
+   "이유": "git config --local 범위와 이미지 태그 예시 local은 무관"
+  },
+  {
+   "a": "git-config",
+   "a_이름": "Git 환경 설정",
+   "b": "variable-scope",
+   "b_이름": "변수의 유효 범위",
+   "판정": "다르다",
+   "이유": "git config 범위 옵션과 프로그래밍 변수 스코프 키워드는 다름"
+  },
+  {
+   "a": "git-push",
+   "a_이름": "git push",
+   "b": "workflow-trigger",
+   "b_이름": "워크플로우 트리거",
+   "판정": "다르다",
+   "이유": "git push 명령과 워크플로 트리거 이벤트는 다름; push는 트리거 예시"
+  },
+  {
+   "a": "git-repository",
+   "a_이름": "저장소",
+   "b": "stereotype-annotation",
+   "b_이름": "스테레오타입 어노테이션",
+   "판정": "다르다",
+   "이유": "Git 저장소와 스프링 @Repository 어노테이션은 동음이의"
+  },
+  {
+   "a": "github-action",
+   "a_이름": "액션(GitHub Actions)",
+   "b": "redux-action",
+   "b_이름": "액션(Redux)",
+   "판정": "다르다",
+   "이유": "GitHub Actions 액션과 Redux 액션은 동음이의"
+  },
+  {
+   "a": "github-action",
+   "a_이름": "액션(GitHub Actions)",
+   "b": "reinforcement-learning",
+   "b_이름": "강화학습",
+   "판정": "다르다",
+   "이유": "GitHub 액션과 강화학습의 행동(action)은 동음이의"
+  },
+  {
+   "a": "github-action",
+   "a_이름": "액션(GitHub Actions)",
+   "b": "reusable-action",
+   "b_이름": "액션",
+   "판정": "같다",
+   "이유": "둘 다 uses로 부르는 GitHub Actions 재사용 액션"
+  },
+  {
+   "a": "github-issue",
+   "a_이름": "깃허브 이슈",
+   "b": "github-issues",
+   "b_이름": "Issues",
+   "판정": "같다",
+   "이유": "둘 다 GitHub 저장소의 이슈 추적 항목"
+  },
+  {
+   "a": "github-secret",
+   "a_이름": "깃허브 시크릿",
+   "b": "github-secrets",
+   "b_이름": "GitHub Secrets",
+   "판정": "같다",
+   "이유": "둘 다 GitHub Actions에서 암호화 저장해 쓰는 비밀 값"
+  },
+  {
+   "a": "gradient-boosting",
+   "a_이름": "그래디언트 부스팅",
+   "b": "gradient-boosting-machine",
+   "b_이름": "그래디언트 부스팅",
+   "판정": "같다",
+   "이유": "둘 다 그래디언트 부스팅 머신 알고리즘"
+  },
+  {
+   "a": "guideline-antialias",
+   "a_이름": "안티앨리어싱 적용 지침",
+   "b": "guideline-cornsweet-contour",
+   "b_이름": "콘스위트 윤곽선 사용 지침",
+   "판정": "다르다",
+   "이유": "안티앨리어싱 지침과 콘스위트 윤곽선 지침은 다른 표의 다른 Note"
+  },
+  {
+   "a": "guideline-avoid-flicker-gratings",
+   "a_이름": "고대비 격자·깜박임 회피 지침",
+   "b": "guideline-avoid-grayscale-coding",
+   "b_이름": "회색조 수치 코딩 제한 지침",
+   "판정": "다르다",
+   "이유": "깜박임 회피 지침과 회색조 코딩 지침은 다른 표의 Note 1"
+  },
+  {
+   "a": "guideline-color-symbol-coding",
+   "a_이름": "색 기호 코딩 지침",
+   "b": "guideline-glyph-quantity",
+   "b_이름": "글리프 수량 표현 지침",
+   "판정": "다르다",
+   "이유": "색 기호 코딩 지침과 글리프 수량 지침은 다른 표의 Notes 7-9"
+  },
+  {
+   "a": "guideline-gestalt-layout",
+   "a_이름": "게슈탈트 기반 배치 지침",
+   "b": "guideline-popout-highlighting",
+   "b_이름": "팝아웃 강조 지침",
+   "판정": "다르다",
+   "이유": "게슈탈트 배치 지침과 팝아웃 강조 지침은 다른 표의 Notes 1-6"
+  },
+  {
+   "a": "guideline-low-contrast-for-subtle-gradation",
+   "a_이름": "미묘한 음영 판독용 저대비 배경 지침",
+   "b": "guideline-standardize-symbols",
+   "b_이름": "그래픽 기호 표준화 지침",
+   "판정": "다르다",
+   "이유": "저대비 배경 지침과 기호 표준화 지침은 다른 표의 Note 4"
+  },
+  {
+   "a": "hallucination",
+   "a_이름": "할루시네이션",
+   "b": "llm-hallucination",
+   "b_이름": "환각",
+   "판정": "같다",
+   "이유": "둘 다 LLM이 근거 없는 내용을 그럴듯하게 생성하는 현상"
+  },
+  {
+   "a": "head",
+   "a_이름": "HEAD",
+   "b": "head-ref",
+   "b_이름": "HEAD",
+   "판정": "같다",
+   "이유": "둘 다 Git의 현재 체크아웃 참조 HEAD"
+  },
+  {
+   "a": "head",
+   "a_이름": "HEAD",
+   "b": "summary-statistics",
+   "b_이름": "요약 통계",
+   "판정": "다르다",
+   "이유": "Git HEAD와 pandas head() 메서드는 동음이의"
+  },
+  {
+   "a": "head-ref",
+   "a_이름": "HEAD",
+   "b": "summary-statistics",
+   "b_이름": "요약 통계",
+   "판정": "다르다",
+   "이유": "Git HEAD와 pandas head() 메서드는 동음이의"
+  },
+  {
+   "a": "hf-transformers-pipeline",
+   "a_이름": "Transformers 파이프라인",
+   "b": "ml-pipeline",
+   "b_이름": "파이프라인",
+   "판정": "다르다",
+   "이유": "HF Transformers pipeline API와 sklearn Pipeline은 다름"
+  },
+  {
+   "a": "hf-transformers-pipeline",
+   "a_이름": "Transformers 파이프라인",
+   "b": "pipeline",
+   "b_이름": "파이프라인",
+   "판정": "다르다",
+   "이유": "HF Transformers pipeline API와 CI/CD 파이프라인은 다름"
+  },
+  {
+   "a": "html-entity",
+   "a_이름": "HTML 문자 참조",
+   "b": "jpa",
+   "b_이름": "자바 영속성 API",
+   "판정": "다르다",
+   "이유": "HTML 문자 엔티티와 JPA 엔티티는 동음이의"
+  },
+  {
+   "a": "http-method",
+   "a_이름": "HTTP 메서드",
+   "b": "mapper-xml",
+   "b_이름": "매퍼 XML",
+   "판정": "다르다",
+   "이유": "HTTP DELETE 메서드와 MyBatis <delete> 요소는 다름"
+  },
+  {
+   "a": "http-method",
+   "a_이름": "HTTP 메서드",
+   "b": "sql",
+   "b_이름": "SQL",
+   "판정": "다르다",
+   "이유": "HTTP DELETE와 SQL DELETE는 동음이의; 개별 명령은 개념의 동의어가 아님"
+  },
+  {
+   "a": "http-session",
+   "a_이름": "HTTP 세션",
+   "b": "orm-session",
+   "b_이름": "세션(작업 단위)",
+   "판정": "다르다",
+   "이유": "HTTP 세션과 ORM 세션(작업 단위)은 동음이의"
+  },
+  {
+   "a": "hugging-face-hub",
+   "a_이름": "허깅페이스 허브",
+   "b": "jwt",
+   "b_이름": "JSON 웹 토큰",
+   "판정": "다르다",
+   "이유": "HF 허브와 JWT는 다름; 액세스 토큰은 어느 쪽 동의어도 아님"
+  },
+  {
+   "a": "hyperlink",
+   "a_이름": "하이퍼링크",
+   "b": "url-fragment",
+   "b_이름": "URL 조각",
+   "판정": "다르다",
+   "이유": "하이퍼링크와 URL 조각은 다르나 anchor는 양쪽에서 쓰이는 관용어"
+  },
+  {
+   "a": "hyperparameter",
+   "a_이름": "하이퍼파라미터",
+   "b": "model-weights",
+   "b_이름": "가중치",
+   "판정": "다르다",
+   "이유": "하이퍼파라미터와 학습되는 가중치(파라미터)는 다름"
+  },
+  {
+   "a": "hyperparameter",
+   "a_이름": "하이퍼파라미터",
+   "b": "parameter",
+   "b_이름": "매개변수",
+   "판정": "다르다",
+   "이유": "하이퍼파라미터와 함수 매개변수/모수는 다름"
+  },
+  {
+   "a": "hyperparameter",
+   "a_이름": "하이퍼파라미터",
+   "b": "tool-schema",
+   "b_이름": "도구 정의 스키마",
+   "판정": "다르다",
+   "이유": "하이퍼파라미터와 도구 스키마의 parameters 필드는 다름"
+  },
+  {
+   "a": "ide",
+   "a_이름": "통합 개발 환경",
+   "b": "integrated-development-environment",
+   "b_이름": "통합 개발 환경",
+   "판정": "같다",
+   "이유": "둘 다 통합 개발 환경"
+  },
+  {
+   "a": "image-tag",
+   "a_이름": "이미지 태그",
+   "b": "variable-scope",
+   "b_이름": "변수의 유효 범위",
+   "판정": "다르다",
+   "이유": "이미지 태그 예시 local과 변수 스코프 local 키워드는 무관"
+  },
+  {
+   "a": "index-database",
+   "a_이름": "인덱스(데이터베이스)",
+   "b": "pandas-index",
+   "b_이름": "인덱스(pandas)",
+   "판정": "다르다",
+   "이유": "DB 색인과 pandas Index는 동음이의"
+  },
+  {
+   "a": "index-database",
+   "a_이름": "인덱스(데이터베이스)",
+   "b": "staging-area",
+   "b_이름": "스테이징 영역",
+   "판정": "다르다",
+   "이유": "DB 색인과 Git 인덱스(스테이징 영역)는 동음이의"
+  },
+  {
+   "a": "index-of-difficulty",
+   "a_이름": "난이도 지수",
+   "b": "intrusion-detection-system",
+   "b_이름": "침입 탐지 시스템",
+   "판정": "다르다",
+   "이유": "피츠 법칙 난이도 지수 ID와 침입 탐지 시스템 IDS는 무관"
+  },
+  {
+   "a": "indicator-of-compromise",
+   "a_이름": "침해지표",
+   "b": "inversion-of-control",
+   "b_이름": "제어의 역전",
+   "판정": "다르다",
+   "이유": "침해지표 IoC와 제어의 역전 IoC는 동음이의 약어"
+  },
+  {
+   "a": "inference",
+   "a_이름": "추론",
+   "b": "inference-ml",
+   "b_이름": "추론(머신러닝)",
+   "판정": "같다",
+   "이유": "둘 다 학습된 모델로 새 입력을 예측하는 단계"
+  },
+  {
+   "a": "instance",
+   "a_이름": "인스턴스",
+   "b": "object-instance",
+   "b_이름": "객체(인스턴스)",
+   "판정": "같다",
+   "이유": "둘 다 클래스로부터 메모리에 만든 개별 객체"
+  },
+  {
+   "a": "interface",
+   "a_이름": "인터페이스",
+   "b": "java-interface",
+   "b_이름": "인터페이스",
+   "판정": "같다",
+   "이유": "둘 다 자바 인터페이스"
+  },
+  {
+   "a": "jdbc-template",
+   "a_이름": "JdbcTemplate",
+   "b": "mapper-xml",
+   "b_이름": "매퍼 XML",
+   "판정": "다르다",
+   "이유": "JdbcTemplate.update 메서드와 MyBatis <update> 요소는 다름"
+  },
+  {
+   "a": "jdbc-template",
+   "a_이름": "JdbcTemplate",
+   "b": "select-statement",
+   "b_이름": "SELECT 문",
+   "판정": "다르다",
+   "이유": "JdbcTemplate.query 메서드와 SELECT 문은 다름"
+  },
+  {
+   "a": "jdbc-template",
+   "a_이름": "JdbcTemplate",
+   "b": "sql",
+   "b_이름": "SQL",
+   "판정": "다르다",
+   "이유": "JdbcTemplate와 SQL 언어는 다름; update는 메서드명"
+  },
+  {
+   "a": "job",
+   "a_이름": "잡",
+   "b": "workflow-job",
+   "b_이름": "잡",
+   "판정": "같다",
+   "이유": "둘 다 GitHub Actions 워크플로의 job"
+  },
+  {
+   "a": "k-means",
+   "a_이름": "K-평균",
+   "b": "label",
+   "b_이름": "레이블",
+   "판정": "다르다",
+   "이유": "K-평균 labels_ 속성과 지도학습 레이블은 다름"
+  },
+  {
+   "a": "keras-training-loop",
+   "a_이름": "Keras 학습 메서드",
+   "b": "yfinance",
+   "b_이름": "yfinance",
+   "판정": "다르다",
+   "이유": "Keras History 객체와 yfinance history()는 동음이의"
+  },
+  {
+   "a": "knowledge-cutoff",
+   "a_이름": "지식 컷오프",
+   "b": "llm-knowledge-cutoff",
+   "b_이름": "학습 시점 한계",
+   "판정": "같다",
+   "이유": "둘 다 학습 데이터 시점 이후를 모르는 LLM 한계"
+  },
+  {
+   "a": "langchain-tool-decorator",
+   "a_이름": "@tool 데코레이터",
+   "b": "pyproject-toml",
+   "b_이름": "pyproject.toml",
+   "판정": "다르다",
+   "이유": "LangChain @tool과 pyproject [tool] 테이블은 동음이의"
+  },
+  {
+   "a": "line-graph",
+   "a_이름": "선 그래프",
+   "b": "line-plot",
+   "b_이름": "선 그래프",
+   "판정": "같다",
+   "이유": "둘 다 점을 순서대로 이어 추세를 보이는 선 그래프"
+  },
+  {
+   "a": "log-scale",
+   "a_이름": "로그 척도",
+   "b": "logarithmic-scale",
+   "b_이름": "로그 축",
+   "판정": "같다",
+   "이유": "둘 다 로그 척도/축"
+  },
+  {
+   "a": "logged-model",
+   "a_이름": "기록된 모델",
+   "b": "maven-coordinates",
+   "b_이름": "메이븐 좌표",
+   "판정": "다르다",
+   "이유": "MLflow 아티팩트와 Maven artifactId는 동음이의"
+  },
+  {
+   "a": "machine-learning-model",
+   "a_이름": "기계학습 모델",
+   "b": "ml-model",
+   "b_이름": "머신러닝 모델",
+   "판정": "같다",
+   "이유": "둘 다 학습된 매개변수로 입력을 출력으로 계산하는 함수"
+  },
+  {
+   "a": "mapper-interface",
+   "a_이름": "매퍼 인터페이스",
+   "b": "namespace",
+   "b_이름": "네임스페이스",
+   "판정": "다르다",
+   "이유": "MyBatis namespace 속성과 파이썬 네임스페이스는 다름"
+  },
+  {
+   "a": "mapper-xml",
+   "a_이름": "매퍼 XML",
+   "b": "orm-query-api",
+   "b_이름": "ORM 조회 API",
+   "판정": "다르다",
+   "이유": "MyBatis <select> 요소와 SQLAlchemy select()는 다름"
+  },
+  {
+   "a": "maven-coordinates",
+   "a_이름": "메이븐 좌표",
+   "b": "ml-artifact",
+   "b_이름": "아티팩트",
+   "판정": "다르다",
+   "이유": "Maven artifactId와 ML 아티팩트는 동음이의"
+  },
+  {
+   "a": "message-role",
+   "a_이름": "메시지 역할",
+   "b": "message-roles",
+   "b_이름": "메시지 역할",
+   "판정": "같다",
+   "이유": "둘 다 LLM 대화 메시지의 역할 구분"
+  },
+  {
+   "a": "message-role",
+   "a_이름": "메시지 역할",
+   "b": "role",
+   "b_이름": "롤",
+   "판정": "다르다",
+   "이유": "LLM 메시지 역할과 DB 권한 롤은 동음이의"
+  },
+  {
+   "a": "message-role",
+   "a_이름": "메시지 역할",
+   "b": "role-prompting",
+   "b_이름": "역할 부여 프롬프트",
+   "판정": "다르다",
+   "이유": "메시지 role 필드와 역할 부여 프롬프팅은 다름"
+  },
+  {
+   "a": "min-max-normalization",
+   "a_이름": "정규화(최소-최대)",
+   "b": "normalization",
+   "b_이름": "정규화",
+   "판정": "다르다",
+   "이유": "최소-최대 정규화(스케일링)와 DB 정규화는 동음이의"
+  },
+  {
+   "a": "min-max-normalization",
+   "a_이름": "정규화(최소-최대)",
+   "b": "regularization",
+   "b_이름": "규제(머신러닝)",
+   "판정": "다르다",
+   "이유": "최소-최대 정규화와 규제(regularization)는 동음이의"
+  },
+  {
+   "a": "ml-pipeline",
+   "a_이름": "파이프라인",
+   "b": "pipeline",
+   "b_이름": "파이프라인",
+   "판정": "다르다",
+   "이유": "sklearn Pipeline과 CI/CD 파이프라인은 동음이의"
+  },
+  {
+   "a": "ml-run",
+   "a_이름": "실행",
+   "b": "step",
+   "b_이름": "스텝",
+   "판정": "다르다",
+   "이유": "ML 실험 run과 워크플로 step의 run 키는 동음이의"
+  },
+  {
+   "a": "ml-run",
+   "a_이름": "실행",
+   "b": "workflow-step",
+   "b_이름": "스텝",
+   "판정": "다르다",
+   "이유": "ML 실험 run과 워크플로 step의 run 키는 동음이의"
+  },
+  {
+   "a": "model-accuracy",
+   "a_이름": "정확도",
+   "b": "validation-artifact",
+   "b_이름": "검증 아티팩트",
+   "판정": "다르다",
+   "이유": "정확도 지표와 검증 산출 파일은 다름; metrics.json은 파일 이름"
+  },
+  {
+   "a": "model-and-view",
+   "a_이름": "모델과 뷰 반환",
+   "b": "view",
+   "b_이름": "뷰",
+   "판정": "다르다",
+   "이유": "Spring MVC의 모델·뷰 반환과 DB 가상 테이블 뷰는 동음이의어"
+  },
+  {
+   "a": "model-performance-threshold",
+   "a_이름": "모델 성능 임계값 검증",
+   "b": "model-validation-gate",
+   "b_이름": "모델 품질 검증 게이트",
+   "판정": "같다",
+   "이유": "둘 다 지표 임계값 미달 시 테스트를 실패시켜 배포를 막는 자동 검증"
+  },
+  {
+   "a": "model-persistence",
+   "a_이름": "모델 저장",
+   "b": "model-serialization",
+   "b_이름": "모델 직렬화",
+   "판정": "같다",
+   "이유": "학습 모델을 파일로 저장해 다시 불러 쓰는 같은 일"
+  },
+  {
+   "a": "model-weights",
+   "a_이름": "가중치",
+   "b": "parameter",
+   "b_이름": "매개변수",
+   "판정": "다르다",
+   "이유": "신경망 가중치와 통계 모수·함수 매개변수는 동음이의어"
+  },
+  {
+   "a": "model-weights",
+   "a_이름": "가중치",
+   "b": "tool-schema",
+   "b_이름": "도구 정의 스키마",
+   "판정": "다르다",
+   "이유": "모델 가중치와 도구 정의 스키마의 parameters 필드는 무관"
+  },
+  {
+   "a": "monitor-gamma",
+   "a_이름": "모니터 감마",
+   "b": "xgboost",
+   "b_이름": "XGBoost",
+   "판정": "다르다",
+   "이유": "모니터 감마와 XGBoost 하이퍼파라미터 gamma는 동음이의어; gamma는 XGBoost 자체의 이름이 아님"
+  },
+  {
+   "a": "mvc",
+   "a_이름": "MVC 패턴",
+   "b": "mvc-pattern",
+   "b_이름": "MVC 패턴",
+   "판정": "같다",
+   "이유": "모델·뷰·컨트롤러 분리 아키텍처 패턴으로 같음"
+  },
+  {
+   "a": "normalization",
+   "a_이름": "정규화",
+   "b": "regularization",
+   "b_이름": "규제(머신러닝)",
+   "판정": "다르다",
+   "이유": "DB 정규화와 머신러닝 규제(정규화)는 동음이의어"
+  },
+  {
+   "a": "numerical-variable",
+   "a_이름": "수치형 변수",
+   "b": "quantitative-variable",
+   "b_이름": "정량 변수",
+   "판정": "같다",
+   "이유": "수치형 변수와 정량 변수는 같은 개념"
+  },
+  {
+   "a": "numpy-dtype",
+   "a_이름": "NumPy 자료형",
+   "b": "object",
+   "b_이름": "객체",
+   "판정": "다르다",
+   "이유": "NumPy dtype의 object는 dtype 값 이름이고 자바 객체와 무관"
+  },
+  {
+   "a": "numpy-dtype",
+   "a_이름": "NumPy 자료형",
+   "b": "object-class",
+   "b_이름": "Object 클래스",
+   "판정": "다르다",
+   "이유": "NumPy dtype과 java.lang.Object 클래스는 무관"
+  },
+  {
+   "a": "numpy-dtype",
+   "a_이름": "NumPy 자료형",
+   "b": "object-instance",
+   "b_이름": "객체(인스턴스)",
+   "판정": "다르다",
+   "이유": "NumPy dtype과 클래스 인스턴스로서의 객체는 무관"
+  },
+  {
+   "a": "object",
+   "a_이름": "객체",
+   "b": "object-instance",
+   "b_이름": "객체(인스턴스)",
+   "판정": "같다",
+   "이유": "객체와 객체(인스턴스)는 클래스로 만든 개별 실체로 같은 개념"
+  },
+  {
+   "a": "oidc-federation",
+   "a_이름": "OIDC 인증",
+   "b": "spring-tool-suite",
+   "b_이름": "스프링 툴 스위트",
+   "판정": "다르다",
+   "이유": "STS(AWS Security Token Service)와 Spring Tool Suite는 동음이의어; STS는 연동 방식 자체의 이름도 아님"
+  },
+  {
+   "a": "oidc-federation",
+   "a_이름": "OIDC 인증",
+   "b": "streamlit",
+   "b_이름": "스트림릿",
+   "판정": "다르다",
+   "이유": "OIDC 연동과 Streamlit의 st는 정규화 충돌로 생긴 무관한 겹침"
+  },
+  {
+   "a": "optimizer",
+   "a_이름": "옵티마이저",
+   "b": "query-optimizer",
+   "b_이름": "옵티마이저(DBMS)",
+   "판정": "다르다",
+   "이유": "학습 옵티마이저와 DBMS 질의 옵티마이저는 동음이의어"
+  },
+  {
+   "a": "orm-query-api",
+   "a_이름": "ORM 조회 API",
+   "b": "tensor",
+   "b_이름": "텐서",
+   "판정": "다르다",
+   "이유": "SQLAlchemy scalars 메서드와 텐서의 0차 스칼라는 무관"
+  },
+  {
+   "a": "orm-session",
+   "a_이름": "세션(작업 단위)",
+   "b": "web-scope",
+   "b_이름": "웹 스코프",
+   "판정": "다르다",
+   "이유": "ORM 세션(작업 단위)과 HTTP 세션 빈 스코프는 동음이의어"
+  },
+  {
+   "a": "output-format-instruction",
+   "a_이름": "출력 형식 지정",
+   "b": "output-formatting",
+   "b_이름": "출력 형식 지정",
+   "판정": "같다",
+   "이유": "결과 구조를 프롬프트에 명시하는 같은 프롬프팅 기법"
+  },
+  {
+   "a": "package",
+   "a_이름": "패키지",
+   "b": "plsql-package",
+   "b_이름": "패키지(PL/SQL)",
+   "판정": "다르다",
+   "이유": "자바·파이썬 패키지와 PL/SQL 패키지는 동음이의어"
+  },
+  {
+   "a": "package-private-access",
+   "a_이름": "default 접근(패키지 접근)",
+   "b": "switch-statement",
+   "b_이름": "switch-case 문",
+   "판정": "다르다",
+   "이유": "default 접근 제어와 switch의 default 레이블은 동음이의어"
+  },
+  {
+   "a": "pair-plot",
+   "a_이름": "산점도 행렬",
+   "b": "scatterplot-matrix",
+   "b_이름": "산점도 행렬",
+   "판정": "같다",
+   "이유": "pair plot은 산점도 행렬과 같은 그래프"
+  },
+  {
+   "a": "pandas-index",
+   "a_이름": "인덱스(pandas)",
+   "b": "staging-area",
+   "b_이름": "스테이징 영역",
+   "판정": "다르다",
+   "이유": "pandas 인덱스와 Git 스테이징 영역(인덱스)은 동음이의어"
+  },
+  {
+   "a": "parameter",
+   "a_이름": "매개변수",
+   "b": "population-parameter",
+   "b_이름": "모수",
+   "판정": "다르다",
+   "이유": "함수 매개변수와 통계 모수는 동음이의어; parameter의 viz_b 변형만 모수이므로 그쪽은 population-parameter로 옮겨야 함"
+  },
+  {
+   "a": "parameter",
+   "a_이름": "매개변수",
+   "b": "tool-schema",
+   "b_이름": "도구 정의 스키마",
+   "판정": "다르다",
+   "이유": "매개변수/모수와 도구 정의 스키마는 다른 개념"
+  },
+  {
+   "a": "persona",
+   "a_이름": "페르소나",
+   "b": "role-prompting",
+   "b_이름": "역할 부여 프롬프트",
+   "판정": "다르다",
+   "이유": "UX 페르소나(대표 사용자 프로필)와 역할 부여 프롬프트는 다름"
+  },
+  {
+   "a": "personal-access-token",
+   "a_이름": "개인 액세스 토큰",
+   "b": "token",
+   "b_이름": "토큰",
+   "판정": "다르다",
+   "이유": "GitHub 인증 토큰과 LLM 텍스트 토큰은 동음이의어"
+  },
+  {
+   "a": "pivot",
+   "a_이름": "피벗",
+   "b": "pivot-table",
+   "b_이름": "피벗 테이블",
+   "판정": "다르다",
+   "이유": "린 스타트업 피벗·SQL PIVOT과 pandas 피벗 테이블은 다름(SQL PIVOT과는 연관)"
+  },
+  {
+   "a": "port-binding",
+   "a_이름": "포트 바인딩",
+   "b": "port-mapping",
+   "b_이름": "포트 매핑",
+   "판정": "같다",
+   "이유": "-p로 호스트 포트와 컨테이너 포트를 잇는 같은 설정"
+  },
+  {
+   "a": "pr-checks",
+   "a_이름": "PR Checks",
+   "b": "status-check",
+   "b_이름": "상태 검사",
+   "판정": "같다",
+   "이유": "PR에 붙는 CI 결과 표시로 같음"
+  },
+  {
+   "a": "precision",
+   "a_이름": "정밀도",
+   "b": "precision-metric",
+   "b_이름": "정밀도(분류)",
+   "판정": "같다",
+   "이유": "TP/(TP+FP)로 같은 분류 지표"
+  },
+  {
+   "a": "private-modifier",
+   "a_이름": "private",
+   "b": "repository-visibility",
+   "b_이름": "저장소 공개 범위",
+   "판정": "다르다",
+   "이유": "자바 private 접근 제어자와 GitHub 저장소 공개 범위는 동음이의어"
+  },
+  {
+   "a": "proportion-chart",
+   "a_이름": "비율 시각화",
+   "b": "proportion-visualization",
+   "b_이름": "비율 시각화",
+   "판정": "같다",
+   "이유": "전체를 부분으로 나누어 보이는 같은 시각화 유형"
+  },
+  {
+   "a": "public-modifier",
+   "a_이름": "public",
+   "b": "repository-visibility",
+   "b_이름": "저장소 공개 범위",
+   "판정": "다르다",
+   "이유": "자바 public 접근 제어자와 GitHub 저장소 공개 범위는 동음이의어"
+  },
+  {
+   "a": "pydantic",
+   "a_이름": "Pydantic",
+   "b": "thymeleaf-utility-objects",
+   "b_이름": "타임리프 유틸리티 객체",
+   "판정": "다르다",
+   "이유": "Pydantic Field와 Thymeleaf #fields 객체는 무관"
+  },
+  {
+   "a": "python-virtual-environment",
+   "a_이름": "파이썬 가상환경",
+   "b": "virtual-environment",
+   "b_이름": "가상환경",
+   "판정": "같다",
+   "이유": "파이썬 패키지를 프로젝트별로 격리하는 같은 실행 환경"
+  },
+  {
+   "a": "react",
+   "a_이름": "리액트",
+   "b": "react-prompting",
+   "b_이름": "ReAct",
+   "판정": "다르다",
+   "이유": "React UI 라이브러리와 ReAct 프롬프팅 기법은 동음이의어"
+  },
+  {
+   "a": "recall",
+   "a_이름": "회상",
+   "b": "recall-metric",
+   "b_이름": "재현율",
+   "판정": "다르다",
+   "이유": "recall에 기억 인출(회상) 변형이 섞여 있어 동음이의어; aisec 재현율 변형만 recall-metric과 같음"
+  },
+  {
+   "a": "recall",
+   "a_이름": "회상",
+   "b": "roc-curve",
+   "b_이름": "ROC 곡선",
+   "판정": "다르다",
+   "이유": "기억 회상/재현율과 ROC 곡선은 다름; TPR은 재현율의 이름이지 곡선의 이름이 아님"
+  },
+  {
+   "a": "redux-action",
+   "a_이름": "액션(Redux)",
+   "b": "reusable-action",
+   "b_이름": "액션",
+   "판정": "다르다",
+   "이유": "Redux 액션 객체와 GitHub Actions 액션은 동음이의어"
+  },
+  {
+   "a": "regularization",
+   "a_이름": "규제(머신러닝)",
+   "b": "regulation",
+   "b_이름": "규제",
+   "판정": "다르다",
+   "이유": "머신러닝 규제(regularization)와 법적 규제(regulation)는 동음이의어"
+  },
+  {
+   "a": "reinforcement-learning",
+   "a_이름": "강화학습",
+   "b": "reusable-action",
+   "b_이름": "액션",
+   "판정": "다르다",
+   "이유": "강화학습과 GitHub Actions 액션은 무관; action은 강화학습 구성 요소 이름"
+  },
+  {
+   "a": "role",
+   "a_이름": "롤",
+   "b": "role-prompting",
+   "b_이름": "역할 부여 프롬프트",
+   "판정": "다르다",
+   "이유": "DB 권한 집합 롤과 역할 부여 프롬프트는 동음이의어"
+  },
+  {
+   "a": "rollback",
+   "a_이름": "롤백",
+   "b": "transaction",
+   "b_이름": "트랜잭션",
+   "판정": "다르다",
+   "이유": "배포 롤백(이전 리비전 복귀)과 DB 트랜잭션 롤백은 다른 개념"
+  },
+  {
+   "a": "row",
+   "a_이름": "행",
+   "b": "tuple-type",
+   "b_이름": "튜플",
+   "판정": "다르다",
+   "이유": "관계 DB의 행(튜플)과 파이썬 tuple 자료형은 동음이의어"
+  },
+  {
+   "a": "run-parameter-metric",
+   "a_이름": "파라미터와 메트릭 기록",
+   "b": "train-test-split",
+   "b_이름": "훈련·테스트 분할",
+   "판정": "다르다",
+   "이유": "run 파라미터 기록과 훈련·테스트 분할은 다름; test_size는 예시 파라미터"
+  },
+  {
+   "a": "scatter-plot",
+   "a_이름": "산점도",
+   "b": "scatterplot",
+   "b_이름": "산점도",
+   "판정": "같다",
+   "이유": "두 정량 변수를 점으로 찍는 같은 차트"
+  },
+  {
+   "a": "scope-definition",
+   "a_이름": "범위 정의",
+   "b": "variable-scope",
+   "b_이름": "변수의 유효 범위",
+   "판정": "다르다",
+   "이유": "기획 범위 정의와 변수 유효 범위는 동음이의어"
+  },
+  {
+   "a": "softmax",
+   "a_이름": "소프트맥스",
+   "b": "softmax-function",
+   "b_이름": "소프트맥스 함수",
+   "판정": "같다",
+   "이유": "로짓을 합 1 확률로 바꾸는 같은 함수"
+  },
+  {
+   "a": "software-test",
+   "a_이름": "테스트",
+   "b": "software-testing",
+   "b_이름": "소프트웨어 테스트",
+   "판정": "같다",
+   "이유": "실행 결과를 기대값과 비교하는 같은 검증 활동"
+  },
+  {
+   "a": "spring-bean",
+   "a_이름": "스프링 빈",
+   "b": "spring-module",
+   "b_이름": "스프링 모듈",
+   "판정": "다르다",
+   "이유": "스프링 빈(관리 객체)과 spring-beans 모듈은 다른 개념"
+  },
+  {
+   "a": "spring-tool-suite",
+   "a_이름": "스프링 툴 스위트",
+   "b": "streamlit",
+   "b_이름": "스트림릿",
+   "판정": "다르다",
+   "이유": "Spring Tool Suite와 Streamlit(st)은 무관"
+  },
+  {
+   "a": "spring-tool-suite",
+   "a_이름": "스프링 툴 스위트",
+   "b": "temporary-credential-access",
+   "b_이름": "임시 자격 증명 접근",
+   "판정": "다르다",
+   "이유": "Spring Tool Suite와 AWS STS 임시 자격 증명은 동음이의어"
+  },
+  {
+   "a": "standard-scaling",
+   "a_이름": "표준화",
+   "b": "standardization",
+   "b_이름": "표준화",
+   "판정": "같다",
+   "이유": "평균 0·표준편차 1로 바꾸는 같은 스케일링"
+  },
+  {
+   "a": "statistic",
+   "a_이름": "통계량",
+   "b": "statistics",
+   "b_이름": "통계",
+   "판정": "다르다",
+   "이유": "통계량(표본 요약 값)과 통계(학문)는 다름"
+  },
+  {
+   "a": "step",
+   "a_이름": "스텝",
+   "b": "workflow-step",
+   "b_이름": "스텝",
+   "판정": "같다",
+   "이유": "잡 안의 run 또는 uses 작업 단위로 같음"
+  },
+  {
+   "a": "streamlit",
+   "a_이름": "스트림릿",
+   "b": "temporary-credential-access",
+   "b_이름": "임시 자격 증명 접근",
+   "판정": "다르다",
+   "이유": "Streamlit과 AWS STS 임시 자격 증명은 무관"
+  },
+  {
+   "a": "support-vector-machine",
+   "a_이름": "서포트 벡터 머신",
+   "b": "svm",
+   "b_이름": "서포트 벡터 머신",
+   "판정": "같다",
+   "이유": "마진 최대화 초평면 알고리즘으로 같음"
+  },
+  {
+   "a": "temperature",
+   "a_이름": "온도",
+   "b": "temperature-parameter",
+   "b_이름": "온도 매개변수",
+   "판정": "같다",
+   "이유": "토큰 확률 분포 날카로움을 조절하는 같은 생성 매개변수"
+  },
+  {
+   "a": "tensor-container",
+   "a_이름": "텐서 객체(TensorFlow)",
+   "b": "variable",
+   "b_이름": "변수",
+   "판정": "다르다",
+   "이유": "TensorFlow 텐서 자료형과 프로그래밍 변수는 다름; tf.Variable은 텐서형 이름"
+  },
+  {
+   "a": "text-chunk",
+   "a_이름": "청크(RAG)",
+   "b": "timestamped-transcript",
+   "b_이름": "타임스탬프 전사문",
+   "판정": "다르다",
+   "이유": "RAG 텍스트 청크와 음성 인식 타임스탬프 구간은 다름"
+  },
+  {
+   "a": "tool-schema",
+   "a_이름": "도구 정의 스키마",
+   "b": "transaction-propagation",
+   "b_이름": "트랜잭션 전파",
+   "판정": "다르다",
+   "이유": "JSON Schema required 필드와 트랜잭션 전파 REQUIRED는 동음이의어"
+  },
+  {
+   "a": "variable-type",
+   "a_이름": "변수 유형",
+   "b": "variable-type-statistics",
+   "b_이름": "변수 유형(통계)",
+   "판정": "같다",
+   "이유": "값의 성질에 따른 변수 분류로 같음"
+  },
+  {
+   "a": "web-scope",
+   "a_이름": "웹 스코프",
+   "b": "websocket",
+   "b_이름": "웹소켓",
+   "판정": "다르다",
+   "이유": "websocket 빈 스코프와 WebSocket 프로토콜은 다름"
+  }
+ ]
+}
