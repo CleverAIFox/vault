@@ -9,20 +9,18 @@ access: public
 basis: claim
 url: https://learn.microsoft.com/en-us/windows/package-manager/configuration/
 creator: ["Microsoft"]
-part_of: []
 claim: WinGet Configuration은 설치할 패키지와 PowerShell DSC 리소스로 적용할 설정을 YAML 파일 하나에 선언하고 winget configure로 적용·확인하며, winget configure는 WinGet v1.6.2631 이상이 필요하다.
 checked: 2026-12-25
-archive:
 ---
 # WinGet Configuration(Microsoft)
 
-> 한 줄 요약: 윈도우 기기 설정을 선언형 YAML 파일(`.winget`)로 적고 `winget configure`로 적용하는 Microsoft 공식 방식. dotfiles의 `windows/windows.winget` 근거다.
+> 한 줄 요약: Windows 기기 설정을 선언형 YAML 파일(`.winget`)로 적고 `winget configure`로 적용하는 Microsoft 공식 방식. dotfiles의 `windows/windows.winget` 근거다.
 
 ## 출처
 - Microsoft Learn, "WinGet Configuration"(ms.date 2026-12-18), "configure command (winget)"(ms.date 2026-07-19), "How to author a WinGet Configuration file"(…/configuration/create, ms.date 2023-09-28, 갱신 2026-03-27). 2026-12-25에 세 페이지를 직접 읽음.
 - 스키마 주소 `https://aka.ms/configuration-dsc-schema/`가 가리키는 곳과 microsoft/winget-cli 저장소의 `schemas/JSON/configuration` 폴더 목록, `gh release list -R microsoft/winget-cli`도 같은 날 확인.
 
-## 핵심 세 줄
+## 핵심
 1. 구성 파일은 YAML(JSON 스키마 있음)로 쓰고, PowerShell DSC로 OS 설정을, `winget configure`로 적용을 시작한다. 단계 순서가 아니라 원하는 최종 상태를 선언한다(Configuration FAQ).
 2. 리소스 순서는 결과에 영향이 없고 일부는 병렬로 돈다. 순서가 필요하면 `dependsOn`으로 적는다. assertion이 실패하면 그것에 기대는 리소스만 실패하고 나머지는 계속 진행하므로, 끝난 뒤 실패를 확인하는 것은 사용자 몫이다.
 3. 필요 조건은 Windows 10 1809(빌드 17763) 이상 또는 Windows 11, WinGet v1.6.2631 이상이다(configure command, Prerequisites). `test` 하위 명령은 시스템이 파일의 원하는 상태와 맞는지 본다.

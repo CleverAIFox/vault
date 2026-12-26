@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://doi.org/10.82487/ifla.40.2
 creator: ["IFLA FRBR Review Group", "Pat Riva", "Patrick Le Boeuf", "Maja Žumer"]
-part_of: []
 claim: 서지 자료를 기술하는 상위 개념 모델로, FRBR·FRAD·FRSAD를 하나로 합쳤다. 자료를 추상적 저작부터 개별 사본까지 층으로 나눠 기술한다.
 checked: 2026-12-24
-archive:
 ---
 # IFLA LRM
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: IFLA FRBR Review Group 통합 편집 그룹(Pat Riva, Patrick Le Boeuf, Maja Žumer). 2024년판(버전 2, 2024-07). 이전판은 2017-08판(파일 이름 기준 2017-12 수정본)
 
-## 핵심 세 줄
+## 핵심
 1. FRBR(자료), FRAD(전거), FRSAD(주제) 세 모델을 하나의 상위 개념 모델로 합쳤다.
 2. 자료를 추상적 저작에서 구체적 사본까지 네 층으로 나눠 본다: LRM-E2 Work, LRM-E3 Expression, LRM-E4 Manifestation, LRM-E5 Item(2017-12판 4.1절 표 4.2, pp.21-28에서 확인).
 3. IFLA 저장소에서 누구나 내려받을 수 있다.

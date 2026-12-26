@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://hermesagent.com/docs/user-guide/features/skills
 creator: ["Nous Research"]
-part_of: []
 claim: Hermes Agent는 저장소 안의 프로젝트 Skill을 hermes skills trust로 신뢰하기 전에는 읽지 않고, 이름이 겹치면 project → local → skills.create_dir → external_dirs 순서로 앞의 것을 쓴다.
 checked: 2026-12-25
-archive:
 ---
 # Hermes Agent Skills
 
@@ -22,7 +20,7 @@ archive:
 - Nous Research, Hermes Agent 문서 「Skills System」(User Guide › Features). 판·날짜 표시 없음. 2026-12-25에 페이지를 직접 읽음.
 - 공식 여부: GitHub NousResearch/hermes-agent README의 「Documentation」 표가 「Skills System」으로 이 페이지를 링크한다(2026-12-25 README 확인).
 
-## 핵심 세 줄
+## 핵심
 1. 기본 Skill 폴더는 `~/.hermes/skills/`이고, `skills.external_dirs`(`~/.hermes/config.yaml`)에 적은 폴더도 함께 읽는다. 없는 경로는 오류 없이 건너뛴다.
 2. 저장소 안의 `<project-root>/.hermes/skills/`와 `<project-root>/.agents/skills/`는 프로젝트 Skill이다. 처음에는 읽지 않고 알림만 보이며, `hermes skills trust [경로]`로 신뢰해야 읽는다. 신뢰한 루트는 `skills.trusted_project_dirs`에 저장된다.
 3. 같은 이름이 여러 곳에 있으면 project → local(`~/.hermes/skills/`) → `skills.create_dir` → `external_dirs` 순서로 앞의 것이 이기고, 가려진 쪽은 로그에 남는다.
@@ -44,4 +42,4 @@ archive:
 
 ## 어디에 쓸까
 - [[Hermes Agent 맥락 파일]]
-- [[Claude Code AGENTS.md 읽기]]
+- [[Claude Code AGENTS.md 읽기(Anthropic)]]
