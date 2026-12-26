@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api
 creator: ["GitHub"]
-part_of: []
 claim: GitHub REST API는 무인증 요청을 IP 단위로 시간당 60회, 개인 인증 요청을 시간당 5,000회로 제한하고, 커밋 파일 목록과 재귀 트리 응답에도 따로 개수 한도를 둔다.
 checked: 2026-12-25
-archive:
 ---
 # GitHub REST 요청 한도와 파일 목록 한도
 
@@ -24,7 +22,7 @@ archive:
 - GitHub, "REST API endpoints for Git trees"의 "Get a tree" 절 (https://docs.github.com/en/rest/git/trees), 날짜 표시 없음.
 - 확인 방법: 2026-12-25에 `https://docs.github.com/api/article/body?pathname=/en/rest/...`로 세 문서의 마크다운을 받아 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. 무인증 요청은 사용자나 앱이 아니라 요청을 보낸 IP 주소에 묶이고, 한도는 시간당 60회다. 개인 접근 토큰 등으로 인증하면 시간당 5,000회다("Primary rate limit for unauthenticated users", "...for authenticated users").
 2. 커밋 하나를 가져올 때(Get a commit) 바뀐 파일이 300개를 넘으면 나머지 파일은 페이지 링크 헤더로 나뉘어 오고, 최대 3000개까지다. 두 커밋 비교(Compare two commits)는 파일 목록을 첫 페이지에만 싣고, 비교 전체에서 최대 300개까지다.
 3. 재귀(`recursive`)로 트리를 받으면 항목 100,000개, 크기 7 MB가 한도다. 넘으면 응답의 `truncated`가 true가 되고, 하위 트리를 하나씩 재귀 없이 받아야 한다.

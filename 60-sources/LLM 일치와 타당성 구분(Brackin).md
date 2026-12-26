@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2601.20792
 creator: ["Thomas Brackin"]
-part_of: []
 claim: 여러 LLM의 분류 일치도(일관성)는 사람 주석과의 일치(타당성)와 다르며, 서로 다른 회사 모델도 학습 자료를 공유해 같은 맹점을 가질 수 있어 모델끼리의 일치가 타당성의 증거가 되지 않는다.
 checked: 2026-12-24
-archive:
 ---
 # LLM 일치와 타당성 구분(Brackin)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: Thomas Brackin. Jurisdiction as Structural Barrier: How Privacy Policy Organization May Reduce Visibility of Substantive Disclosures. arXiv 2601.20792 v1(2026-01-28), cs.CY
 
-## 핵심 세 줄
+## 핵심
 1. 세 모델의 일치는 만장일치 78.3%, Fleiss κ 0.858이었고, 사람 주석(OPP-115)과의 Cohen κ는 0.629였다.
 2. 저자는 일치도 지표(일관성)와 사람 기준 일치(타당성)를 섞어 읽지 말라고 적는다.
 3. 다른 회사 모델도 학습 자료를 공유해 법·규제 글에서 같은 맹점을 보일 수 있고, 그 일치는 공유된 학습 흔적일 수 있다.
