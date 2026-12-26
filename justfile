@@ -3,10 +3,11 @@ set positional-arguments
 default:
     @just --list
 
-# 클론 직후 한 번: 훅 설치, 스킬 링크
+# 클론 직후 한 번: 훅 설치, 스킬 링크, 비밀값이 키체인에 있는지 보기
 setup:
     pre-commit install
     python3 scripts/skills.py --link
+    python3 scripts/keychain.py list
 
 # 커밋 전 검사 전체 실행. 도구별 지침 파일은 git이 추적하지 않는 것까지 찾는다.
 check:
@@ -14,12 +15,18 @@ check:
     python3 .claude/hooks/guard.py --scan .
     python3 scripts/skills.py --check
 
+# 새 노트 뼈대를 만들고 그 노트를 검사해 알려 준다(막지 않음). 예: just note concept "단위 시험"
+note type title:
+    uv run --no-project --with pyyaml==6.0.5 python scripts/new_note.py "$1" "$2"
+
 # 변경을 브랜치로 커밋하고 PR을 열어 자동 병합을 켠 뒤, 필수 검사와 병합을 기다려 just sync
 # 근거를 두 번째 인자로 주거나 물음에 답한다. 본문을 더 쓰려면 SHIP_BODY_FILE=<파일>.
 # 예: just ship "docs: 원칙 7개 초안" "CleverAIFox/vault#38"
 ship msg evidence="":
     #!/usr/bin/env bash
     set -euo pipefail
+    # .env에 비밀값이 있으면 올리지 않는다. .env는 git이 추적하지 않아 커밋 훅만으로는 못 본다.
+    python3 scripts/keychain.py check-env
     if [[ -z "$(git status --porcelain)" ]]; then
         echo "커밋할 변경이 없습니다."
         exit 1
@@ -80,6 +87,10 @@ ship msg evidence="":
 
 # Renovate를 이 저장소에 바로 한 번 돌린다(대시보드 체크박스를 누른 뒤 등)
 # Renovate는 aind 저장소의 워크플로가 돌린다.
+# 비밀값: just secret list | set <이름> | run <명령...>. 목록은 secrets.txt, 값은 키체인
+secret *args:
+    python3 scripts/keychain.py "$@"
+
 renovate:
     #!/usr/bin/env bash
     set -euo pipefail
