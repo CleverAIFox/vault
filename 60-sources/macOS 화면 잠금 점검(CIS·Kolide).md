@@ -18,7 +18,7 @@ checked: 2026-12-25
 
 ## 출처
 - CIS, Apple macOS 벤치마크 목록 페이지(https://www.cisecurity.org/benchmark/apple_os). 2026-12-25에 읽음. 최근 판으로 macOS 27 Golden Gate 1.0.0, macOS 26 Tahoe 2.0.0, macOS 15.0 Sequoia 3.0.0 등이 있다. PDF는 비상업 용도로 무료라고 되어 있으나 내려받기 양식을 거쳐야 해 열지 않았다.
-- Tenable, "CIS Apple macOS 26 Tahoe v1.0.0 L1" 감사 파일 항목 2.11.2와 2.11.1(공개 페이지). CIS 벤치마크 본문을 옮긴 설명·조치 절이 있다. 2026-12-25에 직접 읽음. 이 감사 파일은 벤치마크 1.0.0 기준이고, CIS 목록의 최신판 2.0.0과 다르다.
+- Tenable, "CIS Apple macOS 26 Tahoe v1.0.0 L1" 감사 파일 항목 2.11.2와 2.11.1(공개 페이지). CIS 벤치마크 본문을 옮긴 설명·조치 절이 있다. 2026-12-25에 직접 읽음. 이 감사 파일은 벤치마크 1.0.0 기준이고, CIS 목록의 최신판 2.0.0과 다르다. CIS 벤치마크 원문은 열지 않았고, 이 감사 파일로 옮긴 자료를 읽음.
 - Kolide, "New Check/Inventory: macOS Screenlock", "How Kolide Built Its macOS Screenlock Check", 인벤토리 속성 "Mac Screenlock Configs" 페이지. 글에 날짜 표시 없음(본문의 sysadminctl 출력 시각이 2020-07-06). 2026-12-25에 직접 읽음.
 
 ## 핵심
