@@ -19,7 +19,7 @@ checked: 2026-12-26
 ## 출처
 - 기관: RabbitMQ(문서 원본 저작권 표기 Broadcom, Apache License 2.0)
 - 원제: Quorum Queues (RabbitMQ 4.4 문서)
-- 읽은 곳: 공식 저장소 rabbitmq/rabbitmq-website의 `versioned_docs/version-4.4/quorum-queues/index.md`(마지막 변경 커밋 44f3c56, 2026-11-18). 사용자 지시에 따라 이 원본을 읽었다(2026-12-26). 읽은 절: Overview, Dead Lettering(Activating at-least-once Dead-Lettering, Limitations, Caveats), Delayed Retry, Poison Message Handling(When is delivery count incremented?, Configuring the Limit), Data Safety, Repeatedly Requeued Deliveries. 복제 구성원 관리, 성능 조정, 자원 사용 절은 읽지 않았다.
+- 읽은 곳: 공식 저장소 rabbitmq/rabbitmq-website의 `versioned_docs/version-4.4/quorum-queues/index.md`(마지막 변경 커밋 44f3c56, 2026-11-18). 사용자 지시에 따라 이 원본을 읽었다(2026-12-26). 읽은 절: Overview, Dead Lettering(Activating at-least-once Dead-Lettering, Limitations, Caveats), Delayed Retry, Poison Message Handling(When is delivery count incremented?, Configuring the Limit), Data Safety, Repeatedly Requeued Deliveries, Consumer Timeout(2026-12-27). 복제 구성원 관리, 성능 조정, 자원 사용 절은 읽지 않았다.
 
 ## 핵심
 1. 쿼럼 대기열은 Raft 합의 알고리즘에 기반한 내구성 있는 복제 대기열이고, 복제되는 고가용 대기열이 필요할 때 기본 선택이다. 고전 대기열 미러링은 4.0부터 없어졌다(Overview).
@@ -30,7 +30,8 @@ checked: 2026-12-26
 6. **최소 한 번 데드레터링.** 고전적으로 클러스터에서 DLX 사용은 안전하지 않았다. 쿼럼 대기열은 내부 데드레터 소비자가 데드레터된 메시지를 발행자 확인을 켜고 대상 대기열에 발행하고, 확인을 받은 뒤에만 원래 대기열에서 확인(ack)한다. 기본 전략은 `at-most-once`다(Dead Lettering).
 7. 켜는 법: 정책에서 `dead-letter-strategy`를 `at-least-once`로, `overflow`를 `reject-publish`로 두고(기본 `drop-head`이면 `at-most-once`로 되돌아간다), `dead-letter-exchange`를 정하고, `stream_queue` 기능 플래그를 켠다. `max-length`나 `max-length-bytes`도 두라고 권한다(Activating at-least-once Dead-Lettering, Limitations).
 8. 주의: 메모리와 CPU를 더 쓴다. 대상 대기열이 오래 받지 못하면 원래 대기열이 데드레터된 메시지로만 찰 수 있다. 내부 소비자가 주기적으로 다시 시도하므로 DLX 대상 대기열에 중복이 생길 수 있다. 전략을 `at-most-once`로 바꾸면 아직 확인받지 못한 데드레터 메시지는 지워진다. 데드레터 메시지는 원래 전달 모드를 지키므로, 대상 대기열에서 재시작 뒤에도 남기려면 대상 대기열이 내구성 있고 메시지가 persistent여야 한다(Caveats).
-9. 발행자에게 확인된 메시지는 쿼럼 대기열을 맡은 노드의 과반이 영구히 사라지지 않는 한 잃지 않는다. 확인받지 못한 메시지에는 아무 안전도 보장하지 않는다(Data Safety).
+9. **소비자 시간 초과(4.3부터).** 확인하지 않은 메시지를 정한 시간보다 오래 쥔 소비자의 메시지는 대기열로 돌아가 다른 소비자에게 다시 배달된다. AMQP 0.9.1에서는 소비자가 취소되거나 채널이 `precondition_failed`로 닫힌다. 소비자 인자·대기열 인자 `x-consumer-timeout`, 정책 키 `consumer-timeout`, 전역 `consumer_timeout`(밀리초)으로 정한다. 네트워크 분할로 소비자 노드에 닿지 않을 때는 `consumer_disconnected_timeout`(기본 60초)만큼 기다린 뒤 돌려준다(Consumer Timeout).
+10. 발행자에게 확인된 메시지는 쿼럼 대기열을 맡은 노드의 과반이 영구히 사라지지 않는 한 잃지 않는다. 확인받지 못한 메시지에는 아무 안전도 보장하지 않는다(Data Safety).
 
 ## 내 생각
 - 한도는 "넘으면" 데드레터한다. 한도를 3으로 두면 실패한 배달이 세 번까지는 다시 배달되고, 네 번째 실패에서 횟수가 4가 되어 DLQ로 간다.
