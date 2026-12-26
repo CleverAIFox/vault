@@ -10,7 +10,7 @@ basis: claim
 url: https://sre.google/sre-book/automation-at-google/
 creator: ["Niall Murphy", "John Looney", "Michael Kacirek"]
 claim: 자동화의 첫째 가치는 일관성이고, 잘 정의된 범위에서만 써야 하며, 쓰는 사람이 만든 도구가 가장 잘 돈다.
-checked: 2026-12-25
+checked: 2026-12-26
 ---
 # Google 자동화의 진화(Murphy)
 
@@ -19,8 +19,8 @@ checked: 2026-12-25
 ## 출처
 - 저자: Niall Murphy, John Looney, Michael Kacirek. 편집 Betsy Beyer
 - 원제: The Evolution of Automation at Google (Site Reliability Engineering 7장)
-- 연도: 웹판 페이지의 저작권 표기가 2017년이다. 종이책 연도는 확인 필요다.
-- 확인 범위: 2026-12-25에 웹판 본문 앞쪽 약 4만 자를 읽었다. 뒤쪽은 읽지 못했다.
+- 연도: 웹판 페이지의 저작권 표기가 2017년이다("Copyright © 2017 Google, Inc. Published by O'Reilly Media, Inc."). 종이책 『Site Reliability Engineering: How Google Runs Production Systems』(Beyer·Jones·Petoff·Murphy 엮음)는 Google Research 출판물 페이지(https://research.google/pubs/site-reliability-engineering-how-google-runs-production-systems/)에 2016년 O'Reilly 책으로 올라 있다.
+- 확인 범위: 2026-12-25에 웹판 본문 앞쪽 약 4만 자를 읽었고, 2026-12-26에 장 끝(Recommendations 절과 상자 글 Automation: Enabling Failure at Scale)까지 읽었다.
 
 ## 핵심
 1. 사람은 같은 일을 똑같이 되풀이하지 못하므로 자동화의 첫째 가치는 일관성이다.
@@ -34,9 +34,13 @@ checked: 2026-12-25
 - 따로 관리하는 기동 자동화는 시스템이 바뀌면서 썩는다(bit rot).
 - 실패 사례: Bigtable 디스크를 고르는 가정 하나로 자동화가 한 클러스터의 자료를 지웠다.
 - 성공 사례: Ads MySQL 장애 조치 데몬은 95%의 경우 30초 안에 넘겼다.
+- 전문화(The Inclination to Specialize): 자동화를 능력(정확도), 지연(단계를 얼마나 빨리 실행하나), 관련성(실제 과정 중 자동화가 덮는 비율)으로 본다. "The most functional tools are usually written by those who use them."
+- 서비스별 기동(Service-Oriented Cluster-Turnup): 지연이 낮고 정확한 기동 과정을 얻었고, 변경 속도와 팀·서비스 수가 해마다 두 배로 늘어도 그 과정이 유지됐다.
+- 신뢰성(Reliability Is the Fundamental Feature): 자동화가 일상 일을 덮을수록 사람은 연습을 잃어, 자동화가 실패하면 시스템을 다루지 못한다. "Reliability is the fundamental feature"
+- 실패 사례(상자 글): 지울 기계 집합이 비어 있었는데 빈 집합을 "everything"을 뜻하는 특수값으로 썼다. 그래서 거의 모든 colo 기계를 Diskerase로 보냈다. 다시 설치하는 데 이틀 가까이 걸렸고, 그 뒤 속도 제한 같은 점검을 넣고 해체 흐름을 멱등으로 바꿨다.
 
 ## 내 생각
-- vault의 노트 검사기는 노트를 쓰는 사람이 만들고 고친다. 이 장의 마지막 교훈과 맞는다.
+- vault의 노트 검사기는 노트를 쓰는 사람이 만들고 고친다. 이 장 전문화 절의 교훈과 맞는다.
 
 ## 어디에 쓸까
 - [[증분 처리]]

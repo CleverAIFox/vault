@@ -10,7 +10,7 @@ basis: claim
 url: https://eslint.org/docs/latest/use/suppressions
 creator: ["ESLint"]
 claim: 위반이 많은 코드베이스에서 규칙을 error로 켜되, 지금 있는 위반은 억제 파일에 기록해 두고 새 코드의 위반만 막을 수 있다.
-checked: 2026-12-25
+checked: 2026-12-26
 ---
 # ESLint 일괄 억제(ESLint)
 
@@ -19,7 +19,7 @@ checked: 2026-12-25
 ## 출처
 - 기관: ESLint(OpenJS Foundation)
 - 원제: Bulk Suppressions
-- 기능이 들어온 판과 날짜는 이 문서에 없다. 확인 필요다.
+- 기능이 들어온 판: v9.24.0(2025-04-04). 이 문서에는 판이 없고, 릴리스 글(https://eslint.org/blog/2025/04/eslint-v9.24.0-released/)의 "This release introduces the bulk suppressions feature."로 확인했다(2026-12-26).
 
 ## 핵심
 1. 위반이 많고 자동으로 못 고치는 규칙도 error로 켜고 새 코드에만 강제할 수 있다.
