@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2603.05801
 creator: ["Shira Gur-Arieh", "Angelina Wang", "Sina Fazelpour"]
-part_of: []
 claim: 여러 정당한 해석이 실제로 가능한 용어를 LLM이 하나의 해석으로 확정하는 "모호성 붕괴"는 숙의·논쟁으로 의미를 정하는 인간의 관행을 우회하며, 과정·출력·생태계 세 수준의 인식적 위험을 낳는다.
 checked: 2026-12-24
-archive:
 ---
 # 모호성 붕괴(Gur-Arieh)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: Shira Gur-Arieh(Harvard University), Angelina Wang(Cornell Tech), Sina Fazelpour(Northeastern University). Ambiguity Collapse by LLMs: A Taxonomy of Epistemic Risks. arXiv 2603.05801 v1(2026-03-06), cs.CY. 게재처는 **확인 필요**.
 
-## 핵심 세 줄
+## 핵심
 1. 정의: 모델이 여러 정당한 해석을 진짜로 허용하는 용어를 만나고도 하나의 해석을 고르는 것. 의미를 협상·논쟁·정당화하는 인간의 과정을 우회하는 "해석적 종결"이다(1절).
 2. 위험 분류 세 수준(초록): 과정(숙의 기회, 인지 능력 개발, 논쟁적 용어 형성 기회를 막음), 출력(행위자가 따르는 개념과 이유를 왜곡), 생태계(공유 어휘, 해석 규범, 개념의 변화 방식을 바꿈).
 3. 완화 원칙은 학습, 기관 배치 설계, 인터페이스, 불충분하게 정해진 프롬프트 관리의 여러 층에 걸친다. 목표는 모호성을 드러내고 보존하며 책임 있게 다루는 시스템이다(초록, 6절).
