@@ -9,12 +9,10 @@ access: public
 basis: claim
 url: https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
 creator: ["Amazon Web Services"]
-part_of: []
 claim: 2026-12-25 기준 Amazon Bedrock 서울 리전에서는 비중국계 오픈 가중치 모델을 쓸 수 없고, gpt-oss·Gemma 3·Mistral Large 3은 도쿄 리전에서 쓸 수 있다.
 checked: 2026-12-25
-archive:
 ---
-# Bedrock 리전별 모델 제공(AWS 2026)
+# Bedrock 리전별 모델 제공(AWS)
 
 > 한 줄 요약: AWS 공식 문서의 모델별 리전 표를 보면, 서울(ap-northeast-2)에서 쓸 수 있는 오픈 가중치 모델은 중국 회사 모델(Kimi, GLM)뿐이고 그마저 전 세계 교차 리전 추론으로만 된다.
 
@@ -24,7 +22,7 @@ archive:
 - 모델 카드: gpt-oss-20b, Mistral Large 3, Gemma 3 27B PT, Kimi K3, GLM 5.3(같은 User Guide의 model-card-*.md).
 - 가격: *Amazon Bedrock pricing*(https://aws.amazon.com/bedrock/pricing/), 2026-12-25에 받음.
 
-## 핵심 세 줄
+## 핵심
 1. 리전 표는 모델마다 리전별로 세 방식(In-Region, Geo 교차 리전, Global 교차 리전)의 지원 여부를 보인다. In-Region만 요청이 그 리전 밖으로 나가지 않는다. Global은 전 세계 상용 리전 어디로든 보낸다(페이지 첫 절).
 2. 페이지의 모델 표 152개 중 서울 행이 있는 표는 54개다(모델 이름으로는 52개. Claude 3 Haiku가 세 표). 서울 In-Region으로 되는 것은 Titan Text Embeddings V2, Claude Opus 5, Claude Sonnet 5, TwelveLabs Marengo Embed 3.0, Pegasus v1.2, 그리고 EOL 날짜가 붙은 Claude 3 Haiku뿐이다.
 3. 서울에서 되는 오픈 가중치 모델은 Moonshot AI Kimi K3와 Z.AI GLM 5.3·5.4(모델 카드가 open weight라고 적음)이고 모두 Global만 된다. gpt-oss, Gemma, Llama, Mistral, NVIDIA Nemotron, Qwen, DeepSeek은 서울 행이 없다.
@@ -67,6 +65,6 @@ archive:
 ## 어디에 쓸까
 - [[AI 리뷰 층 설계]]
 - [[maat 판단 보류와 재시도 정책]]
-- [[gpt-oss 발표(OpenAI 2025)]]
-- [[Gemma 3 발표(Google 2025)]]
+- [[gpt-oss 발표(OpenAI)]]
+- [[Gemma 3 발표(Google)]]
 - [[Mistral Large 3 발표(Mistral 2025)]]
