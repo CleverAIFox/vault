@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://dl.acm.org/ccs
 creator: ["ACM"]
-part_of: []
 claim: ACM 컴퓨팅 분류 체계 2012판의 공식 SKOS 파일에는 개념 2,113개가 있고, 최상위 개념은 13개다.
 checked: 2026-12-23
-archive:
 ---
 # ACM CCS 2012
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: ACM(Association for Computing Machinery). 2012판. 공식 SKOS 파일 https://dl.acm.org/pb-assets/dl_ccs/acm_ccs2012-1626988337597.xml
 
-## 핵심 세 줄
+## 핵심
 1. 공식 SKOS 파일(2026-12-23 내려받음)의 skos:Concept을 세면 2,113개, broader가 없는 최상위는 13개다(hasTopConcept도 13개).
 2. 최상위: General and reference, Hardware, Computer systems organization, Networks, Software and its engineering, Theory of computation, Mathematics of computing, Information systems, Security and privacy, Human-centered computing, Computing methodologies, Applied computing, Social and professional topics.
 3. ACM 논문은 이 분류의 개념을 붙여 낸다.
