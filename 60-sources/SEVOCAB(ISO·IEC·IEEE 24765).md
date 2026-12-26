@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://pascal.computer.org/
 creator: ["IEEE Computer Society", "ISO/IEC JTC 1/SC 7"]
-part_of: []
 claim: 시스템·소프트웨어 공학 용어의 국제 표준 어휘는 ISO/IEC/IEEE 24765:2017이고, 그 정의는 SEVOCAB에서 로그인 없이 찾아볼 수 있다.
 checked: 2026-12-25
-archive:
 ---
 # SEVOCAB(ISO·IEC·IEEE 24765)
 
@@ -26,7 +24,7 @@ archive:
 - SEVOCAB(Software and Systems Engineering Vocabulary): https://pascal.computer.org/ → https://pascal.computer.org/sev_display/index.action 로 넘어가며 열린다. 첫 화면에 IEEE Computer Society와 ISO/IEC JTC 1/SC7의 프로젝트라고 적혀 있다.
 - 확인한 방법: 2026-12-25에 위 페이지를 직접 읽음. SEVOCAB에서 "requirement"를 실제로 검색해 결과를 받음.
 
-## 핵심 세 줄
+## 핵심
 1. 최신 발행 판은 2017년 2판이다. IEEE SA에는 개정 초안 P24765가 "Active PAR"(개정 작업 승인 상태)로 올라 있다. 새 판의 발행일은 나와 있지 않다.
 2. 표준 원문은 유료다. IEEE 페이지에 구매 단추가 있고, SEVOCAB 첫 화면에도 출처 표준 구매 안내(ISO/IEC, IEEE, PMI)가 있다.
 3. SEVOCAB 검색은 로그인 없이 된다. 용어 하나에 여러 표준의 정의를 번호를 붙여 보여 주고, 정의마다 출처 표준과 절 번호를 단다. 출처를 밝히면 정의를 옮겨 쓸 수 있다(첫 화면의 저작권 안내).

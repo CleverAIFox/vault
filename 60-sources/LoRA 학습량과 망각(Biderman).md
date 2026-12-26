@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2405.09673
 creator: ["Dan Biderman", "Jacob Portes", "Jose Javier Gonzalez Ortiz", "Mansheej Paul", "Philip Greengard", "Connor Jennings", "Daniel King", "Sam Havens", "Vitaliy Chiley", "Jonathan Frankle", "Cody Blakeney", "John P. Cunningham"]
-part_of: []
 claim: 코드·수학 같은 어려운 분야에서 흔한 rank의 LoRA는 전체 파인튜닝보다 목표 분야를 덜 배우지만, 원래 모델의 다른 능력은 더 잘 지킨다. 계속 사전학습(CPT)보다 지시 미세조정(IFT)에 쓰고, 모든 모듈·높은 rank·α=2r·더 높은 학습률을 권한다.
 checked: 2026-12-25
-archive:
 ---
 # LoRA 학습량과 망각(Biderman)
 
@@ -22,7 +20,7 @@ archive:
 - Dan Biderman 외 11명(Columbia University, Databricks Mosaic Research). "LoRA Learns Less and Forgets Less". *Transactions on Machine Learning Research*(TMLR), 2024-08(PDF 머리말). arXiv 2405.09673 v2(2024-09-20).
 - 읽은 방법: 전문을 읽은 보조 에이전트의 보고를 받고 제목·게재처를 원문 추출본에서 확인했다(2026-12-25). 그림 값은 본문과 그림 설명으로만 확인했다.
 
-## 핵심 세 줄
+## 핵심
 1. 실험(1~3절, 표 1): Llama-2-7B. 코드와 수학 두 분야, 각각 계속 사전학습(CPT, 최대 200억 토큰)과 지시 미세조정(IFT). 전체 파인튜닝 대 LoRA r=16·64·256(모든 모듈, α=2r), 방법마다 학습률을 따로 찾았다.
 2. 덜 배운다(4.1절): CPT에서는 모든 설정에서 LoRA가 뒤진다. 코드 CPT 최고 LoRA(r=256)는 200억 토큰에서 0.224로, 전체 파인튜닝이 40억 토큰에서 낸 0.218 수준이다(전체 최고 0.263). IFT에서는 r=256이 전체와 비슷하다(코드 0.498 대 0.497, 수학 0.634 대 0.642).
 3. 덜 잊는다(4.2절): 일반 능력 점수(HellaSwag·WinoGrande·ARC-Challenge 평균)가 LoRA에서 더 높게 남는다. 예: 코드 CPT 전체 0.545 대 LoRA r=256 0.617. rank가 높고 오래 학습할수록 더 잊는다.

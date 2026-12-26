@@ -18,7 +18,7 @@ checked: 2026-12-19
 ## 출처
 - 저자·기관: Google, Microsoft, Yahoo, Yandex 공동 창립. 지금은 W3C 커뮤니티 그룹에서 논의
 
-## 핵심 세 줄
+## 핵심
 1. `CreativeWork` 유형에 `isBasedOn`(무엇에서 파생됐나), `creativeWorkStatus`(생애 주기 단계), `keywords`, `about`, `isPartOf`, `dateCreated` 같은 속성이 있다.
 2. 이름을 통일하면 다른 도구나 데이터와 연결하기 쉬워진다.
 3. 볼트는 필드 이름을 그대로 쓰지 않고, 스키마 문서에 대응표만 둔다.

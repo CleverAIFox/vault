@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://www.w3.org/TR/skos-reference/
 creator: ["Alistair Miles", "Sean Bechhofer", "W3C"]
-part_of: []
 claim: 개념 체계를 개념(Concept), 대표·다른 이름(prefLabel·altLabel), 위계·연관(broader·narrower·related), 정의·범위 주석(definition·scopeNote)으로 표현하는 W3C 표준 어휘다.
 checked: 2026-12-23
-archive:
 ---
 # W3C SKOS
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: W3C. 편집 Alistair Miles, Sean Bechhofer. W3C Recommendation 2009-08-18(2026-12-23 기준 최신판)
 
-## 핵심 세 줄
+## 핵심
 1. 개념 하나를 skos:Concept으로 두고, 이름(prefLabel·altLabel), 정의(definition), 범위 주석(scopeNote)을 붙인다.
 2. 개념 사이는 위계(broader·narrower)와 연관(related)으로 잇는다. 위계의 종류는 구분하지 않는다.
 3. 개념 묶음은 ConceptScheme(체계)과 Collection(묶음)으로 나눈다.
