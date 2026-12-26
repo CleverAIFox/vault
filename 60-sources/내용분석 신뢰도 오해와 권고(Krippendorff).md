@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://repository.upenn.edu/handle/20.500.14332/1886
 creator: ["Klaus Krippendorff"]
-part_of: []
 claim: 자료를 버릴 일치도 기준은 틀린 결론의 비용에 따라 정하며, 저자는 α ≥ .800, 잠정 결론이 허용되는 곳에서는 α ≥ .667을 권하되 완전 일치 말고는 마법의 숫자가 없다고 쓴다. 이 기준은 α에만 적용된다.
 checked: 2026-12-24
-archive:
 ---
 # 내용분석 신뢰도 오해와 권고(Krippendorff)
 
@@ -22,7 +20,7 @@ archive:
 - 저자·기관: Klaus Krippendorff(University of Pennsylvania, Annenberg School). Reliability in Content Analysis: Some Common Misconceptions and Recommendations. Human Communication Research 30(3): 411-433, 2004. 확인한 것은 Penn 저장소의 원고 PDF다(쪽 번호는 원고 기준).
 - 기준값 문장은 저자의 책 Content Analysis 2판(2004) p.241을 다시 인용한다. 책은 확인하지 않았다(**확인 필요**).
 
-## 핵심 세 줄
+## 핵심
 1. 권고 (iii), 원고 p.12: 자료를 너무 믿을 수 없어 버릴 기준은 틀린 결론을 내렸을 때의 비용에 따라 정한다. 법적 결정이나 전쟁과 평화처럼 사람의 삶이 걸리면 기준을 훨씬 높인다. 저자는 α ≥ .800, 잠정 결론이 허용되는 곳에서는 α ≥ .667을 제안했고, 완전 일치 말고는 마법의 숫자가 없다고 쓴다.
 2. 각주 14: 이 기준은 α에만 해당한다. κ 같은 다른 지표에 그대로 옮기면 안 된다.
 3. 권고 (iv): 중요한 구별마다 따로 신뢰도를 재고, 가장 낮은 값을 자료의 신뢰도로 본다. 셋 이상 코더의 다수결로 불일치를 해소해도 잰 신뢰도는 바뀌지 않는다.

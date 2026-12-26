@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2407.04869
 creator: ["Taylor Olson", "Roberto Salas-Damian", "Kenneth D. Forbus"]
-part_of: []
 claim: 규범 충돌을 Ross(1958)를 바탕으로 직접(전부-전부)·간접(전부-일부)·교차 충돌로 나누고, 의무 상속에 기각 가능 추론을 더한 계산(DDIC)이 충돌을 해소함을 증명한다. 이 틀에서 신법 우선은 실제 모순에서 나오고, 특별법 우선은 상속 아래에서 애초에 충돌이 아닌 경우에서 나온다.
 checked: 2026-12-24
-archive:
 ---
 # 규범 충돌 해소 계산(Olson)
 
@@ -22,7 +20,7 @@ archive:
 - 저자·기관: Taylor Olson, Roberto Salas-Damian, Kenneth D. Forbus(Northwestern University 컴퓨터과학과). A Defeasible Deontic Calculus for Resolving Norm Conflicts. arXiv 2407.04869 v1(2024-07-05), 16쪽. 게재처는 arXiv에 적혀 있지 않다(**확인 필요**).
 - 증명 중심 논문이다. 구현·실험 평가는 없고 후속 과제로 남겼다(6절).
 
-## 핵심 세 줄
+## 핵심
 1. 규범 = ⟨행위자, 행위, 맥락, 양상(Obl 의무·Opt 재량·Imp 금지)⟩. 두 규범은 적용 범위(application grounds)가 겹치는데 양상이 어긋날 때 충돌한다(2절).
 2. 충돌 세 유형(2절, 그림 1): 직접 충돌(Ross의 전부-전부, 행위가 같음), 간접 충돌(Ross의 전부-일부, 한 행위가 다른 행위를 포함), 교차 충돌(Ross의 교차, 행위가 일부만 겹침).
 3. 해소 전략 셋(Santos 외 2017 인용): 특별법 우선(Lex Specialis, 더 구체적인 규범), 신법 우선(Lex Posterior, 더 최근 규범), 상위법 우선(Lex Superior, 더 높은 권위). DDIC에서 신법 우선은 실제 모순에서 나오고, 특별법 우선은 충돌이 없는 경우의 결과일 뿐이다(4절, 6절).

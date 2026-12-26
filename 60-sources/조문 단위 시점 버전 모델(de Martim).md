@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2506.07853
 creator: ["Hudson de Martim"]
-part_of: []
 claim: LRMoo를 바탕으로 법 규범의 변천을 조문(구성요소) 단위의 버전 사슬과 개정 사건으로 모델링하면, 법 텍스트의 어느 부분이든 특정 날짜의 모습을 결정론적으로 재구성할 수 있다.
 checked: 2026-12-24
-archive:
 ---
 # 조문 단위 시점 버전 모델(de Martim)
 
@@ -22,7 +20,7 @@ archive:
 - 저자·기관: Hudson de Martim(Federal Senate of Brazil). Modeling the Diachronic Evolution of Legal Norms: An LRMoo-Based, Component-Level, Event-Centric Approach to Legal Knowledge Graphs. arXiv 2506.07853 v5(2026-06-05). 게재처는 **확인 필요**.
 - 연도: 2025(arXiv 2506.07853 첫 판)
 
-## 핵심 세 줄
+## 핵심
 1. 규범의 변천을 버전이 붙은 F1 Work의 사슬로 본다. 언어와 무관한 시간 판(Temporal Version, TV)은 각각 별개의 Work이고, 그 단일 언어 실현(Language Version, LV)은 F2 Expression이다(초록).
 2. 같은 모델을 조문 같은 내부 구성요소에 재귀적으로 적용한다. 구성요소 개념과 구성요소 버전의 위계를 나란히 둔다(5절).
 3. 개정 과정은 사건 중심으로 모델링한다. 개정 법령의 어느 조항이 피개정 법령에 어떤 효과를 냈는지 추적하고, 각 판의 효력(validity)과 적용(applicability)을 사건에서 끌어낸다(5절).
