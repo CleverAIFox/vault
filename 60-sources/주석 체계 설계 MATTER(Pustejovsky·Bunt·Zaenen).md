@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: MATTER를 만든 사람이 공저한 핸드북 장. 주석 체계를 한 번에 정하지 않고, 작은 표본으로 달아 보고 고치는 반복(MAMA)을 거쳐 굳힌다.
 
 ## 출처
-- 저자·기관: James Pustejovsky(Brandeis University), Harry Bunt(Tilburg University), Annie Zaenen(CSLI, Stanford). Designing Annotation Schemes: From Theory to Model. Handbook of Linguistic Annotation(Pustejovsky·Ide 편, Springer)의 한 장.
+- 저자·기관: James Pustejovsky(Brandeis University), Harry Bunt(Tilburg University), Annie Zaenen(CSLI, Stanford). Designing Annotation Schemes: From Theory to Model. Handbook of Linguistic Annotation(Pustejovsky·Ide 편, Springer, 2017)의 한 장. DOI 10.1007/978-94-024-0881-2_2.
 - PDF에는 책 서지와 쪽 번호가 없다. [[주석 작업 과정 개요(Finlayson·Erjavec)]]가 같은 핸드북을 "2016 출간 예정"으로 인용한다. 실제 출간 연도와 쪽은 **확인 필요**.
 - MATTER의 원래 출처는 Pustejovsky & Stubbs, Natural Language Annotation for Machine Learning(O'Reilly, 2012)이다. 이 장은 그 책을 인용한다. 책은 자동 접속이 막혀 확인하지 못했다.
 

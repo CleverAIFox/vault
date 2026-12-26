@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: LLM이 열린 개념을 하나의 답으로 닫아 버리는 현상(ambiguity collapse)을 이름 붙이고 위험을 분류한 논문. maat가 해석 분기를 출력으로 두는 근거다.
 
 ## 출처
-- 저자·기관: Shira Gur-Arieh(Harvard University), Angelina Wang(Cornell Tech), Sina Fazelpour(Northeastern University). Ambiguity Collapse by LLMs: A Taxonomy of Epistemic Risks. arXiv 2603.05801 v1(2026-03-06), cs.CY. 게재처는 **확인 필요**.
+- 저자·기관: Shira Gur-Arieh(Harvard University), Angelina Wang(Cornell Tech), Sina Fazelpour(Northeastern University). Ambiguity Collapse by LLMs: A Taxonomy of Epistemic Risks. arXiv 2603.05801 v1(2026-03-06), cs.CY. 게재: FAccT 2026(Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency), DOI 10.1145/3805689.3806469. 읽은 판은 arXiv v1이다.
 
 ## 핵심
 1. 정의: 모델이 여러 정당한 해석을 진짜로 허용하는 용어를 만나고도 하나의 해석을 고르는 것. 의미를 협상·논쟁·정당화하는 인간의 과정을 우회하는 "해석적 종결"이다(1절).

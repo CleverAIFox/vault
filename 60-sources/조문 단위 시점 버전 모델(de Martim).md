@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 브라질 헌법을 예로, 조문 단위로 시점별 판을 쌓고 개정 사건을 따로 기록해 "그날의 조문"을 정확히 복원하는 모델.
 
 ## 출처
-- 저자·기관: Hudson de Martim(Federal Senate of Brazil). Modeling the Diachronic Evolution of Legal Norms: An LRMoo-Based, Component-Level, Event-Centric Approach to Legal Knowledge Graphs. arXiv 2506.07853 v5(2026-06-05). 게재처는 **확인 필요**.
+- 저자·기관: Hudson de Martim(Federal Senate of Brazil). Modeling the Diachronic Evolution of Legal Norms: An LRMoo-Based, Component-Level, Event-Centric Approach to Legal Knowledge Graphs. arXiv 2506.07853 v5(2026-06-05). 심사 전. 게재판은 못 찾음(2026-12-26, arXiv·Crossref 검색).
 - 연도: 2025(arXiv 2506.07853 첫 판)
 
 ## 핵심

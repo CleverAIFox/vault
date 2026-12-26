@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: "이 단어를 보통 사람은 어떻게 이해하나"를 LLM에 묻는 법 해석 방식을 실험으로 검증했더니, 질문 형식에 흔들리고 사람 판단과 약하게만 맞았다.
 
 ## 출처
-- 저자·기관: Abhishek Purushothama, Junghyun Min(Georgetown University), Brandon Waldon(University of South Carolina), Nathan Schneider(Georgetown University). Prompting from the bench: Large-scale pretraining is not sufficient to prepare LLMs for ordinary meaning analysis. arXiv 2510.25356 v3(2026-05-14). FAccT '26(2026-06, 몬트리올) 게재본 머리말이 있다.
+- 저자·기관: Abhishek Purushothama, Junghyun Min(Georgetown University), Brandon Waldon(University of South Carolina), Nathan Schneider(Georgetown University). Prompting from the bench: Large-scale pretraining is not sufficient to prepare LLMs for ordinary meaning analysis. arXiv 2510.25356 v3(2026-05-14). FAccT '26(2026-06, 몬트리올) 게재본 머리말이 있다. DOI 10.1145/3805689.3812346.
 - 연도: 2025(arXiv 2510.25356 첫 판)
 
 ## 핵심

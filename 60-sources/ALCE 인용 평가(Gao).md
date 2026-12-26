@@ -16,7 +16,7 @@ checked: 2026-12-20
 > 한 줄 요약: LLM이 인용을 달아 답할 때 그 인용의 품질을 자동으로 채점하는 첫 재현 가능한 벤치마크.
 
 ## 출처
-- 저자·기관: Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen. Princeton. EMNLP 2023
+- 저자·기관: Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen. Princeton. EMNLP 2023, DOI 10.18653/v1/2023.emnlp-main.398
 
 ## 핵심
 1. 정답 여부와 인용 품질을 따로 잰다.

@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 법률 전문가끼리도 판결 근거 라벨이 갈린다는 것을 보인 연구(RAVE 데이터셋). 불일치를 오류가 아니라 정보로 다루는 근거다.
 
 ## 출처
-- 저자·기관: Xu, Santosh, Ichim, Risini, Plank, Grabmair. From Dissonance to Insights: Dissecting Disagreements in Rationale Construction for Case Outcome Classification. EMNLP 2023. arXiv 2310.11878 v5(2024-02-16)
+- 저자·기관: Xu, Santosh, Ichim, Risini, Plank, Grabmair. From Dissonance to Insights: Dissecting Disagreements in Rationale Construction for Case Outcome Classification. EMNLP 2023, DOI 10.18653/v1/2023.emnlp-main.594. arXiv 2310.11878 v5(2024-02-16)
 
 ## 핵심
 1. 유럽인권재판소 사건의 근거 라벨을 두 전문가가 달았고 일치가 약했다.

@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: 법령 RAG가 "그날 유효했던 판"을 정확히 찾게 하려고, 조문 판과 개정 사건을 그래프로 둔 SAT-Graph RAG.
 
 ## 출처
-- 저자·기관: Hudson de Martim(Federal Senate of Brazil). An Ontology-Driven Graph RAG for Legal Norms: A Structural, Temporal, and Deterministic Approach. arXiv 2505.00039 v5(2025-09-11). 게재처는 **확인 필요**.
+- 저자·기관: Hudson de Martim(Federal Senate of Brazil). An Ontology-Driven Graph RAG for Legal Norms: A Structural, Temporal, and Deterministic Approach. arXiv 2505.00039 v5(2025-09-11). 게재: Frontiers in Artificial Intelligence and Applications(IOS Press, 2025-12-02), DOI 10.3233/FAIA251598. 게재판 부제는 "A Hierarchical, Temporal, and Deterministic Approach"다. 읽은 판은 arXiv v5다.
 
 ## 핵심
 1. 문제: 평면 텍스트 검색은 법의 위계(편·장·조), 상호 참조, 개정·폐지·통합에 따른 변천을 보지 못해 시대착오적 답을 낸다(1절).
