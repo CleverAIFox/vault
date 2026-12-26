@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-bitlocker
 creator: ["Microsoft"]
-part_of: []
 claim: Windows 11 24H2부터 BitLocker 자동 장치 암호화는 Modern Standby·HSTI 요건과 허용되지 않은 DMA 인터페이스 요건이 빠졌고, TPM과 UEFI 보안 부팅은 여전히 필요하다.
 checked: 2026-12-25
-archive:
 ---
 # 자동 장치 암호화 요건(Microsoft)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - Microsoft, "BitLocker drive encryption in Windows 11 for OEMs"(Microsoft Learn, ms.date 2023-04-26, 갱신 2025-08-12). 2026-12-25에 페이지를 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. Windows 11 24H2부터 자동 장치 암호화(Auto-DE)는 HSTI/Modern Standby에 기대지 않고, 신뢰하지 않는 DMA 버스·인터페이스가 있어도 켜진다. Windows IoT 판에는 이 변경이 적용되지 않는다.
 2. 남은 조건은 TPM(1.2 또는 2.0) 있음, UEFI 보안 부팅 켜짐, 플랫폼 보안 부팅 켜짐이다. 시험 항목은 PCR 7을 지원하는 TPM, 보안 부팅, 부팅에 필요한 것 외 250MB 여유 공간을 든다.
 3. 자동 암호화는 첫 설정(OOBE)에서 시작하지만, Microsoft 계정이나 Azure AD 계정으로 로그인해야 보호가 켜진다. 그 전까지는 보호가 일시 중지 상태다. 로컬 계정이면 자동으로 켜지지 않고 BitLocker 제어판에서 손으로 켤 수 있다.

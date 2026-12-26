@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://ceur-ws.org/Vol-3614/paper3.pdf
 creator: ["Trevor Bench-Capon"]
-part_of: []
 claim: 판례가 새 사건을 구속하는지는 바탕 요인(base-level factor)만으로 정해야 한다. 중간 요인(쟁점)은 구속 여부를 정하는 데가 아니라 결정을 설명하는 데 쓴다.
 checked: 2026-12-25
-archive:
 ---
 # 중간 요인과 판례 구속(Bench-Capon)
 
@@ -24,7 +22,7 @@ archive:
 - 읽은 방법: 전문(11쪽)을 읽은 보조 에이전트의 보고에 따라 썼다(2026-12-25).
 - 이 자료도 IBP 원 논문이 아니라 IBP를 비교하는 2차 자료다.
 
-## 핵심 세 줄
+## 핵심
 1. IBP는 CATO의 쟁점 위계를 결론이 뿌리인 and/or 나무 하나로 합친다. 요인이 쟁점을 정하고, 쟁점에서 결론은 보통 논리로 나온다(2쪽).
 2. 위계 세 종류(CATO, IBP/VJAP, ANGELIC)를 비교하고, Canavotto·Horty의 문제 사례를 들어 평평한(바탕 요인) 구속이 늘 맞다고 주장한다(3~6쪽).
 3. 설명은 쟁점·규칙·적용·결론(IRAC) 형식으로, 사실에 묶어 중첩해 낸다(7~10쪽). IBP의 결정적(knock out) 요인은 깎아내리기에 버틴다(4쪽 각주 5, 7쪽 각주 6).
