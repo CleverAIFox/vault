@@ -7,7 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2510.25356
+url: https://doi.org/10.1145/3805689.3812346
 creator: ["Abhishek Purushothama", "Junghyun Min", "Brandon Waldon", "Nathan Schneider"]
 claim: 법률 문언의 통상 의미를 묻는 양자택일 질문에서 LLM은 질문 형식을 조금만 바꿔도 결론이 크게 달라지고, 사람 판단과의 상관도 기껏해야 중간 수준이라 판사가 권위 있게 쓰기에 부족하다.
 checked: 2026-12-24
@@ -17,7 +17,7 @@ checked: 2026-12-24
 > 한 줄 요약: "이 단어를 보통 사람은 어떻게 이해하나"를 LLM에 묻는 법 해석 방식을 실험으로 검증했더니, 질문 형식에 흔들리고 사람 판단과 약하게만 맞았다.
 
 ## 출처
-- 저자·기관: Abhishek Purushothama, Junghyun Min(Georgetown University), Brandon Waldon(University of South Carolina), Nathan Schneider(Georgetown University). Prompting from the bench: Large-scale pretraining is not sufficient to prepare LLMs for ordinary meaning analysis. arXiv 2510.25356 v3(2026-05-14). FAccT '26(2026-06, 몬트리올) 게재본 머리말이 있다. DOI 10.1145/3805689.3812346.
+- 저자·기관: Abhishek Purushothama, Junghyun Min(Georgetown University), Brandon Waldon(University of South Carolina), Nathan Schneider(Georgetown University). Prompting from the bench: Large-scale pretraining is not sufficient to prepare LLMs for ordinary meaning analysis. arXiv 2510.25356 v3(2026-05-14). FAccT 2026 논문집 4552~4580쪽(Crossref 기준). 이 노트는 arXiv v3로 읽었다. 옛 제목은 "Not ready for the bench: LLM legal interpretation is unstable and out of step with human judgments"다.
 - 연도: 2025(arXiv 2510.25356 첫 판)
 
 ## 핵심

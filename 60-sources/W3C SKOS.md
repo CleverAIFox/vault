@@ -10,7 +10,7 @@ basis: claim
 url: https://www.w3.org/TR/skos-reference/
 creator: ["Alistair Miles", "Sean Bechhofer", "W3C"]
 claim: 개념 체계를 개념(Concept), 대표·다른 이름(prefLabel·altLabel), 위계·연관(broader·narrower·related), 정의·범위 주석(definition·scopeNote)으로 표현하는 W3C 표준 어휘다.
-checked: 2026-12-23
+checked: 2026-12-26
 ---
 # W3C SKOS
 
@@ -25,7 +25,7 @@ checked: 2026-12-23
 3. 개념 묶음은 ConceptScheme(체계)과 Collection(묶음)으로 나눈다.
 
 ## 절별 요약
-- 언어 태그마다 prefLabel이 하나뿐이라는 무결성 조건(S14)이 있다고 요약본에서 읽었다. 원문 5절에서 「확인 필요」.
+- 5.4절 무결성 조건 S14: 한 자원은 언어 태그마다 skos:prefLabel 값을 하나까지만 가진다(2026-12-26 원문에서 확인).
 
 ## 내 생각
 - 위계를 종류 없이 broader 하나로 두는 점은 볼트에 부족하다. 종류는 [[ISO 25964-1]]에서 가져온다.
