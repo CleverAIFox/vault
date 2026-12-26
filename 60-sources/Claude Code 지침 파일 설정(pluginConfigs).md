@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://code.claude.com/docs/en/settings-reference#pluginconfigs
 creator: ["Anthropic"]
-part_of: []
 claim: Claude Code의 지침 파일 선택은 사용자 또는 관리형 설정의 pluginConfigs 키로 정하고, 다른 도구가 만든 settings.json에서는 Claude Code 안에서 바꾼 값이 다음 세션에 사라진다.
 checked: 2026-12-25
-archive:
 ---
 # Claude Code 지침 파일 설정(pluginConfigs)
 
@@ -23,7 +21,7 @@ archive:
 - Anthropic, Claude Code 문서 "Settings"의 "Use the /config menu", "Change a setting for one session", "A change you made in Claude Code is lost in new sessions" 절 (https://code.claude.com/docs/en/settings.md), 날짜 표시 없음.
 - 확인 방법: 2026-12-25에 두 페이지의 마크다운(`settings-reference.md`, `settings.md`)을 받아 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. `pluginConfigs`는 플러그인 설정 대화상자의 민감하지 않은 답을 플러그인 ID별로 담는 키다. 범위는 "User or managed"이고 기본값은 없다. 프로젝트·로컬 설정의 값은 무시한다.
 2. 내장 플러그인은 `@builtin`을 붙인 ID를 쓴다. AGENTS.md를 읽을지 정하는 Project instructions 설정은 `pluginConfigs["cc-plugin-agents-md@builtin"].options.instructionFiles`다. v2.1.285 전 ID는 `agents-md@builtin`이고, 그 뒤 판은 두 ID를 모두 읽는다.
 3. Claude Code 안에서 새 세션용으로 저장한 선택은 `~/.claude/settings.json`에 쓰인다. 그 파일을 다른 도구가 만들거나 읽기 전용 사본에 링크하면 쓰기가 안 되어, 바뀐 값은 이번 세션에만 적용되고 다음 세션에는 없다.
@@ -47,5 +45,5 @@ archive:
 - 저장소의 `.claude/settings.json`에 적으면 무시되므로, 팀 전체에 강제하려면 관리형 설정을 써야 한다.
 
 ## 어디에 쓸까
-- [[Claude Code AGENTS.md 읽기]]
+- [[Claude Code AGENTS.md 읽기(Anthropic)]]
 - [[08 형상 관리]]

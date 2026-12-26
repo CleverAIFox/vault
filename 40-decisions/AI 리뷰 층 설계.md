@@ -6,7 +6,6 @@ subject: [ccs/software-and-its-engineering, ccs/computing-methodologies]
 tags: []
 status: accepted
 derives_from: ["[[심층 방어]]", "[[ALCE 인용 평가(Gao 2023)]]", "[[판단·검색·보류 위험 통제(2026)]]", "[[볼트 스키마 v3]]"]
-supersedes: []
 ---
 # AI 리뷰 층 설계
 

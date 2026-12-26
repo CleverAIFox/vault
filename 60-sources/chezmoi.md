@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://www.chezmoi.io/
 creator: ["Tom Payne (twpayne)"]
-part_of: []
 claim: chezmoi는 원본 상태(source state)와 기기별 설정으로 목표 상태를 계산해 집 폴더를 맞추는 dotfile 관리 도구이며, 템플릿으로 기기 차이를, 비밀번호 관리자 함수와 파일 암호화로 비밀값을 다룬다.
 checked: 2026-12-25
-archive:
 ---
 # chezmoi
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - Tom Payne(twpayne, 저장소 LICENSE의 저작권자) 외, chezmoi 공식 문서(https://www.chezmoi.io/). 첫 화면에 "The latest version of chezmoi is 2.75.0" 표시. GitHub 릴리스 v2.75.0(2026-12-09, `gh release list -R twpayne/chezmoi`로 Latest 확인). 2026-12-25에 첫 화면, What does chezmoi do?, Reference > Concepts, User guide > Templating·Password managers·Encryption, Reference > Special files > .chezmoiroot, modify_ 스크립트 절을 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. chezmoi는 현재 기기의 목표 상태(target state)를 계산한 뒤 대상 폴더(보통 `~`)를 그 상태로 바꾼다. 목표 상태는 원본 상태, 설정 파일, 현재 대상 상태로 계산한다(Concepts).
 2. 이름이 `.tmpl`로 끝나거나 `.chezmoitemplates` 안에 있는 파일은 Go text/template(+sprig 함수) 템플릿으로 읽는다. `.chezmoi.os` 같은 내장 변수로 기기마다 내용을 바꾼다(Templating).
 3. 비밀값은 두 길이 있다. 템플릿 안에서 비밀번호 관리자 함수로 적용 시점에 값을 받아 넣거나(예 `onepasswordRead`), 파일을 age·gpg·git-crypt·transcrypt로 통째로 암호화해 `encrypted_` 속성으로 둔다(Password managers, Encryption).

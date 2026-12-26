@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://community.obsidian.md/plugins/
 creator: ["Livan Kumar", "walkskyer", "Silvano Cerza", "joshuakto", "Vinzent", "Obsidian"]
-part_of: []
 claim: GitHub와 동기화하는 무료 Obsidian 플러그인 넷(Git Sync, Hybrid Git Sync, GitHub Gitless Sync, Fit)은 모두 모바일을 지원하지만 받기 전용 모드가 없고, 모바일에서 GitHub 쓰기 권한이 있는 인증을 요구한다.
 checked: 2026-12-25
-archive:
 ---
 # Obsidian GitHub 동기화 플러그인 비교(2026-12)
 
@@ -24,7 +22,7 @@ archive:
 - obsidianmd/obsidian-releases의 `community-plugin-stats.json`. 2026-12-25에 받았다. 이 파일의 마지막 커밋은 `673fe01`(2026-12-24T00:12:53Z)이다.
 - Obsidian 커뮤니티 플러그인 페이지 `https://community.obsidian.md/plugins/<id>`. 2026-12-25에 다섯 플러그인의 페이지를 curl로 받아 HTML을 읽었다.
 
-## 핵심 세 줄
+## 핵심
 1. 넷 모두 `isDesktopOnly: false`이고 GitHub에 쓰기 권한이 필요하다(OAuth `repo` 범위 또는 Contents 읽기·쓰기 토큰). 모바일에서 공개 저장소를 토큰 없이 읽는 방식은 어느 README에도 안내되어 있지 않다(Hybrid Git Sync의 데스크톱 경로는 설치된 git을 쓰므로 따로 확인하지 않았다).
 2. 자동 동기화를 받기만 하도록 바꾸는 설정은 넷 모두 없다. Hybrid Git Sync에 수동 `Pull` 명령이 있을 뿐이다.
 3. 앱을 백그라운드에서 다시 열 때(`visibilitychange`) 동기화하는 것은 Git Sync 하나다. 나머지는 시작할 때, 일정 주기, 파일을 바꿀 때 동기화한다.

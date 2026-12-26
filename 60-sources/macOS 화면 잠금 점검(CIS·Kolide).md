@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://www.tenable.com/audits/items/CIS_Apple_macOS_26_Tahoe_v1.0.0_L1.audit:aecee681830ecbe00552801b611b5b32
 creator: ["Center for Internet Security", "Tenable", "Kolide"]
-part_of: []
 claim: CIS macOS 26 Tahoe 벤치마크는 화면 보호기 시작이나 화면 꺼짐 뒤 0초 또는 5초 안에 암호를 요구하라고 권고하고, Kolide의 macOS 화면 잠금 점검은 그보다 느슨한 5분(300초) 이하 유예를 통과로 본다.
 checked: 2026-12-25
-archive:
 ---
 # macOS 화면 잠금 점검(CIS·Kolide)
 
@@ -23,7 +21,7 @@ archive:
 - Tenable, "CIS Apple macOS 26 Tahoe v1.0.0 L1" 감사 파일 항목 2.11.2와 2.11.1(공개 페이지). CIS 벤치마크 본문을 옮긴 설명·조치 절이 있다. 2026-12-25에 직접 읽음. 이 감사 파일은 벤치마크 1.0.0 기준이고, CIS 목록의 최신판 2.0.0과 다르다.
 - Kolide, "New Check/Inventory: macOS Screenlock", "How Kolide Built Its macOS Screenlock Check", 인벤토리 속성 "Mac Screenlock Configs" 페이지. 글에 날짜 표시 없음(본문의 sysadminctl 출력 시각이 2020-07-06). 2026-12-25에 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. CIS 2.11.2(macOS 26 Tahoe 1.0.0 L1): System Settings > Lock Screen의 "Require password after screensaver begins or display is turned off"를 0초나 5초로 둔다(한국어 화면 이름은 확인 필요). 명령은 `sysadminctl -screenLock immediate`(또는 `5 seconds`)에 관리자 암호를 붙이고, 프로파일로는 `com.apple.screensaver`의 `askForPassword`=true, `askForPasswordDelay`=0 또는 5.
 2. CIS 2.11.1: 화면 보호기 비활성 간격을 15분(900초) 이하로 둔다. 프로파일 키는 `idleTime`.
 3. Kolide 점검은 CIS Catalina 10.15 L1 요구를 바탕으로, 암호 요구가 켜져 있고 유예가 5분 이하이며 10분 안에 잠들거나 화면 보호기가 켜지면 통과로 본다. Live Query 예시는 `grace_period > 300`을 실패로 친다.
