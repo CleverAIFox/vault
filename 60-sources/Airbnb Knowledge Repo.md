@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://github.com/airbnb/knowledge-repo
 creator: ["Airbnb"]
-part_of: []
 claim: Airbnb는 데이터 과학자들의 분석 글을 마크다운으로 GitHub에 올려 모으는 지식 공유 플랫폼을 공개했고, 저장소는 2026-09-28에 보관(읽기 전용)됐다.
 checked: 2026-12-23
-archive:
 ---
 # Airbnb Knowledge Repo
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - 저자·기관: Airbnb(GitHub airbnb/knowledge-repo). 공개 시기(2016)와 소개 글(Medium)은 접속이 막혀 「확인 필요」
 
-## 핵심 세 줄
+## 핵심
 1. 데이터 과학자와 기술 직군을 위한 큐레이션된 지식 공유 플랫폼이라고 스스로 소개한다.
 2. 글을 마크다운으로 GitHub를 통해 바로 올릴 수 있고, 내장 편집기와 서버 저장소도 있다.
 3. 2026-09-28 소유자가 보관 처리해 읽기 전용이다.

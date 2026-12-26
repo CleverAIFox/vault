@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://arxiv.org/abs/2511.00340
 creator: ["Manan Roy Choudhury", "Adithya Chandramouli", "Mannan Anand", "Vivek Gupta"]
-part_of: []
 claim: 실제 계약서에 10가지 유형의 미묘한 결함을 넣은 7,500건 넘는 변형 계약으로 평가하면, LLM은 미묘한 오류를 자주 놓치고 그 오류를 법적으로 설명하는 데 더 어려움을 겪는다.
 checked: 2026-12-24
-archive:
 ---
 # 계약 불일치 벤치마크 CLAUSE
 
@@ -22,7 +20,7 @@ archive:
 - 저자·기관: Manan Roy Choudhury, Adithya Chandramouli, Mannan Anand, Vivek Gupta(Arizona State University). Better Call CLAUSE: A Discrepancy Benchmark for Auditing LLMs Legal Reasoning Capabilities. arXiv 2511.00340 v2(2026-01-07). 게재처는 **확인 필요**.
 - 연도: 2025(arXiv 2511.00340 첫 판)
 
-## 핵심 세 줄
+## 핵심
 1. CUAD, ContractNLI의 실제 계약으로 7,500건이 넘는 변형 계약을 만들었다. 페르소나 기반 생성 파이프라인으로 10가지 유형의 이상(anomaly)을 넣었다.
 2. 넣은 결함은 법령을 검색하는 RAG 시스템으로 법적 타당성을 검증했고, 대학 법학 쪽 자문을 받았다.
 3. 평가한 LLM들은 미묘한 오류를 자주 놓치고, 찾은 오류를 법적으로 정당화하는 데 더 약했다.

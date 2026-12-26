@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://open.law.go.kr/LSO/openApi/guideResult.do?htmlName=ordinListGuide
 creator: ["법제처"]
-part_of: []
 claim: 자치법규 목록 조회 API(lawSearch.do, target=ordin)는 기본으로 현행 자치법규를 돌려주고, org로 광역 지자체를, sborg로 그 아래 시·군·구를 고르며, 한 번에 최대 100건을 준다.
 checked: 2026-12-25
-archive:
 ---
 # 국가법령정보 자치법규 목록 조회 API
 
@@ -23,7 +21,7 @@ archive:
 - 관찰: CleverAIFox/maat#8 결과 댓글(2026-12-23 조회). `org=6110000`, `display=100`으로 155쪽을 받아 집계한 기록.
 - API는 인증키(OC)가 필요해 이 노트를 쓰며 직접 호출하지 않았다.
 
-## 핵심 세 줄
+## 핵심
 1. 요청 URL은 `lawSearch.do?target=ordin`이고 `OC`(신청한 인증값), `target`, `type`(HTML/XML/JSON)이 필수다.
 2. `nw`는 1 현행, 2 연혁이고 기본값이 현행이다. `display`는 기본 20, 최대 100이다.
 3. `org`는 도·특별시·광역시 단위 검색이고(예 서울특별시 6110000), 시·군·구는 `sborg`로 고르며 이때 `org`가 필수다.
