@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://hermesagent.com/docs/getting-started/installation
 creator: ["Nous Research"]
-part_of: []
 claim: Hermes Agent CLI는 macOS·Linux·WSL2에서 install.sh 한 줄로 설치하고, 데스크톱 묶음은 macOS 13 이상 Apple 실리콘에서만 쓸 수 있다.
 checked: 2026-12-25
-archive:
 ---
 # Hermes Agent 설치
 
@@ -22,7 +20,7 @@ archive:
 - Nous Research, Hermes Agent 문서 「Installation」(Getting Started). 판·날짜 표시 없음. 2026-12-25에 페이지를 직접 읽음. 같은 날 GitHub 릴리스 목록의 최신 안정판은 v1.1.0(2026-12-23)이다.
 - 공식 여부: GitHub NousResearch/hermes-agent README의 「Documentation」 절이 모든 문서가 hermesagent.com/docs에 있다고 안내하고, 설치 절도 이 페이지를 「installation methods」로 링크한다(2026-12-25 README 확인).
 
-## 핵심 세 줄
+## 핵심
 1. 데스크톱 없이 명령줄만: Linux·macOS·WSL2는 `curl -fsSL https://hermesagent.com/install.sh | bash`, Windows는 PowerShell에서 install.ps1. 나중에 `hermes desktop`으로 데스크톱을 설치할 수 있다.
 2. macOS 데스크톱 묶음은 macOS 13 Ventura 이상, Apple 실리콘(arm64)만 지원한다. DMG를 열어 앱을 Applications로 복사한다. Intel Mac과 macOS 12 이하는 install.sh를 쓰라고 안내한다.
 3. POSIX 스크립트는 코드를 `~/.hermes/hermes-agent/`, 실행 파일을 `~/.local/bin/hermes`, 사용자 데이터를 `~/.hermes/`(HERMES_HOME으로 바꿈)에 둔다.

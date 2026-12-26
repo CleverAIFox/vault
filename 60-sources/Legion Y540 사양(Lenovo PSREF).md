@@ -9,10 +9,8 @@ access: public
 basis: claim
 url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Lenovo_Legion_Y540_15IRH/Lenovo_Legion_Y540_15IRH_Spec.html
 creator: ["Lenovo"]
-part_of: []
 claim: Lenovo PSREF의 Legion Y540-15IRH 사양표는 지문 센서 항목을 No fingerprint reader로 적는다.
 checked: 2026-12-25
-archive:
 ---
 # Legion Y540 사양(Lenovo PSREF)
 
@@ -21,7 +19,7 @@ archive:
 ## 출처
 - Lenovo, PSREF "Lenovo Legion Y540-15IRH" 사양표(HTML), Last Modify Time 2021-02-04 13:11:06. 2026-12-25에 페이지를 직접 읽음.
 
-## 핵심 세 줄
+## 핵심
 1. Security & Privacy 절의 Fingerprint Reader 줄이 "No fingerprint reader"다.
 2. 같은 절의 다른 줄은 Physical Locks(Kensington Security Slot)와 BIOS Security(전원 켜기·관리자·하드 디스크 암호)뿐이다. TPM 줄은 없다.
 3. 출고 OS 선택지는 Windows 10 Home 64, Windows 10 Pro 64, FreeDOS. 카메라는 720p 고정 초점이다.
