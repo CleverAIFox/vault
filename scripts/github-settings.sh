@@ -30,6 +30,7 @@ fi
 
 # 라벨
 gh label create task --color 0E8A16 --description "작업" --force
+gh label create 사람 --color FBCA04 --description "사람이 정할 일(just status가 모아 보여 준다)" --force
 gh label create escaped-defect --color B60205 --description "검사를 빠져나간 결함" --force
 gh label create dependencies --color 0366D6 --description "의존성 갱신" --force
 
