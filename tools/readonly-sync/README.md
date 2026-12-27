@@ -22,7 +22,7 @@ Obsidian 1.11.4 이상이 필요하다(비밀 저장소 API).
 
 ## 토큰(권장)
 
-토큰을 넣기를 권한다. 토큰 없이도 공개 저장소를 읽지만, 토큰 없는 API 요청은 같은 IP 주소에서 시간당 60회로 묶인다(GitHub 문서 "Rate limits for the REST API"). 동기화 한 번에 API를 많아야 2회 쓰니 혼자서는 넉넉하지만, 같은 공유기를 쓰는 다른 기기·프로그램과 한도를 나눈다. 토큰을 쓰면 시간당 5,000회다. 파일 본문은 `raw.githubusercontent.com`에서 받고 토큰을 보내지 않는다.
+토큰을 넣기를 권한다. 토큰 없이도 공개 저장소를 읽지만, 토큰 없는 API 요청은 같은 IP 주소에서 시간당 60회로 묶인다(GitHub 문서 "Rate limits for the REST API", vault 자료 노트 [「GitHub REST 요청 한도와 파일 목록 한도」](../../60-sources/GitHub%20REST%20%EC%9A%94%EC%B2%AD%20%ED%95%9C%EB%8F%84%EC%99%80%20%ED%8C%8C%EC%9D%BC%20%EB%AA%A9%EB%A1%9D%20%ED%95%9C%EB%8F%84.md)). 동기화 한 번에 API를 많아야 2회 쓰니 혼자서는 넉넉하지만, 같은 공유기를 쓰는 다른 기기·프로그램과 한도를 나눈다. 토큰을 쓰면 시간당 5,000회다. 파일 본문은 `raw.githubusercontent.com`에서 받고 토큰을 보내지 않는다.
 
 ### 만드는 순서(fine-grained, 공개 저장소 읽기 전용, 만료 1년)
 

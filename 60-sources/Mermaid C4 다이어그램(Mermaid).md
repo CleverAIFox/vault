@@ -35,3 +35,6 @@ checked: 2026-12-26
 ## 그 밖
 - `UpdateElementStyle`, `UpdateRelStyle`(글자 위치 `offsetX`, `offsetY` 추가)은 지원한다.
 - v11.17.1부터 C4 그림은 기본으로 글을 줄바꿈하고, `wrap` 또는 `c4.wrap`을 false로 두면 끈다.
+
+## 어디에 쓸까
+- 이미 기대는 곳: aind ADR-0015의 버린 선택지. 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).

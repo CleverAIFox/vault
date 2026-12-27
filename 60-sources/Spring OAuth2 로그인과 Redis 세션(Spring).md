@@ -40,3 +40,6 @@ checked: 2026-12-26
 - Redis Cluster에서 `RedisIndexedSessionRepository`는 무작위 노드 하나의 이벤트만 구독하므로, 다른 노드에서 일어난 이벤트의 세션 색인이 정리되지 않을 수 있다.
 - Redis는 접근하지 않은 키의 만료 이벤트 시점을 보장하지 않으므로, 예상 만료 시각을 분 단위로 따로 저장하고 백그라운드 작업이 그 키에 접근해 만료를 일으킨다(Customizing the Session Expiration Store).
 - 세션 맵에 `creationTime` 같은 필수 키가 없으면 기본 매퍼가 예외를 던진다. 저장 중에 만료로 키가 지워질 때 생길 수 있다.
+
+## 어디에 쓸까
+- 이미 기대는 곳: aind ADR-0012(인증 스타터). 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).

@@ -5,7 +5,7 @@ area: [configuration, process]
 subject: [ccs/software-and-its-engineering]
 tags: []
 status: accepted
-derives_from: ["[[Claude Code AGENTS.md 읽기(Anthropic)]]", "[[Agent Skills 형식(agentskills.io)]]", "[[AGENTS.md 형식(agents.md)]]", "[[Hermes Agent Skills]]", "[[Hermes Agent 맥락 파일]]", "[[Hermes Agent 기억]]", "[[에이전트 스킬 효과 벤치마크(SkillsBench)]]", "[[경험에서 만든 스킬의 전이(SkillEvolBench)]]", "[[자가 진화 스킬 라이브러리의 표류(Zhang)]]", "[[자가 진화 에이전트의 잘못된 진화(Shao)]]"]
+derives_from: ["[[Claude Code AGENTS.md 읽기(Anthropic)]]", "[[Agent Skills 형식(agentskills.io)]]", "[[AGENTS.md 형식(agents.md)]]", "[[저장소 지침 파일의 효과(Gloaguen)]]", "[[Hermes Agent Skills]]", "[[Hermes Agent 맥락 파일]]", "[[Hermes Agent 기억]]", "[[에이전트 스킬 효과 벤치마크(SkillsBench)]]", "[[경험에서 만든 스킬의 전이(SkillEvolBench)]]", "[[자가 진화 스킬 라이브러리의 표류(Zhang)]]", "[[자가 진화 에이전트의 잘못된 진화(Shao)]]"]
 supersedes: []
 ---
 # Skills 넣을 곳과 만드는 때
@@ -57,7 +57,7 @@ supersedes: []
 | 원고 | 자료가 말하는 것 | 자료가 말하지 않는 것(사용자 결정) |
 | --- | --- | --- |
 | 1번, 기계 검사 | Claude Code 문서는 CLAUDE.md와 자동 기억이 맥락일 뿐 강제 설정이 아니라고 하고, 막으려면 PreToolUse 훅을, 정해진 때에 꼭 돌아야 하면 훅을 쓰라고 한다([[Claude Code AGENTS.md 읽기(Anthropic)]]) | CI 검사를 같은 칸에 두는 것, "먼저 묻는다"는 순서 |
-| 1번, AGENTS.md | Claude Code 문서는 매 세션 쥐고 있을 사실(빌드 명령, 규칙, 구조, "늘 X를 하라")만 지침 파일에 두라고 한다([[Claude Code AGENTS.md 읽기(Anthropic)]]). agents.md는 커밋·PR 지침 등 새 동료에게 알려 줄 것을 넣으라고 한다([[AGENTS.md 형식(agents.md)]]) | agents.md는 "늘 적용되는 것만"으로 제한하지 않는다. 그 제한은 원고의 결정이다 |
+| 1번, AGENTS.md | Claude Code 문서는 매 세션 쥐고 있을 사실(빌드 명령, 규칙, 구조, "늘 X를 하라")만 지침 파일에 두라고 한다([[Claude Code AGENTS.md 읽기(Anthropic)]]). agents.md는 커밋·PR 지침 등 새 동료에게 알려 줄 것을 넣으라고 한다([[AGENTS.md 형식(agents.md)]]). 지침 파일은 코딩 에이전트의 성공률을 대체로 높이지 않으면서 추론 비용을 20% 넘게 늘렸고, 저자는 README에 없는 꼭 필요한 지시만 넣으라고 권한다([[저장소 지침 파일의 효과(Gloaguen)]], 심사 전, 파이썬 저장소만) | agents.md는 "늘 적용되는 것만"으로 제한하지 않는다. 그 제한은 원고의 결정이다 |
 | 1번, Skill | Claude Code 문서는 여러 단계 절차나 코드 한 부분에만 해당하는 것을 Skill로 옮기라고 한다. Agent Skills는 이름·설명만 먼저 읽고 본문은 작업이 맞을 때 읽는다([[Agent Skills 형식(agentskills.io)]]). Hermes는 기억에 작은 사실을, Skill에 필요할 때 읽을 긴 절차를 둔다([[Hermes Agent Skills]], [[Hermes Agent 기억]]) | — |
 | 1번, 레시피·스크립트 | Agent Skills 작성 요령은 에이전트가 매번 같은 논리를 새로 짜면 시험한 스크립트를 Skill의 `scripts/`에 넣으라고 한다 | 스크립트를 Skill 폴더가 아니라 just 레시피·저장소 스크립트에 두고 Skill은 부르기만 하는 것 |
 | 2번, 만드는 때 | Agent Skills 작성 요령은 실제 작업에서 뽑으라고 하고, 에이전트가 Skill 없이도 잘하면 값이 없을 수 있다고 한다. 사람이 바로잡은 것을 gotchas로 더하라고 한다 | "세 번"이라는 횟수와 "사고 한 번 + 기계로 못 막음" 조건. 다섯 자료 어디에도 횟수 기준은 없다. 같은 세 번 규칙은 이 저장소 AGENTS.md의 레시피 규칙에도 있다 |

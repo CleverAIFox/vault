@@ -36,3 +36,4 @@ checked: 2026-12-27
 
 ## 어디에 쓸까
 - aind 저장소끼리 주고받는 규칙(CleverAIFox/aind#108): 대화 대신 정해진 칸이 있는 이슈 양식으로 주고받는 까닭
+- 이미 기대는 곳: aind ADR-0016(저장소끼리 GitHub로 주고받기). ADR은 vault#152만 적었다. 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).

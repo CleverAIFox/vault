@@ -36,3 +36,4 @@ archive: https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
 
 ## 어디에 쓸까
 - 인증·암호 설계에서 공개키 알고리즘을 언제까지 쓸 수 있는지 판단할 때 쓴다.
+- 보존(2026-12-27 조사, 지금 기대는 노트·ADR 없음). 꺼내 볼 때: aind ADR-0012의 서명 알고리즘(ES256)을 다시 볼 때. 늦어도 NIST가 이 계열을 deprecated로 바꾸는 2030년 전.

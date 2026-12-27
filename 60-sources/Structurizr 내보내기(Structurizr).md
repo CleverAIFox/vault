@@ -30,3 +30,6 @@ checked: 2026-12-26
 - 필수 선택지: `-workspace`(JSON·DSL 파일 경로나 URL), `-format`. 선택: `-output`.
 - 사용자 정의 내보내기: structurizr-export Java 라이브러리의 `DiagramExporter`(뷰 여러 개) 또는 `WorkspaceExporter`(정의 하나)를 구현해 JAR로 묶고, 작업 공간 옆 `plugins` 폴더에 둔다.
 - 예: `export -workspace workspace.dsl -format json`은 DSL을 JSON 작업 공간으로 바꾼다.
+
+## 어디에 쓸까
+- 이미 기대는 곳: aind ADR-0015의 버린 선택지와 다시 볼 조건. 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).
