@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://pyyaml.org/wiki/PyYAMLDocumentation
 creator: [PyYAML]
 claim: PyYAML의 CLoader, CSafeLoader, CBaseLoader는 LibYAML로 쓴 C 판이라 순수 파이썬 판보다 훨씬 빠르지만 LibYAML 바인딩을 빌드했을 때만 있으며, 믿을 수 없는 입력에는 Loader가 아닌 SafeLoader 계열을 써야 한다.

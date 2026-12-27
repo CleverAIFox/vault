@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://agents.md
 creator: ["AGENTS.md(Agentic AI Foundation, Linux Foundation)"]
 claim: AGENTS.md는 코딩 에이전트에게 줄 맥락과 지시를 담는 필수 필드 없는 마크다운 파일이며, 빌드·테스트 명령, 코드 규칙, 커밋·PR 지침처럼 새 동료에게 알려 줄 것을 넣고, 파일이 여럿이면 편집하는 파일에 가장 가까운 것이 이긴다.

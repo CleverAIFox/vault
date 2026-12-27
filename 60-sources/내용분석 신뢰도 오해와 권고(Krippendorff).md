@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://repository.upenn.edu/handle/20.500.14332/1886
 creator: ["Klaus Krippendorff"]
 claim: 자료를 버릴 일치도 기준은 틀린 결론의 비용에 따라 정하며, 저자는 α ≥ .800, 잠정 결론이 허용되는 곳에서는 α ≥ .667을 권하되 완전 일치 말고는 마법의 숫자가 없다고 쓴다. 이 기준은 α에만 적용된다.

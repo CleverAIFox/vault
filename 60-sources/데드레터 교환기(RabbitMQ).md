@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.rabbitmq.com/docs/dlx
 creator: ["RabbitMQ", "Broadcom"]
 claim: RabbitMQ는 거부(requeue=false)·메시지 TTL 만료·대기열 길이 초과·쿼럼 대기열 배달 한도 초과의 네 경우에 메시지를 데드레터 교환기로 다시 발행하며, 기본으로는 발행자 확인 없이 다시 발행하므로 클러스터에서 안전이 보장되지 않는다(쿼럼 대기열은 최소 한 번 데드레터링을 지원한다).

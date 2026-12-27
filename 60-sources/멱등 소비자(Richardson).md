@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://microservices.io/patterns/communication-style/idempotent-consumer.html
 creator: ["Chris Richardson"]
 claim: 최소 한 번 배달하는 브로커에서는 같은 메시지가 여러 번 올 수 있으므로, 소비자는 처리한 메시지 ID를 DB에 기록해 중복을 찾아 버린다.

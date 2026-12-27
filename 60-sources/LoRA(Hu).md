@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2106.09685
 creator: ["Edward J. Hu", "Yelong Shen", "Phillip Wallis", "Zeyuan Allen-Zhu", "Yuanzhi Li", "Shean Wang", "Lu Wang", "Weizhu Chen"]
 claim: 사전학습 가중치는 그대로 두고, 고른 가중치 행렬 옆에 작은 저랭크 행렬 둘(B·A)만 학습해도 전체 파인튜닝과 비슷하거나 더 나은 성능을 내면서 학습할 매개변수를 크게 줄이고 추론 지연을 더하지 않는다.
@@ -18,7 +19,7 @@ checked: 2026-12-25
 
 ## 출처
 - Edward J. Hu 외 7명(Microsoft). "LoRA: Low-Rank Adaptation of Large Language Models". arXiv 2106.09685 v2(2021-10-16, v1 2021-06-17).
-- 게재처는 PDF와 arXiv 정보에 적혀 있지 않다(흔히 ICLR 2022로 인용되지만 **확인 필요**).
+- 실린 판(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인): ICLR 2022 본 학회 포스터, https://iclr.cc/virtual/2022/poster/6319 . PDF와 arXiv 정보에는 게재처가 없다.
 - 읽은 방법: 전문을 읽은 보조 에이전트의 보고를 받아 숫자 몇 개를 원문 추출본에서 다시 확인했다(2026-12-25).
 
 ## 핵심

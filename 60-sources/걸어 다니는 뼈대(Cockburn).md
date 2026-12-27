@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://web.archive.org/web/20080511171042/http://alistair.cockburn.us:80/index.php/Walking_skeleton
 claim: 앨리스터 코오번이 이름 붙인 방법으로, 시스템의 주요 구성 요소를 처음부터 끝까지 잇는 최소 구현을 먼저 만들고 그것을 키워 간다.
 checked: 2026-12-26

@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://support.apple.com/en-us/102338
 creator: ["Apple"]
 claim: Mac의 Charge Limit은 macOS Tahoe 26.4 이상과 Apple 실리콘 Mac에서 80~100% 사이로 완충 기준을 정하는 기능이며, 배터리 잔량 추정을 맞추려고 가끔 100%까지 충전한다.

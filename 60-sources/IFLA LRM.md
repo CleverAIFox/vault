@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://doi.org/10.82487/ifla.40.2
 creator: ["IFLA FRBR Review Group", "Pat Riva", "Patrick Le Boeuf", "Maja Žumer"]
 claim: 서지 자료를 기술하는 상위 개념 모델로, FRBR·FRAD·FRSAD를 하나로 합쳤다. 자료를 추상적 저작부터 개별 사본까지 층으로 나눠 기술한다.

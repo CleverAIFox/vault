@@ -7,6 +7,7 @@ tags: []
 dc_type: Service
 access: public
 basis: claim
+source_kind: vendor
 url: https://www.together.ai/pricing
 creator: ["Together AI"]
 claim: Together AI는 미세조정을 학습 토큰 100만 개당 값으로 받고 모델마다 최소 요금이 있으며, gpt-oss-20B 지도 미세조정은 100만 토큰당 0.40달러(최소 4달러)로 적혀 있다.

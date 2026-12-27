@@ -7,6 +7,7 @@ tags: []
 dc_type: Service
 access: public
 basis: claim
+source_kind: official-docs
 url: https://open.law.go.kr/LSO/openApi/guideResult.do?htmlName=ordinListGuide
 creator: ["법제처"]
 claim: 자치법규 목록 조회 API(lawSearch.do, target=ordin)는 기본으로 현행 자치법규를 돌려주고, org로 광역 지자체를, sborg로 그 아래 시·군·구를 고르며, 한 번에 최대 100건을 준다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: definition
+source_kind: originator
 url: https://martinfowler.com/bliki/ContinuousDelivery.html
 creator: ["Martin Fowler"]
 claim: 지속적 전달은 소프트웨어를 언제든 운영에 내보낼 수 있게 만드는 개발 규율이다. 모든 변경이 자동으로 운영에 나가는 것은 지속적 배포라 따로 부른다.

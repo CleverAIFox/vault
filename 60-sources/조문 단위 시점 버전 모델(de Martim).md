@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2506.07853
 creator: ["Hudson de Martim"]
 claim: LRMoo를 바탕으로 법 규범의 변천을 조문(구성요소) 단위의 버전 사슬과 개정 사건으로 모델링하면, 법 텍스트의 어느 부분이든 특정 날짜의 모습을 결정론적으로 재구성할 수 있다.

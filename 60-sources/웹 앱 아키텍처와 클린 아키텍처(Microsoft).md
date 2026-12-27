@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures
 creator: [Microsoft]
 claim: 전통적 N계층에서는 업무 논리가 데이터 접근에 컴파일 의존해 시험에 데이터베이스가 필요하다. 클린 아키텍처는 의존을 뒤집어 인프라와 UI가 애플리케이션 핵심에 의존하게 하고, 그래서 핵심을 따로 단위 시험할 수 있다.

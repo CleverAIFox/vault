@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2401.07702
 creator: ["Christopher Davis", "Andrew Caines", "Øistein Andersen", "Shiva Taslimipoor", "Helen Yannakoudakis", "Zheng Yuan", "Christopher Bryant", "Marek Rei", "Paula Buttery"]
 claim: 언어 모델을 프롬프트로 써서 영어 학습자 글을 교정하면, 유창성 교정 기준(JFLEG)에서는 지도 학습 최고 모델에 가깝지만 최소 수정 기준(FCE, CoNLL-14)에서는 크게 못 미친다. 저자들은 언어 모델이 아직 유창성 다시 쓰기 쪽으로 치우쳤을 수 있다고 본다.

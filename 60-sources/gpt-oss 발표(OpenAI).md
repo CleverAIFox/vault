@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://openai.com/index/introducing-gpt-oss/
 creator: ["OpenAI"]
 claim: OpenAI의 gpt-oss-20b는 Apache 2.0 라이선스의 오픈 가중치 모델이고 16GB 메모리에서 돌릴 수 있다.

@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Service
 access: public
 basis: claim
+source_kind: vendor
 url: https://aws.amazon.com/ec2/instance-types/g6e/
 creator: ["Amazon Web Services"]
 claim: EC2 G6e는 NVIDIA L40S(GPU당 48GB)를 1~8장 붙인 인스턴스이고, AWS는 작은 모델의 단일 노드 미세조정에 알맞다고 적는다.

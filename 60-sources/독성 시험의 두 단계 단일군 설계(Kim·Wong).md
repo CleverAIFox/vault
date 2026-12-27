@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6522135
 creator: ["Seongho Kim", "Weng Kee Wong"]
 claim: Simon(1989)의 두 단계 설계는 1단계에서 기준에 못 미치면 실패로 멈추고, 그렇지 않으면 2단계로 사람을 더 넣어 전체로 판정한다. 1단계에서 성공으로 일찍 끝내는 길은 없다. Kim·Wong은 이 설계를 독성 시험(허용 독성률 p0 > 목표 p1)에 쓰도록, 효능 설계의 (1−p0, 1−p1) 해를 옮겨 쓰는 방법을 보였다.

@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://abseil.io/resources/swe-book/html/ch20.html
 creator: ["Caitlin Sadowski"]
 claim: Google의 정적 분석은 대개 새로 생긴 경고나 고친 줄의 경고만 보여 준다. 잘 돌아가는 코드의 옛 문제는 보안 문제처럼 특히 중요할 때만 드러내 고친다.

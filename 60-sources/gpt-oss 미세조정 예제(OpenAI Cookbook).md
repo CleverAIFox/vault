@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developers.openai.com/cookbook/articles/gpt-oss/fine-tune-transfomers
 creator: ["Edward Beeching", "Quentin Gallouédec", "Lewis Tunstall"]
 claim: OpenAI Cookbook은 gpt-oss-20b를 Hugging Face TRL의 SFTTrainer와 LoRA(rank 8, alpha 16)로 다국어 추론 데이터에 미세조정하는 예를 보이며, MXFP4 가중치를 풀어 GPU 한 장에서 학습한다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2605.24117
 creator: ["Yingtie Lei", "Zhongwei Wan", "Jiankun Zhang", "Samiul Alam", "Mi Zhang"]
 claim: 에이전트가 경험에서 만든 스킬은 배운 과제를 다시 풀 때는 성공률을 높였지만 처음 보는 과제(맥락 변화, 적대적, 조합)로는 일관되게 옮겨지지 않았고, 여러 모델에서 스킬 없음보다 낮아지기도 했다. 원래 경로를 그대로 다시 쓰는 기준선이 가장 강했다. 심사 전 원고다.
@@ -32,5 +33,6 @@ checked: 2026-12-27
 7. 따로 한계 절은 없다. 칸마다 몇 번 돌렸는지 읽은 부분에서 찾지 못했다.
 
 ## 어디에 쓸까
+- 심사 전이다(실린 판은 2026-12-27에 찾지 못함). aind ADR-0017과 스킬 규칙에서는 우리 시험 결과가 주된 근거이고 이 노트는 보조 근거다. 혼자 결정을 받치지 않는다(vault#181).
 - [[Skills 넣을 곳과 만드는 때]]: 에이전트가 만든 스킬을 시험 없이 합치지 않는 근거
 - CleverAIFox/aind#115(시험 단계)

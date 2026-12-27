@@ -10,6 +10,8 @@ vault의 맥락이다. 에이전트는 [AGENTS.md](AGENTS.md)의 공통 규칙�
 
 이 저장소는 사람의 지식 베이스다. 구조와 규칙은 [README.md](README.md)를 따른다.
 
+품질이 좋은 자료만 둔다. 자료 노트를 쓰거나 고치기 전에 [docs/guides/notes.md 「자료 고르기」](docs/guides/notes.md#자료-고르기)를 읽는다. 약한 자료는 올리지 않고 더 좋은 자료를 찾는다.
+
 ## 용어
 
 노트 유형(area, principle, concept, decision, incident, source, project)과 필드의 뜻은 [00-schema.md](00-schema.md)에 있다.

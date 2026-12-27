@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://www.asc.upenn.edu/sites/default/files/2021-03/Answering%20the%20Call%20for%20a%20Standard%20Reliability%20Measure%20for%20Coding%20Data.pdf
 creator: ["Andrew F. Hayes", "Klaus Krippendorff"]
 claim: 코딩 자료의 신뢰도 표준 척도로 Krippendorff α를 제안하고 SPSS·SAS 매크로(KALPHA)와 부트스트랩 신뢰구간을 내놓는다. 이 논문은 .800·.667을 권고 기준으로 제시하지 않는다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://github.blog/engineering/scripts-to-rule-them-all/
 creator: ["Jon Maddox", "GitHub"]
 claim: GitHub은 모든 프로젝트에 같은 이름의 진입 스크립트(bootstrap, setup, update, server, test, cibuild, console)를 두어, 어느 저장소든 같은 방법으로 시작하게 했다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://www.anthropic.com/engineering/building-effective-agents
 creator: ["Erik S.", "Barry Zhang", "Anthropic"]
 claim: LLM 응용은 가장 단순한 해법에서 시작해 측정으로 효과가 보일 때만 복잡도를 더하고, 정해진 코드 경로를 따르는 워크플로와 LLM이 스스로 과정을 정하는 에이전트를 구분해 고른다.

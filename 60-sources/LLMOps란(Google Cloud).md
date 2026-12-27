@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: definition
+source_kind: vendor
 url: https://cloud.google.com/discover/what-is-llmops
 creator: ["Google Cloud"]
 claim: LLMOps는 대규모 언어 모델을 관리하고 운영하는 실무와 과정이며, LLM에 고유한 문제를 다루는 MLOps의 특화된 부분집합이다.
@@ -27,4 +28,5 @@ checked: 2026-12-27
 4. 지시문(프롬프트) 관리, 기준 자료로 평가하기, 모델·지시문이 바뀔 때 다시 평가하기는 이 쪽에 없다.
 
 ## 어디에 쓸까
+- 회사 소개 쪽이다. 심사 받은 학술지·주 학회의 LLMOps 정의를 찾지 못해(2026-12-27, Crossref 제목 검색과 웹 검색. 후보 IEEE Software 42(1) 2025 Tantithamthavorn 외는 본문을 받지 못함) 남긴다(vault#181).
 - [[LLMOps]]

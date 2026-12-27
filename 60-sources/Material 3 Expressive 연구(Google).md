@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://design.google/library/expressive-material-design-google-research
 creator: ["Google Design"]
 claim: Google은 46개 연구, 1만 8천 명 넘는 참가자로 Material 3 Expressive를 시험했고, 눈 추적 실험에서 핵심 화면 요소를 최대 4배 빨리 찾았으며 45세 이상의 응시 시간 차이가 사라졌다고 보고한다.

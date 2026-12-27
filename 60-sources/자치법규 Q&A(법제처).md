@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.moleg.go.kr/board.es?mid=a10404000000&bid=0007&act=view&list_no=138576
 creator: ["법제처 자치법제지원과"]
 claim: 상위 법령의 내용은 자치법규에 다시 적지 않아도 적용되므로 그대로 다시 규정하지 않는 것이 좋다. 다시 적으면 법령이 바뀔 때마다 조례도 고쳐야 하고, 고치지 않은 내용이 남으면 효력 다툼이 생길 수 있다.

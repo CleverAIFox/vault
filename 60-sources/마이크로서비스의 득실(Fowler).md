@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://martinfowler.com/articles/microservice-trade-offs.html
 creator: ["Martin Fowler"]
 claim: 마이크로서비스는 강한 모듈 경계, 독립 배포, 기술 다양성을 주는 대신 분산, 최종 일관성, 운영 복잡도의 비용을 치른다. 모놀리스로 복잡도를 다룰 수 있으면 마이크로서비스를 쓰지 않는다.

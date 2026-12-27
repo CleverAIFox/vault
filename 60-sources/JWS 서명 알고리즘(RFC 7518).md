@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.rfc-editor.org/rfc/rfc7518#section-3.1
 creator: [Michael B. Jones]
 claim: JWS의 alg 값 가운데 HS256은 구현 필수, RS256은 권장, ES256(P-256과 SHA-256의 ECDSA)은 앞으로 요구가 강해질 권장(Recommended+)이며, ES256 서명은 R과 S를 32옥텟씩 이은 64옥텟이어야 한다.

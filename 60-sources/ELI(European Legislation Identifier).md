@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52012XG1026(01)
 creator: ["Council of the European Union"]
 claim: EU 이사회는 사람과 기계가 모두 읽을 수 있는 법령 고유 식별자(ELI URI)와 권장 온톨로지에 따른 메타데이터를 회원국이 자발적·점진적으로 도입하도록 권했고, ELI는 통합본·폐지 같은 법적 자원의 변화도 고려해 설계됐다.

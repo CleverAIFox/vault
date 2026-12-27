@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2308.00352
 creator: ["Sirui Hong", "Mingchen Zhuge", "Jiaqi Chen", "Xiawu Zheng", "Yuheng Cheng", "Ceyao Zhang", "Jinlin Wang", "Zili Wang", "Steven Ka Shing Yau", "Zijuan Lin", "Liyang Zhou", "Chenyu Ran", "Lingfeng Xiao", "Chenglin Wu", "Jürgen Schmidhuber"]
 claim: MetaGPT는 표준 작업 절차(SOP)를 따라 에이전트가 대화 대신 요구 문서·설계 문서·인터페이스 명세 같은 정해진 양식의 결과물로 주고받게 한다. LLM끼리의 잡담이 일으키는 환각과 여러 차례 주고받으며 생기는 정보 왜곡을 줄이기 위해서다. 에이전트는 공유 메시지 풀에 올리고 자기 역할에 맞는 정보만 구독한다.
@@ -19,7 +20,7 @@ checked: 2026-12-27
 ## 출처
 - 저자: Sirui Hong(DeepWisdom) 외 14명, 교신 저자 Chenglin Wu
 - 원제: MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework
-- 판: arXiv v1(2023-08-01)부터 v7(2024-11-01)까지. 읽은 초록 쪽에는 학회 표시가 없다. ICLR 2024 발표로 알려져 있으나 이번에 확인하지 못했다(「확인 필요」). CC BY 4.0.
+- 판: arXiv v1(2023-08-01)부터 v7(2024-11-01)까지. 읽은 초록 쪽에는 학회 표시가 없다. 실린 판(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인): ICLR 2024 본 학회 Oral, https://openreview.net/forum?id=VtmBAGCN7o . CC BY 4.0.
 - 읽은 곳: 초록 쪽 전체와 HTML v7 본문의 앞 약 40%(서론, 3절 방법, 4절 실험의 앞부분)를 원문으로 읽었다(2026-12-27). 표 1·3의 수치, 부록 D(한계)는 원문으로 읽지 못해 옮기지 않는다.
 
 ## 핵심

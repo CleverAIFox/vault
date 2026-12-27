@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html
 creator: ["Lianmin Zheng", "Wei-Lin Chiang", "Ying Sheng", "Siyuan Zhuang", "Zhanghao Wu", "Yonghao Zhuang", "Zi Lin", "Zhuohan Li", "Dacheng Li", "Eric P. Xing", "Hao Zhang", "Joseph E. Gonzalez", "Ion Stoica"]
 claim: GPT-4 판정자는 MT-bench와 Chatbot Arena에서 사람과 80% 넘게 일치해 사람끼리의 일치와 비슷하지만, 위치·장황함 편향과 수학 채점의 약점이 있고, 자기 선호 편향은 자료가 적어 판단하지 못했다.

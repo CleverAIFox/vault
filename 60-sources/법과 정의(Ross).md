@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: restricted
 basis: claim
+source_kind: peer-reviewed
 url: https://archive.org/details/onlawjustice0000ross
 creator: ["Alf Ross"]
 claim: 규범 충돌은 같은 사실 조건에 양립할 수 없는 법적 효과가 붙는 것이고, 적용 범위의 겹침에 따라 전부-전부·전부-일부·일부-일부의 셋으로 나뉜다. 신법·특별법·상위법 우선은 중요한 원칙이지만 절대 공리가 아니어서, 충돌은 논리로 찾을 수 있어도 기계적으로 풀 수는 없다.

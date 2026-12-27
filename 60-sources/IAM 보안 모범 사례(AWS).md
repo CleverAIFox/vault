@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html
 creator: ["Amazon Web Services"]
 claim: 사람은 ID 공급자 연동으로, 작업 부하는 IAM 역할로 임시 자격 증명을 받아 AWS에 접근하고, 장기 자격 증명은 피할 수 없는 경우에만 MFA·갱신과 함께 쓰며, 권한은 최소 권한으로 좁힌다.

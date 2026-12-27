@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part1-vocabulary/akn-core-v1.0-os-part1-vocabulary.html
 creator: ["OASIS LegalDocumentML (LegalDocML) TC", "Monica Palmirani", "Fabio Vitali"]
 claim: 의회·법원 문서를 위한 XML 표준으로, 법적 자원을 FRBR의 네 층으로 참조한다. 개정이 시행된 시점의 판은 같은 Work의 다른 Expression이다.

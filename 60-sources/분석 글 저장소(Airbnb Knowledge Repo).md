@@ -7,6 +7,7 @@ tags: []
 dc_type: Software
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/airbnb/knowledge-repo
 creator: ["Airbnb"]
 claim: Airbnb Knowledge Repo는 분석 글을 노트북째(제목·저자·태그·날짜·tldr 머리 정보를 붙여) git 저장소에 올리고 PR 검토를 거쳐 합치게 해, 재현할 수 있는 분석 공유를 내세웠다. 저장소는 보관(읽기 전용) 상태다.

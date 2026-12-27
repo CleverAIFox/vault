@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.beets.io/en/v1.2.0/reference/config.html
 creator: ["Adrian Sampson"]
 claim: beets는 자동 태깅 후보와의 거리가 strong_rec_thresh(기본 0.04)보다 작으면 강한 추천으로 보고 묻지 않고 받아들이며, timid 모드에서는 가까운 후보도 모두 확인을 받는다. 그보다 먼 후보는 추천만 하거나 선택지를 보인다.

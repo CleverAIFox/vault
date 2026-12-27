@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://abseil.io/resources/swe-book/html/ch15.html
 creator: ["Hyrum Wright"]
 claim: 지원 종료 경고는 새 사용을 조금 줄일 뿐 옛 사용을 옮기지 못한다. 옛것을 없애려면 기한, 전담 팀, 새 사용을 막는 도구가 함께 있어야 한다.

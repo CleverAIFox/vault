@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.rfc-editor.org/rfc/rfc9110#section-8.8.2
 creator: ["R. Fielding", "M. Nottingham", "J. Reschke"]
 claim: HTTP 원서버는 마지막 수정 시각을 합리적이고 일관되게 정할 수 있는 표현에 Last-Modified를 보내야 하며(SHOULD), 그 값은 응답의 Date보다 늦어서는 안 되고(MUST NOT), 클라이언트는 이 값으로 If-Modified-Since 조건 요청을 보내 바뀌지 않은 표현의 전송을 피할 수 있다.

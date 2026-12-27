@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://info.arxiv.org/help/api/user-manual.html
 creator: ["arXiv"]
 claim: arXiv API는 판 번호 없이 id_list로 물으면 최신 판을 주고, 항목의 published는 1판 제출일, updated는 받은 판의 제출일이며, 철회는 지우지 않고 철회 사유를 Comments에 단 새 판으로 기록한다.

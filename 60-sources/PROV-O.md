@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.w3.org/TR/prov-o/
 creator: ["Timothy Lebo", "Satya Sahoo", "Deborah McGuinness", "W3C Provenance Working Group"]
 claim: 출처 이력을 개체(Entity), 활동(Activity), 행위자(Agent)와 그 관계로 표현하고, 개체가 다른 개체에서 나온 관계를 prov:wasDerivedFrom으로 적는 W3C 온톨로지다.

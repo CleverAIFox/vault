@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://learn.microsoft.com/en-us/windows/package-manager/configuration/
 creator: ["Microsoft"]
 claim: WinGet Configuration은 설치할 패키지와 PowerShell DSC 리소스로 적용할 설정을 YAML 파일 하나에 선언하고 winget configure로 적용·확인하며, winget configure는 WinGet v1.6.2631 이상이 필요하다.

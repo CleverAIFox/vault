@@ -13,7 +13,7 @@ broader_partitive: ["[[DevOps]]"]
 broader_instantial: []
 related: []
 prerequisites: []
-derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "[[DevOps란(AWS)]]"]
+derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "[[DevOps 개념과 과제 조사(Leite)]]"]
 ---
 # CI·CD
 
@@ -23,7 +23,7 @@ derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "
 - 지속적 통합(CI): 팀의 각자가 적어도 하루에 한 번 변경을 공동 코드베이스에 합치고, 합칠 때마다 시험을 포함한 자동 빌드로 확인하는 실무([[지속적 통합(Fowler)]]).
 - 지속적 전달(CD): 소프트웨어를 언제든 운영에 내보낼 수 있게 만드는 규율. CI 위에서 운영 배포의 마지막 단계를 다룬다([[지속적 전달(Fowler)]]).
 - 지속적 배포: 모든 변경이 자동으로 운영에 나간다. 지속적 전달이 먼저 있어야 한다([[지속적 전달(Fowler)]]).
-- AWS는 CI와 CD를 DevOps 실무로 든다([[DevOps란(AWS)]]).
+- Leite 외는 지속적 통합과 배포 파이프라인을 DevOps의 전달 개념으로 든다([[DevOps 개념과 과제 조사(Leite)]]).
 
 ## 예시
 이 분류는 이 노트의 것이다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.16910/11.4.2
 creator: ["Olivia Gerber-Morón", "Agnieszka Szarkowska", "Bencie Woll"]
 claim: 두 줄 자막에서 문법 단위(구)를 줄 사이로 가른 자막은 인지 부담을 더 높였지만 이해도를 떨어뜨리지는 않았다.

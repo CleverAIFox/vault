@@ -7,6 +7,7 @@ tags: []
 dc_type: Software
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.chezmoi.io/
 creator: ["Tom Payne (twpayne)"]
 claim: chezmoi는 원본 상태(source state)와 기기별 설정으로 목표 상태를 계산해 집 폴더를 맞추는 dotfile 관리 도구이며, 템플릿으로 기기 차이를, 비밀번호 관리자 함수와 파일 암호화로 비밀값을 다룬다.

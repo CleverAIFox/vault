@@ -7,19 +7,21 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2602.12670
+source_kind: peer-reviewed
+url: https://neurips.cc/virtual/2026/poster/139353
 creator: ["Xiangyi Li", "Yimin Liu", "Wenbo Chen", "Bingran You", "Zonglin Di"]
-claim: 사람이 다듬은 스킬은 87개 과제에서 18개 모델·하네스 조합 모두의 평균 통과율을 높였고(평균 33.9%→50.5%, 과제 13개에서는 낮췄다) 에이전트가 스스로 만든 스킬은 세 조합 모두에서 스킬 없음보다 낮았다(−8.1~−11.5%p). 짧고 초점 있는 스킬이 길고 망라한 스킬보다 나았다. 심사 전 원고다.
+claim: 사람이 다듬은 스킬은 87개 과제에서 18개 모델·하네스 조합 모두의 평균 통과율을 높였고(평균 33.9%→50.5%, 과제 13개에서는 낮췄다) 에이전트가 스스로 만든 스킬은 세 조합 모두에서 스킬 없음보다 낮았다(−8.1~−11.5%p). 짧고 초점 있는 스킬이 길고 망라한 스킬보다 나았다. NeurIPS 2026 Evaluations and Datasets 트랙 논문이다.
 checked: 2026-12-27
 ---
 # 에이전트 스킬 효과 벤치마크(SkillsBench)
 
-> 한 줄 요약: 87개 과제에서 스킬이 에이전트를 얼마나 돕는지 쟀다. 사람이 다듬은 스킬은 모든 조합에서 평균을 올렸고(과제 13개에서는 낮췄다), 에이전트가 스스로 쓴 스킬은 오히려 낮췄다. 심사 전 원고다.
+> 한 줄 요약: 87개 과제에서 스킬이 에이전트를 얼마나 돕는지 쟀다. 사람이 다듬은 스킬은 모든 조합에서 평균을 올렸고(과제 13개에서는 낮췄다), 에이전트가 스스로 쓴 스킬은 오히려 낮췄다. NeurIPS 2026 Evaluations and Datasets 트랙 논문이다.
 
 ## 출처
 - 저자: Xiangyi Li 외 76명(BenchFlow 등 36개 소속)
 - 원제: SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
-- 판: arXiv v1(2026-02-13)~v4(2026-06-14). 학회·학술지 표시가 없다(심사 전).
+- 실린 판(2026-12-27 확인): NeurIPS 2026 Evaluations and Datasets 트랙 포스터, https://neurips.cc/virtual/2026/poster/139353 . 초록의 과제 87개, 조합 18개, 33.9%→50.5%는 노트와 같다. 실린 판의 저자는 61명이고 다섯째가 Yifeng He다(creator는 arXiv 판 순서). 실린 판은 초록과 서지만 읽었다(OpenReview PDF가 403). 아래 핵심의 숫자 가운데 초록에 없는 것은 arXiv 판에서 옮긴 것이고, 실린 판에서 같은지는 확인 필요.
+- arXiv 판: v1(2026-02-13)~v4(2026-06-14), https://arxiv.org/abs/2602.12670
 - 읽은 곳: 초록 쪽 전체와 HTML v4 본문의 약 앞 80%(초록~8절, 표 2·3, 5.1절, 6.1절 한계)를 원문으로 읽었다(2026-12-27). 부록 D.6 이후는 원문으로 읽지 못해 옮기지 않는다.
 
 ## 핵심

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://let.uvt.nl/general/people/bunt/docs/AnnotationHandbookChapter2.pdf
 creator: ["James Pustejovsky", "Harry Bunt", "Annie Zaenen"]
 claim: 주석 체계는 MATTER 순환(Model, Annotate, Train, Test, Evaluate, Revise)으로 만들고, 그 앞단에서는 작은 표본으로 모델과 지침을 고치는 MAMA 반복을 여러 번 돈다. 주석자가 정확히 달기 어려운 범주는 체계에서 뺀다.

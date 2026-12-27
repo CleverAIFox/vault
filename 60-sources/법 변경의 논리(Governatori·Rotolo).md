@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: restricted
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1007/978-3-319-19575-9_12
 creator: ["Guido Governatori", "Antonino Rotolo"]
 claim: 규범에는 효력 시점(언제부터 효과를 내나)과 법체계를 보는 시점(어느 판본의 법체계에서 보나)이라는 두 시간축이 있다. 폐지는 규범을 남겨 두되 그 뒤로 효과를 내지 못하게 하고(ex nunc), 무효는 규범을 지워 없던 것으로 보아 지난 효과까지 거둔다(ex tunc). 법 변경은 명시적 변경과 암묵적 변경으로 나뉜다.

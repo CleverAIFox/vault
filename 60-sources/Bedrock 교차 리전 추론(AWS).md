@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html
 creator: ["Amazon Web Services"]
 claim: Amazon Bedrock의 In-Region 호출은 요청이 지정한 리전을 떠나지 않고, Geographic 교차 리전 추론은 프로필의 지리 경계 안 리전으로, Global 교차 리전 추론은 전 세계 지원 상용 리전 어디로든 보낸다. 교차 리전 추론에서는 입력과 출력이 원래 리전 밖으로 옮겨질 수 있고, 남용 탐지를 위해 저장하는 경우 도착 리전에 저장된다.

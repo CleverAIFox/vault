@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://hai.stanford.edu/policy/making-local-law-legible-llm-assisted-detection-of-discrimination
 creator: ["Dan Bateyko", "Yasmine Mabene", "Derek Ouyang", "Daniel E. Ho"]
 claim: 미국 지방 법규 약 900만 개 조항을 LLM 단계로 걸러 9,980개 우선 검토 후보로 줄였다. 차별 대우 조항 찾기는 재현율·정밀도 0.91이었지만, 최고 우선순위 판단은 사람과 비교해 재현율 0.89, 정밀도 0.47, 카파 0.31로 사람 검토가 필요했다.

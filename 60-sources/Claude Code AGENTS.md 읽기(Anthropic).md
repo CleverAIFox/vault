@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://code.claude.com/docs/en/memory
 creator: ["Anthropic"]
 claim: Claude Code는 v2.1.277부터 AGENTS.md를 프로젝트 지침으로 읽되, 기본값으로는 작업 폴더나 그 위에 CLAUDE.md가 없을 때만 읽는다.

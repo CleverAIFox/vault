@@ -7,7 +7,7 @@ tags: []
 alt_labels: [대규모 언어 모델 운영]
 en_label: LLMOps
 definition: 대규모 언어 모델의 배포, 데이터 관리, 학습·미세조정, 감시·평가를 다루는 MLOps의 한 종류.
-scope_note: 출처(Google Cloud)는 지시문 관리와 기준 자료 재평가를 들지 않는다. 그 둘을 여기에 넣는 것은 이 노트의 분류다.
+scope_note: 심사 받은 학술지·주 학회의 정의를 찾지 못해(vault#181) 회사 소개 쪽(Google Cloud)에 기댄다. 출처(Google Cloud)는 지시문 관리와 기준 자료 재평가를 들지 않는다. 그 둘을 여기에 넣는 것은 이 노트의 분류다.
 broader_generic: ["[[MLOps]]"]
 broader_partitive: []
 broader_instantial: []

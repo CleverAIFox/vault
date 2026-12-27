@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://abseil.io/resources/swe-book/html/ch23.html
 creator: ["Rachel Tannenbaum"]
 claim: 병합 전(presubmit)에는 빠르고 믿을 만한 시험만 돌리고, 크고 느린 시험은 병합 뒤(post-submit)에 돌린다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://html.spec.whatwg.org/multipage/forms.html
 creator: ["WHATWG"]
 claim: placeholder 속성은 라벨 대신 쓰지 않으며, 로그인과 가입 칸에는 current-password·new-password·username 자동 완성 값을 쓰고, 서버는 클라이언트 검증에 기대지 않는다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://hermesagent.com/docs/user-guide/features/context-files
 creator: ["Nous Research"]
 claim: Hermes Agent는 세션마다 프로젝트 맥락 파일을 하나만 읽고, .hermes.md → AGENTS.override.md → AGENTS.md → CLAUDE.md → .cursorrules 순서로 처음 찾은 것을 쓴다.

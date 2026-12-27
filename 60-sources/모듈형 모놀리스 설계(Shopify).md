@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity
 creator: ["Kirsten Westeinde"]
 claim: Shopify는 커진 Rails 모놀리스를 마이크로서비스로 쪼개지 않고, 코드를 실제 업무 개념별 구성 요소로 다시 묶고 경계 위반을 도구로 잡는 모듈형 모놀리스로 바꾸기로 했다.

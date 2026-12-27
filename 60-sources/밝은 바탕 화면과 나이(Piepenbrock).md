@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1080/00140139.2013.790485
 creator: [Cosima Piepenbrock, Susanne Mayr, Iris Mund, Axel Buchner]
 claim: 밝은 바탕에 어두운 글자는 젊은 사람과 나이 든 사람 모두에게 어두운 바탕에 밝은 글자보다 잘 읽힌다.

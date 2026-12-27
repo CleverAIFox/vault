@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1007/s10506-024-09423-9
 creator: ["Gijs van Dijck", "Carlos Aguilera", "Shashank Chakravarthy"]
 claim: EU 법령 조항 주석에서 주석자 간 일치(검토 전후)와 같은 주석자의 반복 일치를 따로 재어, 실수와 진짜 불일치를 가려내는 방법을 제시했다.

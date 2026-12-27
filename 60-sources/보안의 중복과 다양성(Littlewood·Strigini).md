@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://openaccess.city.ac.uk/id/eprint/255/
 creator: ["Bev Littlewood", "Lorenzo Strigini"]
 claim: 중복·다양성을 쓴 방어 둘을 겹쳤을 때의 이득은 각 방어의 성능만이 아니라 두 방어의 실패가 얼마나 서로 의존하는지에 달려 있고, 실패 독립은 주장하기 어렵고 거의 맞지 않으므로 둘을 따로 평가해서는 짝의 효과를 알 수 없다.

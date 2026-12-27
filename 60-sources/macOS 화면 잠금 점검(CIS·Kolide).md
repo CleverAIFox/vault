@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.tenable.com/audits/items/CIS_Apple_macOS_26_Tahoe_v1.0.0_L1.audit:aecee681830ecbe00552801b611b5b32
 creator: ["Center for Internet Security", "Tenable", "Kolide"]
 claim: CIS macOS 26 Tahoe 벤치마크는 화면 보호기 시작이나 화면 꺼짐 뒤 0초 또는 5초 안에 암호를 요구하라고 권고하고, Kolide의 macOS 화면 잠금 점검은 그보다 느슨한 5분(300초) 이하 유예를 통과로 본다.

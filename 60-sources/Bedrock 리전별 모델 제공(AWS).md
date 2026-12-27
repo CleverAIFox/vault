@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
 creator: ["Amazon Web Services"]
 claim: 2026-12-25 기준 Amazon Bedrock 서울 리전에서는 비중국계 오픈 가중치 모델을 쓸 수 없고, gpt-oss·Gemma 3·Mistral Large 3은 도쿄 리전에서 쓸 수 있다.

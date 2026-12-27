@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/wellarchitected/latest/framework/sec02-bp02.html
 creator: ["Amazon Web Services"]
 claim: 장기 자격 증명은 지울 때까지 살아 있어 한 번 새면 계속 쓰이므로, 사람과 기계 모두 가능한 곳에서는 저절로 만료되는 임시 자격 증명을 쓰고, 남는 장기 자격 증명은 좁히고 감시하고 주기적으로 바꾼다.

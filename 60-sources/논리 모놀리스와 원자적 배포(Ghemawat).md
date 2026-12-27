@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1145/3593856.3595909
 creator: ["Sanjay Ghemawat", "Robert Grandl", "Srdjan Petrovic", "Michael Whittaker", "Parveen Patel", "Ivan Posva", "Amin Vahdat"]
 claim: 마이크로서비스는 논리 경계(코드를 어떻게 쓰나)와 물리 경계(어떻게 배포하나)를 섞는다. 논리 구성 요소로 나눈 모놀리스로 쓰고, 배치는 실행 환경에 맡기고, 원자적으로 배포하자는 제안이다. 시제품은 지연을 최대 15배, 비용을 최대 9배 줄였다고 보고한다.

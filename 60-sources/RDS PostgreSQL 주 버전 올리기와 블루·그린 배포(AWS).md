@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.PostgreSQL.html
 creator: ["Amazon Web Services"]
 claim: RDS for PostgreSQL은 주 버전을 pg_upgrade로 올리며 끝날 때까지 중단이 생기고 올린 뒤에는 되돌릴 수 없어 올리기 전 스냅숏으로 새 DB를 만들어야 하지만, 블루/그린 배포로 주 버전을 올리면 논리 복제로 맞춘 그린 환경으로 보통 1분 안에 전환한다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://hermesagent.com/docs/user-guide/features/memory
 creator: ["Nous Research"]
 claim: Hermes Agent의 기억은 ~/.hermes/memories/의 MEMORY.md(2,200자)와 USER.md(1,375자) 두 파일이며, 세션 시작 때 시스템 프롬프트에 고정 사본으로 들어가고 글자 수 한도를 넘으면 쓰기가 오류로 막힌다.

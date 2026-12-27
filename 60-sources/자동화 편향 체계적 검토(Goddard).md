@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751/
 creator: ["Kate Goddard", "Abdul Roudsari", "Jeremy C Wyatt"]
 claim: 74개 연구를 검토한 결과 자동화 편향은 분야를 가리지 않는 꽤 견고한 효과이고, 임상 의사결정 지원이 틀린 조언을 할 때 틀린 결정 위험이 26% 커졌으며(위험비 1.26, 95% CI 1.11~1.44, 4편 메타분석), 사용자 책임감 강조·훈련·조언의 확신도 갱신·명령 대신 정보 제시가 이를 줄인다.

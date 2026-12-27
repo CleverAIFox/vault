@@ -7,19 +7,21 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2605.20563
+source_kind: peer-reviewed
+url: https://neurips.cc/virtual/2026/poster/151127
 creator: ["Mengyang Liu", "Taozhi Chen", "Zhenhua Xu", "Xue Jiang", "Yihong Dong"]
-claim: 에이전트마다 git worktree로 작업 공간을 나누면 충돌 해결이 나중의 병합 단계로 밀려 되돌리기 비싸지고, 둘 다 컴파일되지만 합치면 깨지는 의미 충돌은 지금 도구로 자동으로 풀지 못한다. 공유 작업 공간에서 파일 판 번호로 낡은 쓰기를 그 자리에서 거부하는 STORM은 worktree 방식보다 Commit0-Lite에서 18.7점, PaperBench에서 1.4점 높았다. 심사 전 원고다.
+claim: 에이전트마다 git worktree로 작업 공간을 나누면 충돌 해결이 나중의 병합 단계로 밀려 되돌리기 비싸지고, 둘 다 컴파일되지만 합치면 깨지는 의미 충돌은 지금 도구로 자동으로 풀지 못한다. 공유 작업 공간에서 파일 판 번호로 낡은 쓰기를 그 자리에서 거부하는 STORM은 세 모델 평균으로 worktree 방식보다 Commit0-Lite에서 통과율 +26.7점(가중)·+17.0점(매크로), PaperBench에서 +5.2점 높았고 비용 효율은 같거나 나았다. NeurIPS 2026 본 학회 논문이다.
 checked: 2026-12-27
 ---
 # 다중 에이전트 상태 관리(STORM)
 
-> 한 줄 요약: 작업 공간을 나누기만 하면 충돌을 나중으로 미룰 뿐이라고 보고, 모든 에이전트가 한 작업 공간을 쓰되 낡은 읽기에 기댄 쓰기를 그 자리에서 거부하는 방식을 제안한다. 심사 전 원고다.
+> 한 줄 요약: 작업 공간을 나누기만 하면 충돌을 나중으로 미룰 뿐이라고 보고, 모든 에이전트가 한 작업 공간을 쓰되 낡은 읽기에 기댄 쓰기를 그 자리에서 거부하는 방식을 제안한다. NeurIPS 2026 본 학회 논문이다.
 
 ## 출처
 - 저자: Mengyang Liu(상하이교통대, Cortices AI), Taozhi Chen(Emory대), Zhenhua Xu, Xue Jiang, Yihong Dong(베이징대)
 - 원제: Multi-agent Collaboration with State Management. STORM은 STate-ORiented Management다.
-- 판: arXiv v1(2026-05-19)뿐이다. 학회·학술지 표시가 없다(심사 전). CC BY 4.0.
+- 실린 판(2026-12-27 확인): NeurIPS 2026 본 학회 포스터, https://neurips.cc/virtual/2026/poster/151127 . claim의 숫자는 실린 판 초록의 세 모델 평균이다. 앞 판의 claim에 적었던 「Commit0-Lite 18.7점, PaperBench 1.4점」은 arXiv v1에서 옮긴 값이다. 실린 판 초록의 값과 다르고, 이 노트 핵심의 표(Sonnet 4.6)로 셈한 Commit0-Lite 차이 21.6점과도 맞지 않아 어디서 왔는지 확인 필요. 실린 판은 초록과 서지만 읽었다(OpenReview PDF가 403). 아래 핵심의 숫자 가운데 초록에 없는 것은 arXiv 판에서 옮긴 것이고, 실린 판에서 같은지는 확인 필요.
+- arXiv 판: v1(2026-05-19), https://arxiv.org/abs/2605.20563, CC BY 4.0
 - 읽은 곳: 초록 쪽 전체와 HTML 본문의 앞 약 절반(서론, 2절 STORM, 3절 실험과 표)을 원문으로 읽었다(2026-12-27). 4절 이후와 부록(한계 포함)은 원문으로 읽지 못해 옮기지 않는다.
 
 ## 핵심
@@ -32,7 +34,7 @@ checked: 2026-12-27
 7. 평가 범위: 비용 때문에 PaperBench는 Code-Dev 일부만 썼다. 에이전트 틀 하나(OpenHands)와 벤치마크 둘만 썼다.
 
 ## 내 생각
-- [[비동기 소프트웨어 공학 에이전트 전략(Geng·Neubig)]]은 worktree 격리가 지시 수준 격리보다 낫다고 했고, 이 논문은 둘이 비슷하다고 했다. 같은 벤치마크라도 설정이 달라 결과가 갈린다. 둘 다 심사 전이다.
+- [[비동기 소프트웨어 공학 에이전트 전략(Geng·Neubig)]]은 worktree 격리가 지시 수준 격리보다 낫다고 했고, 이 논문은 둘이 비슷하다고 했다. 같은 벤치마크라도 설정이 달라 결과가 갈린다. Geng·Neubig은 심사 전이고, 이 논문은 NeurIPS 2026에 실렸다.
 
 ## 어디에 쓸까
 - aind 저장소끼리 주고받는 규칙(CleverAIFox/aind#108): 작업 공간을 나누기만으로는 부족하다는 반대 근거. 합치기 전에 일찍 충돌을 드러내는 장치가 필요하다

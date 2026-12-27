@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2102.09692
 creator: ["Zana Buçinca", "Maja Barbara Malaya", "Krzysztof Z. Gajos"]
 claim: AI 제안을 먼저 보이지 않고 요청하거나 기다리거나 먼저 스스로 답하게 하는 인지 강제 함수는 설명만 붙인 AI보다 AI가 틀린 사례에서의 과의존을 줄였지만 없애지는 못했고, 사람들은 과의존을 가장 줄인 설계를 가장 덜 좋아했다.

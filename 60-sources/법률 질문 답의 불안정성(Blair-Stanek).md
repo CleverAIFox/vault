@@ -7,19 +7,21 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2502.05196
+source_kind: peer-reviewed
+url: https://doi.org/10.1145/3769126.3769245
 creator: ["Andrew Blair-Stanek", "Benjamin Van Durme"]
-claim: 온도 0과 결정성 설정으로 같은 법률 질문을 20번 물어도 상용 LLM 셋이 질문의 10.6~50.4%에서 답을 바꿨고, 실제 판결 결과와의 일치는 46~54%로 반반 수준이었다. 심사 전 원고다.
+claim: 온도 0과 결정성 설정으로 같은 법률 질문을 20번 물어도 상용 LLM 셋이 질문의 10.6~50.4%에서 답을 바꿨고, 실제 판결 결과와의 일치는 46~54%로 반반 수준이었다. ICAIL 2025 논문(5쪽)이다.
 checked: 2026-12-27
 ---
 # 법률 질문 답의 불안정성(Blair-Stanek)
 
-> 한 줄 요약: 판결에서 뽑은 어려운 법률 질문 500개를 같은 설정으로 20번씩 물었더니 답이 흔들렸고, 법원 결론과의 일치는 반반 수준이었다. 심사 전 원고다.
+> 한 줄 요약: 판결에서 뽑은 어려운 법률 질문 500개를 같은 설정으로 20번씩 물었더니 답이 흔들렸고, 법원 결론과의 일치는 반반 수준이었다. ICAIL 2025 논문이다.
 
 ## 출처
 - 저자·기관: Andrew Blair-Stanek(University of Maryland School of Law), Benjamin Van Durme(Johns Hopkins University)
 - 원제: LLMs Provide Unstable Answers to Legal Questions
-- 판: arXiv v1(2025-01-28)뿐이다. 설명란은 「6 pages」이고 학회·학술지 표시가 없다(심사 전).
+- 실린 판(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인): Proceedings of the Twentieth International Conference on Artificial Intelligence and Law(ICAIL 2025), 425~429쪽, DOI 10.1145/3769126.3769245. 5쪽이라 짧은 논문으로 보인다(확인 필요). 실린 판 본문은 읽지 않았다. 숫자는 arXiv 판에서 옮겼다.
+- arXiv 판: v1(2025-01-28), https://arxiv.org/abs/2502.05196
 - 읽은 곳: 초록 쪽과 HTML v1 본문 전체(1~6절, 결론, 한계, 부록 A, 표 1~4)를 원문으로 읽었다(2026-12-27). 그림 1·2는 설명문만 봤다.
 
 ## 핵심

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://alistair.cockburn.us/hexagonal-architecture/
 creator: ["Alistair Cockburn"]
 claim: 애플리케이션 안쪽(업무 논리)과 바깥(화면, 시험, 데이터베이스)을 포트와 어댑터로 나누면, 사용자·프로그램·자동 시험이 똑같이 애플리케이션을 몰 수 있고 실행 장치와 데이터베이스 없이 따로 개발·시험할 수 있다.

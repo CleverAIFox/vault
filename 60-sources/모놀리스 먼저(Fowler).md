@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://martinfowler.com/bliki/MonolithFirst.html
 creator: ["Martin Fowler"]
 claim: 성공한 마이크로서비스 사례는 거의 다 너무 커진 모놀리스를 쪼갠 것이고, 처음부터 마이크로서비스로 만든 시스템은 심각한 문제에 빠졌다. 그래서 새 프로젝트는 모놀리스로 시작하라는 견해다. 다만 저자도 증거가 아직 적다고 적는다.

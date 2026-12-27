@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://microservices.io/patterns/data/transactional-outbox.html
 creator: ["Chris Richardson"]
 claim: 서비스는 보낼 메시지를 업무 데이터를 바꾸는 같은 DB 트랜잭션 안에서 아웃박스에 저장하고, 별도 중계기가 브로커로 보낸다. 그러면 2PC 없이 커밋될 때만 메시지가 나가지만, 중계기가 같은 메시지를 두 번 보낼 수 있어 소비자는 멱등이어야 한다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://legal.thomsonreuters.com/en/products/cocounsel-legal
 creator: ["Thomson Reuters"]
 claim: Thomson Reuters는 제품 쪽에서 CoCounsel Legal이 Westlaw·Practical Law와 고객 문서에 근거해 연구·분석·초안 작성을 하고, 추론 단계를 보여 주며 모든 인용을 눌러 확인할 수 있게 한다고 주장한다. 쪽의 효과 수치는 Thomson Reuters가 의뢰한 Forrester 연구에서 왔다.

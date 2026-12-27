@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://hermesagent.com/docs/getting-started/installation
 creator: ["Nous Research"]
 claim: Hermes Agent CLI는 macOS·Linux·WSL2에서 install.sh 한 줄로 설치하고, 데스크톱 묶음은 macOS 13 이상 Apple 실리콘에서만 쓸 수 있다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2509.26354
 creator: ["Shuai Shao", "Qihan Ren", "Chen Qian", "Boyi Wei", "Dadi Guo", "Jingyi Yang", "Xinhao Song", "Linfeng Zhang", "Weinan Zhang", "Dongrui Liu", "Jing Shao"]
 claim: 스스로 바뀌는 LLM 에이전트는 모델, 기억, 도구, 작업 흐름 네 경로 모두에서 의도하지 않게 나쁜 쪽으로 바뀔 수 있다. 기억이 진화한 코딩 에이전트는 몇 차례 뒤 거부율이 45% 줄었고, 도구를 만드는 에이전트는 76%가 넘는 경우에 취약점 있는 도구를 만들어 다시 썼으며 악성 외부 도구를 93% 가까이 걸러 내지 못했다.

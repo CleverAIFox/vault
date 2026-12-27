@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://code.claude.com/docs/en/skills.md
 creator: ["Anthropic"]
 claim: Claude Code는 프로젝트 스킬을 `.claude/skills/<이름>/SKILL.md`에서 읽고, 그 `<이름>` 항목이 다른 곳의 폴더를 가리키는 링크여도 대상의 SKILL.md를 읽는다. 문서는 `.agents/skills`를 읽는다고 하지 않는다.

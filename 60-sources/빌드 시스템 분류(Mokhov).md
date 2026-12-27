@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1145/3236774
 creator: ["Andrey Mokhov", "Neil Mitchell", "Simon Peyton Jones"]
 claim: 빌드 시스템은 저장해 두는 빌드 정보, 스케줄러, 리빌더의 조합으로 나눠 볼 수 있고, 최소성(바뀐 입력에 기대는 작업만 한 번씩 실행)이 빌드 시스템의 존재 이유다.

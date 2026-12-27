@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://hermesagent.com/docs/user-guide/features/skills
 creator: ["Nous Research"]
 claim: Hermes Agent는 저장소 안의 프로젝트 Skill을 hermes skills trust로 신뢰하기 전에는 읽지 않고, 이름이 겹치면 project → local → skills.create_dir → external_dirs 순서로 앞의 것을 쓴다.

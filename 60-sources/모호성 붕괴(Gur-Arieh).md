@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1145/3805689.3806469
 creator: ["Shira Gur-Arieh", "Angelina Wang", "Sina Fazelpour"]
 claim: 여러 정당한 해석이 실제로 가능한 용어를 LLM이 하나의 해석으로 확정하는 "모호성 붕괴"는 숙의·논쟁으로 의미를 정하는 인간의 관행을 우회하며, 과정·출력·생태계 세 수준의 인식적 위험을 낳는다.

@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://gemma.ai/models/gemma-4/model-card/
 creator: ["Google DeepMind"]
 claim: Google은 Gemma 4를 모든 용도에서 temperature 1.0, top_p 0.95, top_k 64로 표본 추출하라고 권하고, 생각 모드는 시스템 프롬프트 맨 앞의 <|think|> 토큰으로 켠다.

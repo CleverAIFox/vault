@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://ceur-ws.org/Vol-3614/paper3.pdf
 creator: ["Trevor Bench-Capon"]
 claim: 판례가 새 사건을 구속하는지는 바탕 요인(base-level factor)만으로 정해야 한다. 중간 요인(쟁점)은 구속 여부를 정하는 데가 아니라 결정을 설명하는 데 쓴다.

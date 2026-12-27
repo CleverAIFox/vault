@@ -5,6 +5,7 @@ area: [quality]
 subject: [ccs/computing-methodologies]
 tags: []
 basis: claim
+source_kind: peer-reviewed
 dc_type: Text
 access: public
 url: https://doi.org/10.18653/v1/2023.emnlp-main.398

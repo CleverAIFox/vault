@@ -5,6 +5,7 @@ area: [quality]
 subject: [ccs/mathematics-of-computing]
 tags: []
 basis: claim
+source_kind: preprint
 dc_type: Text
 access: public
 url: https://arxiv.org/abs/2411.00640

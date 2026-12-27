@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2511.11954
 creator: ["Borchuluun Yadamsuren", "Steven Keith Platt", "Miguel Diaz"]
 claim: 미국 세법 제121조의 알려진 불일치 하나를 두고, GPT-4o 프롬프트만으로는 세 방식 중 하나에서만 찾았지만 LLM이 만든 Prolog 규칙은 결정적이고 같은 결과를 되풀이해 불일치를 찾았다. 조문 하나와 불일치 한 종류만 시험했다.
@@ -19,7 +20,7 @@ checked: 2026-12-27
 ## 출처
 - 저자·기관: Borchuluun Yadamsuren, Steven Keith Platt, Miguel Diaz(Laboratory for Applied Artificial Intelligence)
 - 원제: LLM-Assisted Formalization Enables Deterministic Detection of Statutory Inconsistency in the Internal Revenue Code
-- 판: arXiv v1(2025-11-15)뿐이다. 학회·학술지 표시가 없다(심사 전). 29쪽.
+- 판: arXiv v1(2025-11-15). 29쪽. 같은 저자(Yadamsuren·Platt·Diaz)의 학술지 논문 「LLM-assisted formalization for deterministic detection of statutory inconsistency in tax l…」(Artificial Intelligence and Law, 2026-07-10, DOI 10.1007/s10506-026-09525-6)가 있다(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인). 제목이 달라 같은 논문의 실린 판인지 확인 필요. 확인되기 전에는 심사 전으로 둔다.
 - 읽은 곳: 초록 쪽과 arXiv PDF(29쪽)에서 뽑은 본문을 읽었다(2026-12-27). 초록, 문제 정의(8쪽), 방법(9~11쪽), 한계와 향후 연구(23~24쪽)를 확인했다. 부록의 Prolog 코드는 옮기지 않는다.
 
 ## 핵심
@@ -35,4 +36,5 @@ checked: 2026-12-27
 - 시험이 1건이라 효과 크기의 근거로는 쓰지 않는다.
 
 ## 어디에 쓸까
+- 조문 하나만 시험했다. maat 설계의 근거가 아니라 선행 사례로만 쓴다(vault#181).
 - maat ADR-0009(규칙과 AI 나눠 맡기), CleverAIFox/maat#75

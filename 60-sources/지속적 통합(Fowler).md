@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: definition
+source_kind: originator
 url: https://martinfowler.com/articles/continuousIntegration.html
 creator: ["Martin Fowler"]
 claim: 지속적 통합은 팀의 각자가 적어도 하루에 한 번 변경을 공동 코드베이스에 합치고, 합칠 때마다 자동 빌드(시험 포함)로 확인하는 개발 실무다.

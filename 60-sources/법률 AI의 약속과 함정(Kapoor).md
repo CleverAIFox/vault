@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2402.01656
 creator: ["Sayash Kapoor", "Peter Henderson", "Arvind Narayanan"]
 claim: 판결 결과를 「예측」한다는 논문 171편 가운데 12편(7%)만 실제로 예측했고, 나머지는 결론이 든 판결문으로 결론을 맞혀 정확도를 크게 부풀렸다. 결론이 새지 않게 한 연구의 정확도는 훨씬 낮았다.
@@ -19,7 +20,7 @@ checked: 2026-12-27
 ## 출처
 - 저자·기관: Sayash Kapoor, Peter Henderson, Arvind Narayanan(Princeton University, Center for Information Technology Policy)
 - 원제: Promises and pitfalls of artificial intelligence for legal applications
-- 판: arXiv v1(2024-01-10)뿐이다. 본문은 스스로를 입장 논문(position paper)이라 부르고, 학회·학술지 표시는 없다.
+- 판: arXiv v1(2024-01-10). 같은 글이 Journal of Cross-disciplinary Research in Computational Law(CRCL) 2권 2호(2024-05-20, 특집 「The Future of Computational Law」)에 실렸다. https://journalcrcl.org/crcl/article/view/62 (DOI는 「pending」)(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인). 호 소개는 CRCL23 심포지엄의 초청 입장 논문이라 적는다. 심사를 거쳤는지 확인하지 못해 `source_kind`는 preprint로 둔다. 노트의 주장(판결 예측 171편 가운데 12편, 누출, 평가의 어려움)은 게재판과 맞는다.
 - 읽은 곳: 초록 쪽과 HTML v1 본문 전체를 원문으로 읽었다(2026-12-27).
 
 ## 핵심

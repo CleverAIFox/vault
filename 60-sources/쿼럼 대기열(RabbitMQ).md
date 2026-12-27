@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.rabbitmq.com/docs/quorum-queues
 creator: ["RabbitMQ", "Broadcom"]
 claim: RabbitMQ 쿼럼 대기열은 실패한 배달 횟수(delivery-count)가 배달 한도를 넘은 메시지를 버리거나 데드레터하고, 돌아온 메시지를 횟수에 비례해 늘어나는 선형 지연(delay = min(최소 지연 × delivery-count, 최대 지연))으로 다시 내보내며, 정책으로 켜는 최소 한 번 데드레터링은 대상 대기열의 발행자 확인을 받은 뒤에만 원래 대기열에서 지운다.

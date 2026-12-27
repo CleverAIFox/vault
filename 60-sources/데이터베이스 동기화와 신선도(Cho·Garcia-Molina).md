@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://sigmodrecord.org/2000/06/07/synchronizing-a-database-to-improve-freshness/
 creator: ["Junghoo Cho", "Hector Garcia-Molina"]
 claim: 수집 자원이 정해져 있을 때 자주 바뀌는 항목을 바뀌는 만큼 더 자주 다시 가져오는 비례 정책은 모두를 같은 주기로 가져오는 균등 정책보다 신선도가 높지 않고, 신선도를 최대로 하려면 너무 자주 바뀌는 항목은 덜 가져와야 한다.

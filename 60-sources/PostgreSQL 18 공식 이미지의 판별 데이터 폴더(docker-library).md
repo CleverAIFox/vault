@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/docker-library/postgres/pull/1259
 creator: ["tianon"]
 claim: PostgreSQL 공식 Docker 이미지는 18부터 PGDATA를 /var/lib/postgresql/<주 버전>/docker로, VOLUME을 /var/lib/postgresql로 바꿨다. 옛 폴더에 데이터가 있으면 옮기지 않고 오류로 멈춘다.

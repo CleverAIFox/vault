@@ -7,19 +7,21 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2602.11988
+source_kind: peer-reviewed
+url: https://iclr.cc/virtual/2026/10021235
 creator: ["Thibaud Gloaguen", "Niels Mündler-Sasahara", "Mark Niklas Müller", "Veselin Raychev", "Martin Vechev"]
-claim: 저장소 지침 파일(AGENTS.md 등)은 코딩 에이전트의 과제 성공률을 대체로 높이지 않으면서 추론 비용을 평균 20% 넘게 늘렸다. LLM이 만든 지침 파일은 8개 설정 중 5개에서 성능을 낮췄고, 개발자가 쓴 파일이 LLM이 만든 파일보다 나았다. 저자는 README에 없는, 에이전트에게 꼭 필요한 지시만 적으라고 권한다. 심사 전 원고다.
+claim: 저장소 지침 파일(AGENTS.md 등)은 코딩 에이전트의 과제 성공률을 대체로 높이지 않으면서 추론 비용을 평균 20% 넘게 늘렸다. LLM이 만든 지침 파일은 8개 설정 중 5개에서 성능을 낮췄고, 개발자가 쓴 파일이 LLM이 만든 파일보다 나았다. 저자는 README에 없는, 에이전트에게 꼭 필요한 지시만 적으라고 권한다. ICLR 2026 워크숍 논문이다.
 checked: 2026-12-27
 ---
 # 저장소 지침 파일의 효과(Gloaguen)
 
-> 한 줄 요약: AGENTS.md 같은 저장소 지침 파일이 코딩 에이전트를 돕는지 쟀다. 성공률은 대체로 그대로이고 비용만 늘었다. LLM이 만든 지침 파일은 오히려 낮췄다. 심사 전 원고다.
+> 한 줄 요약: AGENTS.md 같은 저장소 지침 파일이 코딩 에이전트를 돕는지 쟀다. 성공률은 대체로 그대로이고 비용만 늘었다. LLM이 만든 지침 파일은 오히려 낮췄다. ICLR 2026 워크숍 논문이다.
 
 ## 출처
 - 저자: Thibaud Gloaguen, Niels Mündler-Sasahara, Martin Vechev(ETH 취리히), Mark Niklas Müller, Veselin Raychev(LogicStar.ai)
 - 원제: Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?
-- 판: arXiv v1(2026-02-12)~v3(2026-09-29). 학회·학술지 표시가 없다(심사 전).
+- 실린 판(2026-12-27 확인): ICLR 2026 Workshop on Memory for LLM-Based Agentic Systems(MemAgents) Oral, https://iclr.cc/virtual/2026/10021235 . 본 학회가 아니라 워크숍이다. 같은 논문이 RSI 워크숍과 Agentic AI in the Wild 워크숍에도 포스터로 실렸다. 판마다 초록 표현이 다르다. MemAgents 판은 성공률이 「나아지지 않음(no improvement)」, arXiv v1과 RSI 판은 「떨어지는 편(tend to reduce)」이다. 이 노트의 「대체로 높이지 않으면서」는 MemAgents 판에 맞춘다. 비용 20% 넘게 증가는 초록에 있다. 실린 판은 초록과 서지만 읽었다(OpenReview PDF가 403). 아래 핵심의 숫자 가운데 초록에 없는 것은 arXiv 판에서 옮긴 것이고, 실린 판에서 같은지는 확인 필요.
+- arXiv 판: v1(2026-02-12)~v3(2026-09-29), https://arxiv.org/abs/2602.11988
 - 읽은 곳: 초록 쪽 전체와 HTML v3의 1절~4.2절(표 1~3)을 원문으로 읽었다(2026-12-27). 4.3절 이후(행동 분석, 절제 실험, 5절 한계의 대부분)는 원문으로 읽지 못해 옮기지 않는다.
 
 ## 핵심

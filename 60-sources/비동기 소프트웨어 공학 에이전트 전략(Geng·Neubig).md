@@ -7,19 +7,21 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
-url: https://arxiv.org/abs/2603.21489
+source_kind: peer-reviewed
+url: https://doi.org/10.52202/087202-0189
 creator: ["Jiayi Geng", "Graham Neubig"]
-claim: 관리자 에이전트가 일을 나눠 맡기고 엔지니어 에이전트가 각자 git worktree 브랜치에서 비동기로 일한 뒤 관리자가 main에 합치는 방식(CAID)은 단일 에이전트보다 PaperBench와 Commit0에서 정확도를 높였고, 지시만으로 나눈 공유 작업 공간보다 나았다. 다만 비용이 늘고, 엔지니어를 지나치게 늘리면 통합·충돌 해결 비용 때문에 성능이 떨어진다. 심사 전 원고다.
+claim: 관리자 에이전트가 일을 나눠 맡기고 엔지니어 에이전트가 각자 git worktree 브랜치에서 비동기로 일한 뒤 관리자가 main에 합치는 방식(CAID)은 단일 에이전트보다 PaperBench와 Commit0에서 정확도를 높였고, 지시만으로 나눈 공유 작업 공간보다 나았다. 다만 비용이 늘고, 엔지니어를 지나치게 늘리면 통합·충돌 해결 비용 때문에 성능이 떨어진다. COLM 2026 논문이다.
 checked: 2026-12-27
 ---
 # 비동기 소프트웨어 공학 에이전트 전략(Geng·Neubig)
 
-> 한 줄 요약: 여러 코딩 에이전트가 브랜치를 나눠 비동기로 일하고 관리자가 합치는 방식(CAID)을 단일 에이전트와 비교했다. 정확도는 올랐지만 비용이 늘고, 병렬을 지나치게 늘리면 오히려 불안정해진다. 심사 전 원고다.
+> 한 줄 요약: 여러 코딩 에이전트가 브랜치를 나눠 비동기로 일하고 관리자가 합치는 방식(CAID)을 단일 에이전트와 비교했다. 정확도는 올랐지만 비용이 늘고, 병렬을 지나치게 늘리면 오히려 불안정해진다. COLM 2026 논문이다.
 
 ## 출처
 - 저자: Jiayi Geng, Graham Neubig(카네기멜런대 언어기술연구소)
 - 원제: Effective Strategies for Asynchronous Software Engineering Agents
-- 판: arXiv v1(2026-03-23), v2(2026-07-08). 학회·학술지 표시가 없다(심사 전).
+- 실린 판(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인): COLM 2026(Third Annual Conference on Language Modeling), 5767~5789쪽, DOI 10.52202/087202-0189. 실린 판 본문은 읽지 않았다. 숫자는 arXiv 판에서 옮겼다.
+- arXiv 판: v1(2026-03-23), v2(2026-07-08), https://arxiv.org/abs/2603.21489
 - 읽은 곳: 초록 쪽 전체와 HTML v2 본문의 앞 약 30%(4.2절까지)를 원문으로 읽었다(2026-12-27). 4.3절 이후, 6절 한계의 본문, 부록은 원문으로 읽지 못해 옮기지 않는다. 6절의 소제목(비용과 실행 시간, 에이전트의 위임 능력, 소프트웨어 밖으로의 일반화)만 목차에서 확인했다.
 
 ## 핵심

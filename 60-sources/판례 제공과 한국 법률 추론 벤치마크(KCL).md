@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2512.24572
 creator: ["Hongseok Oh", "Wonseok Hwang", "Kyoung-Woon On"]
 claim: 한국 변호사시험 문제에 전문가 해설이 인용한 판례를 넣어 주자 객관식 정답률이 모델 묶음 평균 19.0~33.1%p, 서술형 점수가 18.4~21.1%p 올랐다. 판례를 줘도 서술형 최고 점수는 74.9%였다.

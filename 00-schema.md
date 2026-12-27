@@ -33,7 +33,7 @@
 | concept | — | alt_labels, en_label, definition, scope_note, broader_generic, broader_partitive, broader_instantial, related, prerequisites, derives_from | 위계 순환 금지 |
 | decision | status, derives_from | supersedes | derives_from에 주장 근거 자료가 하나 이상 |
 | incident | detected_by | project, prevented_by, derives_from | — |
-| source | dc_type, access, basis, url, claim | creator, part_of, checked, archive | basis가 claim이면 checked 필수 |
+| source | dc_type, access, basis, source_kind, url, claim | creator, part_of, checked, archive | basis가 claim이면 checked 필수 |
 | project | repo, started, status | — | — |
 
 표에 없는 필드는 쓰지 않는다.
@@ -85,11 +85,22 @@
 | dc_type | dcterms:type ([[DCMI Type]]) | 자료 종류. Collection · Dataset · Event · Image · InteractiveResource · MovingImage · PhysicalObject · Service · Software · Sound · StillImage · Text |
 | access | — | **원본 자료**에 접근할 수 있는 조건. 노트의 공개 여부가 아니다(노트는 저장소와 함께 모두 공개다). public: 원본을 누구나 무료로 읽을 수 있다 · restricted: 원본을 읽으려면 구독·구매·로그인이 필요하다 |
 | basis | — | claim · definition(위 표) |
+| source_kind | — | 자료의 품질 종류(아래 표). [「자료 고르기」](docs/guides/notes.md#자료-고르기)를 따른다 |
 | url | dcterms:identifier | 자료 주소. 판본이 따로 있으면 최신판 주소 |
 | creator | dcterms:creator | 저자·기관. 글 목록 |
 | part_of | dcterms:isPartOf | 상위 묶음(Collection 자료 노트) |
 | claim | — | 그 자료가 뒷받침하는 주장 한 줄. 자기 말로 쓴다 |
 | checked | — | 그 자료의 **최신본**을 보고 주장을 확인한 날짜. 다시 확인하면 갱신한다. 옛 판본을 보고 근거를 탓하는 일을 막는다 |
+
+| source_kind | 뜻 | 쓰는 범위 |
+| --- | --- | --- |
+| law | 법령·판례·행정규칙 원문 | 법 판단의 근거 |
+| standard | 표준 기구나 표준 문서(ISO, W3C, IETF RFC, NIST 등) | 정의와 요건의 근거 |
+| peer-reviewed | 심사를 거쳐 실린 논문·책(학술지, 학회 본 논문, Findings, 워크숍 논문) | 효과와 개념의 근거. 워크숍 논문이면 본문에 적는다 |
+| preprint | 심사 전 논문 | 이것만으로 중요한 결정을 받치지 않는다 |
+| official-docs | 제품·서비스·기관의 공식 문서와 소스 | 그 제품의 동작 |
+| originator | 실무자 원전(그 개념을 만든 사람의 글) | 그 개념의 원래 뜻 |
+| vendor | 회사 소개·제품 발표·요금 쪽 | 그 회사 제품의 사실(값, 사양)에만. 개념의 정의나 효과의 근거로 쓰지 않는다 |
 | archive | — | 결정에 결정적인 자료면 웹 아카이브 사본 주소 |
 
 - **교안은 기록하지 않는다.** 교안에서 뽑은 개념만 개념 노트가 된다. 교안 원문·그림·코드·목록은 넣지 않는다(저작권).
