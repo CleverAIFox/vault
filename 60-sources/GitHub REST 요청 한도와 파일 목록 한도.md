@@ -51,3 +51,4 @@ checked: 2026-12-25
 ## 어디에 쓸까
 - [[06 운영]]
 - [[Renovate GitHub App 실행]]
+- 이미 기대는 곳: 이 저장소 `tools/readonly-sync/README.md`의 「토큰」 절(2026-12-27 조사에서 링크를 더했다).

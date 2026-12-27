@@ -29,3 +29,4 @@ checked: 2026-12-23
 
 ## 어디에 쓸까
 - aind justfile 레시피 이름 규칙
+- 이미 기대는 곳: aind ADR-0006(공통 버튼 다섯). 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).

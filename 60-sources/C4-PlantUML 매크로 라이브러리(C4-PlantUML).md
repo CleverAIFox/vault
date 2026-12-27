@@ -33,3 +33,6 @@ checked: 2026-12-26
 - PlantUML v2.12.0에서 `LAYOUT_LANDSCAPE()`와 `Lay_*()`를 함께 쓸 때 배치가 바뀌었다. 옛 동작은 `!NO_LAY_ROTATE=1`로 되살린다(README 머리의 Important).
 - 판 확인: `C4Version()`, `C4VersionDetails()`.
 - 배경 절: PlantUML은 일관되지 않은 그림을 막지 않으므로 "a drawing tool and not a modeling tool"이라고 적는다.
+
+## 어디에 쓸까
+- 이미 기대는 곳: aind ADR-0015의 버린 선택지. 노트 링크 요청은 CleverAIFox/aind#117(ADR을 vault 노트에 바로 잇기, 0.9.1)에 댓글로 보냈다(2026-12-27 조사).
