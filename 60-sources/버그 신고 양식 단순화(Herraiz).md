@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: restricted
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1145/1370750.1370786
 creator: ["Israel Herraiz", "Daniel M. German", "Jesús M. González-Barahona", "Gregorio Robles"]
 claim: Eclipse 버그의 닫히기까지 걸린 시간으로 보면 심각도 7단계와 우선순위 5단계는 각각 세 묶음밖에 되지 않으며, 저자들은 두 칸을 각각 3단계로 줄이자고 권한다.

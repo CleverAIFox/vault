@@ -7,6 +7,7 @@ tags: []
 dc_type: Service
 access: public
 basis: claim
+source_kind: official-docs
 url: https://community.obsidian.md/plugins/
 creator: ["Livan Kumar", "walkskyer", "Silvano Cerza", "joshuakto", "Vinzent", "Obsidian"]
 claim: GitHub와 동기화하는 무료 Obsidian 플러그인 넷(Git Sync, Hybrid Git Sync, GitHub Gitless Sync, Fit)은 모두 모바일을 지원하지만 받기 전용 모드가 없고, 모바일에서 GitHub 쓰기 권한이 있는 인증을 요구한다.

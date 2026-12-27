@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.renovatebot.com/modules/platform/github/
 creator: ["Mend"]
 claim: 자체 실행하는 Renovate는 GitHub App으로 돌 수 있고, 그때 1시간 뒤 만료되는 App 설치 토큰을 써야 하며 주기적으로 새로 받아야 한다.

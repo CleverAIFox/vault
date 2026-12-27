@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://microservices.io/patterns/data/database-per-service.html
 creator: ["Chris Richardson"]
 claim: 마이크로서비스에서 각 서비스의 영속 데이터는 그 서비스만 갖고 API로만 내준다. 여러 서비스가 한 데이터베이스를 함께 쓰면 개발 때와 실행 때 결합이 생긴다.

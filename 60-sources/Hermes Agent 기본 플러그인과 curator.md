@@ -7,6 +7,7 @@ tags: []
 dc_type: Software
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/NousResearch/hermes-agent/blob/a6a7059/hermes_cli/default_plugins.py
 creator: ["Nous Research"]
 claim: Hermes Agent v1.0.8은 카탈로그의 기본 플러그인을 집마다 한 번만 깔고 켜며 config.yaml의 _default_plugins_installed에 기록하므로, 사용자가 지우거나 끈 기본 플러그인은 이후 업데이트가 다시 깔지 않는다. curator는 기본값으로 에이전트가 만든 Skill만 관리한다.

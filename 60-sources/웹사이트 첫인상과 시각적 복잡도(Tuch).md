@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: restricted
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1016/j.ijhcs.2012.06.003
 creator: [Alexandre N. Tuch, Eva E. Presslaber, Markus Stöcklin, Klaus Opwis, Javier A. Bargas-Avila]
 claim: 웹사이트 첫인상은 17ms 안에 시각적 복잡도와 전형성으로 갈리며, 단순하고 전형적인 사이트가 가장 아름답게 보인다.

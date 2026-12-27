@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developers.google.com/issue-tracker/concepts/issues
 creator: ["Google"]
 claim: Google Issue Tracker는 우선순위를 P0~P4 다섯 단계로 정의하고 P2를 기본값으로 둔다. 판단 기준은 영향 범위와 우회 방법의 유무다. 같은 쪽은 심각도 단계를 정의하지 않는다.

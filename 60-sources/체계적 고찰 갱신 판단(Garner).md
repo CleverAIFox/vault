@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1136/bmj.i3507
 creator: ["Paul Garner", "Sally Hopewell", "Jackie Chandler", "Harriet MacLehose", "Holger J Schünemann", "Elie A Akl"]
 claim: 체계적 고찰을 갱신할지는 정해진 주기가 아니라 고찰마다 판단하며, 질문이 아직 유효한지, 방법이 타당한지, 새 연구·방법이 있는지, 그것이 결론이나 신뢰성을 바꿀 만한지를 차례로 본다.

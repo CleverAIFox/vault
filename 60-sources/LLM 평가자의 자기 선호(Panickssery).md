@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html
 creator: ["Arjun Panickssery", "Samuel R. Bowman", "Shi Feng"]
 claim: 요약 과제에서 LLM 평가자는 자기 출력을 가려내는 능력이 있고, 미세조정으로 그 능력을 바꾸면 자기 요약을 더 좋게 매기는 자기 선호의 세기가 그에 비례해 변한다.

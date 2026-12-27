@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://likec4.dev/tooling/cli/
 creator: [LikeC4]
 claim: LikeC4 CLI는 `likec4 build`로 정적 사이트를 만들고 `likec4 validate`로 문법·의미 오류와 낡은 수동 배치를 검사하며, 오류가 있으면 validate는 0이 아닌 코드로 끝난다. GitHub Pages에는 base 경로를 맞추고 404.html을 두어 올린다.

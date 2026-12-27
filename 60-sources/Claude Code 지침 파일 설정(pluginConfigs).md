@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://code.claude.com/docs/en/settings-reference#pluginconfigs
 creator: ["Anthropic"]
 claim: Claude Code의 지침 파일 선택은 사용자 또는 관리형 설정의 pluginConfigs 키로 정하고, 다른 도구가 만든 settings.json에서는 Claude Code 안에서 바꾼 값이 다음 세션에 사라진다.

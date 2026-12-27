@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: definition
+source_kind: vendor
 url: https://aws.amazon.com/what-is/mlops/
 creator: ["Amazon Web Services"]
 claim: MLOps는 머신러닝 작업 흐름과 배포를 자동화하고 단순하게 하는 실무 묶음으로, DevOps 원칙을 ML에 가져오되 데이터 수집, 모델 학습·검증, 지속적 감시와 재학습을 더한다.
@@ -27,4 +28,5 @@ checked: 2026-12-27
 4. 성숙도: 0단계는 수동이고 감시가 없다. 1단계는 새 데이터로 운영 중 지속적 학습. 2단계는 시간·일 단위 재학습과 파이프라인 오케스트레이터·모델 레지스트리.
 
 ## 어디에 쓸까
+- 회사 소개 쪽이라 개념 정의의 근거로 쓰지 않는다. 개념 노트의 정의는 [[MLOps 개요·정의·구조(Kreuzberger)]]로 바꿨다(vault#181). 이 노트를 뺄지는 사용자에게 묻는다.
 - [[MLOps]], [[LLMOps]]

@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html
 creator: ["Amazon Web Services"]
 claim: AWS Budgets 경보는 이메일·SNS로 알릴 뿐이고, 지출을 막으려면 IAM 정책·SCP 적용이나 EC2·RDS 인스턴스 대상 지정 같은 예산 작업을 따로 붙여야 한다. Bedrock은 조직 관리 계정의 계정 단위 AI 비용 예산이 한도에 닿으면 SCP로 새 요청을 막을 수 있다.

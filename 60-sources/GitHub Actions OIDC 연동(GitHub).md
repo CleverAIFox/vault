@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.github.com/en/actions/concepts/security/openid-connect
 creator: ["GitHub"]
 claim: GitHub Actions 작업은 실행마다 GitHub OIDC 공급자가 만든 JWT를 클라우드에 내고, 클라우드는 신뢰 조건과 맞으면 그 작업 동안만 쓰는 단기 토큰을 주므로, 클라우드 자격 증명을 GitHub 비밀값으로 오래 보관하지 않아도 된다.

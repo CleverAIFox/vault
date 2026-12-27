@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1177/0022243719845000
 creator: [Jonathan Luffarelli, Mudra Mukesh, Ammara Mahmood]
 claim: 제품 종류를 보여 주는 로고는 브랜드 평가를 높이지만, 익숙한 브랜드에서는 효과가 약하고 부정적 연상이 있는 제품에서는 거꾸로 해가 된다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1145/3805689.3812346
 creator: ["Abhishek Purushothama", "Junghyun Min", "Brandon Waldon", "Nathan Schneider"]
 claim: 법률 문언의 통상 의미를 묻는 양자택일 질문에서 LLM은 질문 형식을 조금만 바꿔도 결론이 크게 달라지고, 사람 판단과의 상관도 기껏해야 중간 수준이라 판사가 권위 있게 쓰기에 부족하다.

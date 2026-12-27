@@ -5,6 +5,7 @@ area: [quality]
 subject: [ccs/computing-methodologies, local/law]
 tags: []
 basis: claim
+source_kind: peer-reviewed
 dc_type: Text
 access: public
 url: https://doi.org/10.1111/jels.12413

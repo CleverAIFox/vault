@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://martinfowler.com/bliki/PresentationDomainDataLayering.html
 creator: ["Martin Fowler"]
 claim: 정보 시스템은 표현, 도메인 논리, 데이터 접근으로 나누고 표현은 도메인에, 도메인은 데이터 원천에 의존하게 한다. 다만 이 계층은 작은 단위에만 쓰고, 큰 시스템의 최상위는 도메인별 모듈로 나눈다.

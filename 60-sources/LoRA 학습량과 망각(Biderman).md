@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2405.09673
 creator: ["Dan Biderman", "Jacob Portes", "Jose Javier Gonzalez Ortiz", "Mansheej Paul", "Philip Greengard", "Connor Jennings", "Daniel King", "Sam Havens", "Vitaliy Chiley", "Jonathan Frankle", "Cody Blakeney", "John P. Cunningham"]
 claim: 코드·수학 같은 어려운 분야에서 흔한 rank의 LoRA는 전체 파인튜닝보다 목표 분야를 덜 배우지만, 원래 모델의 다른 능력은 더 잘 지킨다. 계속 사전학습(CPT)보다 지시 미세조정(IFT)에 쓰고, 모든 모듈·높은 rank·α=2r·더 높은 학습률을 권한다.

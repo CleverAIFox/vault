@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://alistapart.com/article/inline-validation-in-web-forms/
 creator: [Luke Wroblewski]
 claim: 가입 폼에 인라인 검증을 넣으면 성공률과 만족도가 오르고 오류와 완료 시간이 준다. 자유 입력 칸은 다 쓴 뒤에 검증하는 편이 낫다.

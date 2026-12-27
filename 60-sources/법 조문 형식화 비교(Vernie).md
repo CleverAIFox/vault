@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2605.25186
 creator: ["Julius Vernie", "Matthias Grabmair"]
 claim: 같은 법 조문을 여러 LLM이 형식화하면 구조가 대부분 맞아도 개별 사안에서 결론이 자주 갈리며, 구조 정렬 정도는 행동 차이를 예측하지 못한다. SAT 풀이로 결론이 갈리는 경계 사례를 찾아 전문가가 볼 수 있는 사실관계로 바꿀 수 있다.
@@ -17,7 +18,7 @@ checked: 2026-12-24
 > 한 줄 요약: 조문을 논리식으로 바꾼 결과들을 "구조"가 아니라 "개별 사안에서 내리는 결론"으로 비교하는 방법. 구조가 비슷해도 결론은 갈린다.
 
 ## 출처
-- 저자·기관: Julius Vernie, Matthias Grabmair(Technical University of Munich). By Their Fruits You Will Know Them: Comparing Formalizations of Law by the Decisions They Encode. arXiv 2605.25186 v2(2026-09-17). 게재처는 **확인 필요**.
+- 저자·기관: Julius Vernie, Matthias Grabmair(Technical University of Munich). By Their Fruits You Will Know Them: Comparing Formalizations of Law by the Decisions They Encode. arXiv 2605.25186 v2(2026-09-17). 실린 판(2026-12-27, 보조 에이전트가 Crossref·학회 쪽으로 확인): Proceedings of EMNLP 2026(본 학회), 45830~45855쪽, https://aclanthology.org/2026.emnlp-main.2011/ . 실린 판 본문은 읽지 않았다.
 
 ## 핵심
 1. 방법: 같은 조문의 형식화들을 노드 단위로 짝짓고, 쌍마다 공통 인터페이스를 만든 뒤, SAT 솔버로 두 형식화가 다른 결론을 내는 경계 사례를 모두 찾는다. 고른 사례는 법률가가 볼 수 있는 구체적 사실관계로 풀어 쓴다.

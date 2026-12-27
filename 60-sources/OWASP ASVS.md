@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://asvs.owasp.org/
 creator: [OWASP]
 claim: 웹 앱 보안 검증 요구사항 목록이다. 인증 장은 비밀번호 길이와 유출 대조를, 로그 장은 인증 기록과 로그 보호를 요구한다.

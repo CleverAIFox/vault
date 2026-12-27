@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://blog.google/technology/developers/gemma-3/
 creator: ["Google DeepMind"]
 claim: Gemma 3는 1B~27B 크기의 오픈 가중치 모델로 GPU 한 장에서 돌도록 만들었고, Apache가 아니라 Gemma Terms of Use를 따른다.

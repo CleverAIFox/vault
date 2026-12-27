@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://gemma.ai/models/gemma-4/
 creator: ["Google DeepMind"]
 claim: Google은 Gemma 4 12B를 4비트(Q4_0)로 올리는 데 GPU·TPU 메모리 약 6.7GB가 든다고 적는다. 적재 부가분 20%를 넣은 값이고, 문맥 창(KV 캐시)과 실행 소프트웨어 몫은 빠져 있다.

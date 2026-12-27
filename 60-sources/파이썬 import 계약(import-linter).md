@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/import-linter/import-linter/tree/main/docs/contract_types
 creator: [import-linter]
 claim: import-linter의 layers 계약은 위 계층이 아래 계층을 import할 수 있지만 거꾸로는 못 하게 하고, forbidden 계약은 한 모듈 집합이 다른 모듈 집합을 import하지 못하게 한다. 둘 다 기본값으로 간접 import까지 검사한다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1016/j.eswa.2025.130182
 creator: ["Italiani", "Moro", "Ragazzi"]
 claim: 이탈리아 헌법재판소 결정에서 만든 법률 조문 충돌 데이터셋에서, 미세조정한 LLaMA-3-8B가 F1 73.24로 미세조정하지 않은 GPT-4o(56.41)보다 나았고, 모든 모델이 정밀도보다 재현율이 낮아 충돌을 놓치는 쪽으로 틀렸다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.postgresql.org/docs/current/upgrading.html
 creator: ["PostgreSQL Global Development Group"]
 claim: PostgreSQL 주 버전을 올리는 방법은 셋이다. 내보내고 다시 넣기(pg_dumpall)는 전통적이지만 느리고, pg_upgrade는 옛 사용자 데이터 파일을 다시 써서 빠르며(특히 --link), 논리 복제로 새 버전 대기 서버를 맞춘 뒤 바꾸면 중단이 몇 초뿐이다.

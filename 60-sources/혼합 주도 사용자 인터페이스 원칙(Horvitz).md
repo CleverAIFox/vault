@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://www.erichorvitz.com/chi99horvitz.pdf
 creator: ["Eric Horvitz"]
 claim: 자동화와 직접 조작을 잇는 인터페이스는 사용자가 자동 서비스를 쉽게 부르고 끝낼 수 있게 하고, 잘못 짐작한 행동의 비용을 줄이며, 불확실하면 덜 하되 바르게 해 비싼 되돌리기를 줄이고, 사용자를 보며 계속 배워야 한다. 행동할지, 물을지, 가만히 있을지는 목표 확률을 기대 효용에서 나온 두 문턱과 비교해 정한다.

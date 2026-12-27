@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1057/s41262-024-00358-9
 creator: [Arooj Rashid, Louise Spry, Christopher Pich]
 claim: 영국 패션 회사 10곳의 고위 정보원 15명을 인터뷰한 탐색 연구에서, 도매 브랜드는 같은 브랜드 이름과 공유 가치를 지켜 회사 정체성이 소비자에게 보이지만, 소매 브랜드는 채널 확장과 인수 뒤 새 이름의 하위 브랜드를 내면서 회사 정체성이 소비자에게 보이지 않게 된다.

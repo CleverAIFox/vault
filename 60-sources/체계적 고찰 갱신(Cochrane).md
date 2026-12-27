@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-iv
 creator: ["Miranda Cumpston", "Ella Flemyng"]
 claim: Cochrane 고찰은 주기적으로 갱신 필요를 평가하되, 언제 갱신할지에 합의된 주기는 없고 질문의 중요성과 결론을 바꿀 새 데이터·방법이 있는지로 정한다.

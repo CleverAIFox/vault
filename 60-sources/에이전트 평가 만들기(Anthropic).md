@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
 creator: ["Mikaela Grace", "Jeremy Hadfield", "Rodrigo Olivares", "Jiri De Jonghe"]
 claim: 처음 평가는 실제 실패에서 뽑은 과제 20~50개로 시작해도 되고, 같은 과제를 여러 번 돌려 pass@k와 pass^k로 보고, 행동이 일어나야 할 경우와 일어나면 안 될 경우를 고르게 넣으라고 권한다.

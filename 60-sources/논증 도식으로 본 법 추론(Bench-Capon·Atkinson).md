@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2210.00315
 creator: ["Trevor Bench-Capon", "Katie Atkinson"]
 claim: 사실이 정해진 뒤의 사건 추론은 요인 붙이기, 쟁점 풀기, 결론 내기의 세 단계이고, 단계마다 비판 질문이 딸린 논증 도식으로 모델링할 수 있다. 쟁점은 상황에 따라 판례 인용, 결정적 요인(knockout), 가치 선호 중 하나로 풀린다.

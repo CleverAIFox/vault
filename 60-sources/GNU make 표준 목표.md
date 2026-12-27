@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.gnu.org/software/make/manual/html_node/Standard-Targets.html
 creator: ["GNU Project"]
 claim: GNU 프로그램의 Makefile은 all, install, clean, check, dist 같은 정해진 목표 이름을 갖춰야 하고, check는 (있으면) 자체 시험을 돌린다.

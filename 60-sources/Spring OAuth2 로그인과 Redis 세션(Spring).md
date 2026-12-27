@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.spring.io/spring-security/reference/servlet/oauth2/login/core.html
 creator: [Spring]
 claim: Spring Boot는 client-id와 client-secret만으로 Google 등 잘 알려진 공급자의 OAuth 2.0 로그인을 자동 구성하고 기본 리다이렉트 URI는 {baseUrl}/login/oauth2/code/{registrationId}이다. Spring Session Redis는 기본으로 색인 없는 RedisSessionRepository를 쓰며, 세션 이벤트나 사용자별 세션 찾기에는 RedisIndexedSessionRepository가 필요하다.

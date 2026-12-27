@@ -7,6 +7,7 @@ tags: []
 dc_type: Service
 access: public
 basis: claim
+source_kind: official-docs
 url: https://open.law.go.kr/LSO/mcp/mcpConnectGuide.do
 creator: ["법제처"]
 claim: 법제처 OPEN LAW MCP는 로그인·인증키 없이 커넥터 주소 하나(https://www.law.go.kr/lawmcp)로 연결하고, 법령·조문·판례·자치법규·행정규칙·해석례 등을 찾아 읽기만 하는 도구 38개를 준다(v1.1.0, 2026-12-17).

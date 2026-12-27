@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://agentskills.io
 creator: ["Agent Skills 프로젝트(agentskills/agentskills)"]
 claim: Agent Skill은 SKILL.md(이름·설명 머리 정보와 지시)를 담은 폴더이고, 에이전트는 시작 때 이름과 설명만 읽다가 작업이 설명과 맞을 때 본문을 읽는다. 그래서 특정 작업에만 필요한 절차를 늘 읽는 지침과 따로 둘 수 있다.

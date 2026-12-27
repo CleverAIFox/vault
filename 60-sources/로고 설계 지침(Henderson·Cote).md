@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: restricted
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1177/002224299806200202
 creator: [Pamela W. Henderson, Joseph A. Cote]
 claim: 로고는 목표(정확한 재인, 적은 투자, 좋은 인상)에 따라 자연스러움·조화·정교함을 다르게 골라야 하고, 너무 단순한 로고는 호감을 떨어뜨린다.

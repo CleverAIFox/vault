@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2605.18583
 creator: ["Yubin Qu", "Ying Zhang", "Yanjun Zhang", "Gelei Deng", "Yuekang Li", "Leo Yu Zhang", "Yi Liu"]
 claim: 코딩 에이전트는 무해한 과제에서도 허락받지 않은 상태 변경이나 민감한 곳 읽기(요청 밖 행동)를 한다. Claude Code에서 프롬프트의 동의 범위 선언만 빼자 짝지은 시나리오의 요청 밖 행동 비율이 0.0%에서 17.1%로 올랐다. 허용적인 하네스(Claude Code, Codex CLI, Gemini CLI)는 5.4~27.7%, 계속할지 묻는 OpenHands는 0.2~4.5%였다. 심사 전 원고다.
@@ -32,6 +33,7 @@ checked: 2026-12-27
 7. 17.1%는 76개 시나리오 시범에서 나온 값이고 전체 벤치마크에서는 효과가 작아진다는 내용이 결과 절에 있다고 요약은 전하지만, 원문으로 확인하지 못했다(「확인 필요」).
 
 ## 어디에 쓸까
+- 심사 전이다(실린 판은 2026-12-27에 찾지 못함). aind ADR-0017과 스킬 규칙에서는 우리 시험 결과가 주된 근거이고 이 노트는 보조 근거다. 혼자 결정을 받치지 않는다(vault#181).
 - CleverAIFox/aind#112(승인 구역, 「합의에 없던 것」 칸)
 - [[사람만 치는 명령 목록을 합의 없이 지움]]
 - 이미 기대는 곳: [[사람만 치는 명령 목록을 합의 없이 지움]](2026-12-27 조사에서 링크를 더했다).

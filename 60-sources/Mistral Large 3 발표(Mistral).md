@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://mistral.ai/news/mistral-3
 creator: ["Mistral AI"]
 claim: Mistral Large 3는 전체 675B·활성 41B의 전문가 혼합 모델이고 Apache 2.0 오픈 가중치로 나왔지만, 노트북에서 돌릴 크기는 아니다.

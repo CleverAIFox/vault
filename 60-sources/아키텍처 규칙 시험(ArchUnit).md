@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.archunit.org/userguide/html/000_Index.html
 creator: [ArchUnit]
 claim: ArchUnit은 Java 바이트코드를 읽어 패키지·클래스 의존, 계층, 순환 의존 같은 아키텍처 규칙을 보통 단위 시험 틀에서 자동 시험한다. 이미 있는 위반은 FreezingArchRule로 기록해 두고 새 위반만 보고할 수 있다.

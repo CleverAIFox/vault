@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 creator: [GitHub]
 claim: GitHub 마크다운은 mermaid, geojson, topojson, stl 네 가지 코드 블록만 그림으로 그리며, 이슈, 토론, PR, 위키, 마크다운 파일에서 동작한다.

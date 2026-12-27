@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Lenovo_Legion_Y540_15IRH/Lenovo_Legion_Y540_15IRH_Spec.html
 creator: ["Lenovo"]
 claim: Lenovo PSREF의 Legion Y540-15IRH 사양표는 지문 센서 항목을 No fingerprint reader로 적는다.

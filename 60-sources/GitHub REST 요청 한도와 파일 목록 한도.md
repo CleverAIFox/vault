@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api
 creator: ["GitHub"]
 claim: GitHub REST API는 무인증 요청을 IP 단위로 시간당 60회, 개인 인증 요청을 시간당 5,000회로 제한하고, 커밋 파일 목록과 재귀 트리 응답에도 따로 개수 한도를 둔다.

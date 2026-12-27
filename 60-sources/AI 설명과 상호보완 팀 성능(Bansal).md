@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2006.14779
 creator: ["Gagan Bansal", "Tongshuang Wu", "Joyce Zhou", "Raymond Fok", "Besmira Nushi", "Ece Kamar", "Marco Tulio Ribeiro", "Daniel S. Weld"]
 claim: 사람과 정확도가 비슷한 AI의 추천과 확신도를 보여 주면 사람+AI 팀이 어느 한쪽보다 나았지만, 설명을 더해도 확신도만 보여 준 것보다 유의하게 나아지지 않았고, 설명은 AI가 맞든 틀리든 추천을 받아들일 가능성을 높였다.

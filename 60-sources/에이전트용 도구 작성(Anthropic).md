@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://www.anthropic.com/engineering/writing-tools-for-agents
 creator: ["Ken A", "Anthropic"]
 claim: 에이전트용 도구는 실제 작업으로 만든 평가로 고치고, 떼어 둔 시험 세트로 과적합을 막으며, 응답은 짧고 신호가 큰 값으로 돌려준다.

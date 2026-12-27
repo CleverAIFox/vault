@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://innersourcecommons.org/learn/learning-path/contributor/03/
 creator: ["InnerSource Commons"]
 claim: InnerSource에서 다른 팀의 프로젝트에 큰 변경을 하려면 먼저 필요와 해결안을 적은 이슈를 내라고 요구받기 쉽고, 변경의 설계는 작업 전에 받는 팀(호스트 팀)과 합의한다. 받아들인 변경의 유지보수는 호스트 팀이 맡고, 기여의 최종 모양도 호스트 팀이 정한다.

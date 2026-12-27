@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/1911.03809
 creator: ["Guoqing Zheng", "Ahmed Hassan Awadallah", "Susan Dumais"]
 claim: 틀린 라벨의 영향을 줄이기만 하는 가중치 방식과 달리, 따로 둔 라벨 교정 신경망이 잡음 섞인 라벨을 다른 클래스로 고쳐 준다. 교정망은 적은 깨끗한 라벨에서 본 모델의 성능이 좋아지도록 함께 학습된다(Meta Label Correction).

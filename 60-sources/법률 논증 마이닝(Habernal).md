@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2208.06178
 creator: ["Ivan Habernal", "Daniel Faber", "Nicola Recchia", "Sebastian Bretthauer", "Iryna Gurevych", "Indra Spiecker genannt Döhmann", "Christoph Burchard"]
 claim: 유럽인권재판소 판결 373건에 법률 논증 전용 주석 체계로 논증 구간 1만 5천 개를 주석해, 법 판결문의 논증을 라벨링하는 말뭉치와 방법을 만들었다.

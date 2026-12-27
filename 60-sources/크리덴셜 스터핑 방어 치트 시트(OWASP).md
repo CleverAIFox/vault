@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html
 creator: [OWASP]
 claim: 크리덴셜 스터핑은 다른 곳에서 유출된 아이디·비밀번호 쌍을 대입하는 공격이고, 가장 좋은 방어는 다중 인증이며 나머지 방어는 여러 겹으로 쌓는다.

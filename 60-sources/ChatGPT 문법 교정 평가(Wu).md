@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2303.13648
 creator: ["Haoran Wu", "Wenxuan Wang", "Yuxuan Wan", "Wenxiang Jiao", "Michael R. Lyu"]
 claim: 영어 문법 교정 문장 100개에서 ChatGPT는 GECToR와 Grammarly보다 재현율은 높고 정밀도와 F0.5는 낮았으며, 사람 평가 20문장에서 지나친 교정이 30건으로 두 도구(0건, 1건)보다 훨씬 많았다. 심사 전 원고다.
@@ -36,6 +37,7 @@ checked: 2026-12-27
 - 표본이 작고 2023년 초의 ChatGPT다. 지금 모델에 그대로 적용된다고 볼 수 없다.
 
 ## 어디에 쓸까
+- 같은 주제의 심사 받은 논문 [[영어 학습자 문법 교정 프롬프팅(Davis)]]로 바꾼다. ptah ADR-0002가 이 노트를 가리키므로 CleverAIFox/ptah#34가 끝난 뒤 뺄지 사용자에게 묻는다(vault#181).
 - Ptah ADR-0002: LLM에 가사를 고치게 할 때 지나친 교정을 막는 장치
 - maat: 모델이 인용 문구를 고쳐 쓰는 위험([[maat 판단 보류와 재시도 정책]] 4절 인용 검증)
 - 이미 기대는 곳: ptah ADR-0002(지나친 교정 막기). 노트 링크 요청은 CleverAIFox/ptah#16(2026-12-27 조사).

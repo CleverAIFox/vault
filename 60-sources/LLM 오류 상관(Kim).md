@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://proceedings.mlr.press/v267/kim25e.html
 creator: ["Elliot Kim", "Avi Garg", "Kenny Peng", "Nikhil Garg"]
 claim: 서로 다른 LLM들은 둘 다 틀릴 때도 같은 오답을 고르는 경우가 무작위보다 훨씬 많고, 같은 회사·같은 구조일수록, 그리고 개별 정확도가 높을수록 오류가 더 겹치며, 그래서 다른 모델을 판정자로 쓰면 판정자보다 덜 정확한 모델의 정확도가 부풀려진다.

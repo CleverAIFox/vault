@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://mermaid.js.org/syntax/c4.html
 creator: [Mermaid]
 claim: Mermaid의 C4 문법은 C4-PlantUML과 호환되며 다섯 그림(맥락, 컨테이너, 컴포넌트, 동적, 배포)을 지원하지만, 자동 배치 알고리즘 없이 문장 순서로 배치하고 스프라이트, 태그, 링크, 범례는 아직 지원하지 않는다.

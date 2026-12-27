@@ -5,6 +5,7 @@ area: [operations]
 subject: [ccs/computer-systems-organization]
 tags: [company/amazon]
 basis: claim
+source_kind: originator
 dc_type: Text
 access: public
 url: https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/

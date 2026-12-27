@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.w3.org/TR/skos-reference/
 creator: ["Alistair Miles", "Sean Bechhofer", "W3C"]
 claim: 개념 체계를 개념(Concept), 대표·다른 이름(prefLabel·altLabel), 위계·연관(broader·narrower·related), 정의·범위 주석(definition·scopeNote)으로 표현하는 W3C 표준 어휘다.

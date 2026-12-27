@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://help.apple.com/itc/musicstyleguide/en.lproj/itc3ae5d4dea.html
 creator: ["Apple"]
 claim: Apple Music 가사는 노래의 구조를 따라 줄과 연을 나누고, 후렴·절·인트로·브리지·훅이 바뀌거나 빠르기가 바뀌거나 부르는 방식(노래에서 랩으로)이 바뀌면 연을 나눈다. 가사 줄 끝에는 마침표와 쉼표를 쓰지 않는다.

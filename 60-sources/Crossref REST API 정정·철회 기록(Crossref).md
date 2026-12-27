@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/
 creator: ["Crossref"]
 claim: Crossref REST API에서 정정·철회된 저작의 레코드는 updated-by 필드에 정정·철회 알림의 DOI와 종류, 출처(publisher 또는 retraction-watch), 날짜를 담고, Crossref에 등록되지 않은 DOI의 /works/{doi} 요청은 404를 준다.

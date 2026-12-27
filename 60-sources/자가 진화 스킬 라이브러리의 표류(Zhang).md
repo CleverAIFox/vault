@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2605.19576
 creator: ["Xing Zhang", "Yanwei Cui", "Guanghui Wang", "Ziyuan Li", "Wei Qiu", "Bing Zhu", "Peiyang He"]
 claim: 결과에 따른 관리 없이 스킬을 계속 쌓으면 검색이 나빠지고 엉뚱한 스킬이 끼어들어 성능이 스킬 없음 아래로 떨어질 수 있다. 시도 100번 이상 쌓인 뒤 기여 점수가 −0.10 이하인 스킬을 빼고 활성 스킬을 50개로 묶는 규칙이 이를 막았지만, 시도 20번·문턱 0으로 기준을 너무 빨리 잡자 스킬이 2개만 남아 스킬 없음보다 낮아졌다.
@@ -32,5 +33,6 @@ checked: 2026-12-27
 7. 한계(7절): 벤치마크 하나, 모델 하나(Claude Opus 4.7), 진단 문턱의 경험적 선택, 여러 단계 에이전트에서의 검증 없음. 사람이 다듬은 스킬 모음은 시험하지 않았다.
 
 ## 어디에 쓸까
+- 워크숍 논문이다. aind ADR-0017과 스킬 규칙에서는 우리 시험 결과가 주된 근거이고 이 노트는 보조 근거다(vault#181).
 - [[Skills 넣을 곳과 만드는 때]]: 버리는 단계의 근거와 그 한계(적은 사례로 빨리 빼면 해롭다)
 - CleverAIFox/aind#115(버리기 단계)

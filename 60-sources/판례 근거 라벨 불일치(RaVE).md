@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.18653/v1/2023.emnlp-main.594
 creator: ["Shanshan Xu", "T.Y.S.S Santosh", "Oana Ichim", "Isabella Risini", "Barbara Plank", "Matthias Grabmair"]
 claim: 판례 결과 분류의 근거(rationale) 라벨을 두 전문가가 달았을 때 일치가 약했고, 불일치는 주로 법적 맥락이 덜 정해진 데서 나왔다.

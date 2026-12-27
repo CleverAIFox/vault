@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter
 creator: ["Marc Brooker"]
 claim: 원격 호출에는 시간 제한을 두고, 재시도는 스택의 한 곳에서 멱등 API에만, 상한 있는 지수 백오프와 지터로 한다.

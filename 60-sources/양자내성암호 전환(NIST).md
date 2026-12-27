@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://csrc.nist.gov/pubs/ir/8547/final
 creator: ["Dustin Moody", "Ray Perlner", "Andrew Regenscheid", "Angela Robinson", "David Cooper"]
 claim: NIST는 양자 컴퓨터에 취약한 공개키 암호를 2030년 뒤 deprecated로, 2035년 뒤 disallowed로 바꾸고 FIPS 203·204·205로 옮기게 한다.

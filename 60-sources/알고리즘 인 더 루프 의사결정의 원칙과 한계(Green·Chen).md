@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://www.benzevgreen.com/wp-content/uploads/2019/09/19-cscw.pdf
 creator: ["Ben Green", "Yiling Chen"]
 claim: 위험 평가를 보고 예측한 사람들은 대개 혼자보다 정확했지만, 어떤 제시 방식에서도 자기와 알고리즘의 정확도를 평가하지 못했고 알고리즘 성능에 맞춰 의존을 조정하지 못했으며 인종에 따라 다르게 반응했다. 먼저 혼자 답한 뒤 알고리즘을 보게 한 Update 방식이 정확도가 가장 높고 편향이 가장 작았다.

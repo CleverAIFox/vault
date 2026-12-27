@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.rabbitmq.com/docs/confirms
 creator: ["RabbitMQ", "Broadcom"]
 claim: 수동 확인 모드에서 확인받지 못한 배달은 채널이나 연결이 닫히면 자동으로 다시 대기열에 들어가므로 소비자는 재배달을 견디도록 멱등이어야 하고, 발행자는 발행자 확인(confirm)을 써야 브로커가 메시지를 받았음(지속 메시지는 디스크 기록)을 알 수 있다.

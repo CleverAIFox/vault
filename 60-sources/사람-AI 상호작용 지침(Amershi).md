@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://www.microsoft.com/en-us/research/uploads/prod/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf
 creator: ["Saleema Amershi", "Dan Weld", "Mihaela Vorvoreanu", "Adam Fourney", "Besmira Nushi", "Penny Collisson", "Jina Suh", "Shamsi Iqbal", "Paul N. Bennett", "Kori Inkpen", "Jaime Teevan", "Ruth Kikin-Gil", "Eric Horvitz"]
 claim: 150개 넘는 AI 설계 권고를 18개 지침으로 묶고 네 단계로 검증했다. 49명의 실무자가 20개 제품에서 785개 사례를 찾아 모든 제품 범주에서 지침이 쓰임을 보였고, 시스템이 얼마나 잘하는지 알리기(G2)와 왜 그렇게 했는지 알리기(G11)는 중요하지만 위반이 많았다.

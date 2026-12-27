@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1073/pnas.0906172107
 creator: [Stephen E. Palmer, Karen B. Schloss]
 claim: 사람들은 좋아하는 물체와 연결된 색을 좋아하고 싫어하는 물체와 연결된 색을 싫어하며, 이것이 평균 색 선호의 80%를 설명한다.

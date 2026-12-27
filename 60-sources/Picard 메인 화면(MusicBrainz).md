@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://picard-docs.musicbrainz.org/en/v2.13/getting_started/screen_main.html
 creator: ["MusicBrainz Picard"]
 claim: MusicBrainz Picard의 메타데이터 칸은 태그 이름, 파일에 있던 원래 값, 새로 쓸 값을 세 열로 나란히 보여 준다.

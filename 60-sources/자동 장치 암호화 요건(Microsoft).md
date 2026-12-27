@@ -7,6 +7,7 @@ tags: [company/microsoft]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-bitlocker
 creator: ["Microsoft"]
 claim: Windows 11 24H2부터 BitLocker 자동 장치 암호화는 Modern Standby·HSTI 요건과 허용되지 않은 DMA 인터페이스 요건이 빠졌고, TPM과 UEFI 보안 부팅은 여전히 필요하다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: vendor
 url: https://www.litera.com/products/kira
 creator: ["Litera"]
 claim: Litera는 제품 쪽에서 Kira가 계약서 실사용 AI로, 변호사가 학습시킨 1,400개 넘는 추출 필드를 갖추고 모든 답이 원래 계약서로 이어지며 대상 조항에서 95% 넘는 정밀도를 낸다고 주장한다.

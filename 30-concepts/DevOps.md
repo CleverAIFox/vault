@@ -6,25 +6,25 @@ subject: [ccs/software-and-its-engineering]
 tags: []
 alt_labels: [데브옵스]
 en_label: DevOps
-definition: 애플리케이션과 서비스를 빠르게 내놓는 능력을 높이려고 개발과 운영을 한 흐름으로 묶는 문화·실무·도구의 조합.
+definition: 새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는, 조직 안의 협업적·다분야 노력.
 scope_note: 특정 도구나 직무 이름이 아니다. ML 시스템에 넓힌 것은 MLOps다.
 broader_generic: []
 broader_partitive: []
 broader_instantial: []
 related: ["[[MLOps]]"]
 prerequisites: []
-derives_from: ["[[DevOps란(AWS)]]", "[[SWEBOK v4.0a]]"]
+derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 ---
 # DevOps
 
-> 한 줄 요약: 개발과 운영을 따로 두지 않고, 자주 작게 내보내고 자동으로 확인하는 일하는 방식이다. CI·CD는 그 실무의 하나다.
+> 한 줄 요약: 개발과 운영이 함께 새 판을 자동으로, 믿을 수 있게 내보내는 일하는 방식이다. CI·CD는 그 실무의 하나다.
 
 ## 정의
-- AWS는 DevOps를 조직이 애플리케이션과 서비스를 빠르게 내놓는 능력을 높이는 문화 철학, 실무, 도구의 조합으로 정의한다([[DevOps란(AWS)]]).
+- Leite 외(ACM Computing Surveys 2019)는 문헌에서 많이 인용된 정의들을 합쳐, DevOps를 새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는 조직 안의 협업적·다분야 노력으로 정의한다([[DevOps 개념과 과제 조사(Leite)]]).
 - SWEBOK v4.0a는 DevOps를 6장 운영과 8장 형상 관리에서 다룬다([[SWEBOK v4.0a]], [[06 운영]]).
 
 ## 무엇이 드나
-- 실무: 잦고 작은 갱신, [[CI·CD]], 코드형 인프라, 모니터링과 로깅, 소통과 협업([[DevOps란(AWS)]]).
+- 개념: 사람(문화, 협업, 사일로 허물기), 전달(배포 파이프라인, 버전 관리, 시험 자동화, [[CI·CD]]), 실행 환경(코드형 인프라, 컨테이너, 모니터링)([[DevOps 개념과 과제 조사(Leite)]]).
 - 포함 관계: [[CI·CD]]는 DevOps의 한 부분이다. [[MLOps]]는 DevOps 원칙을 ML에 가져온 것이고, [[LLMOps]]는 MLOps의 부분집합이다.
 
 ## 예시

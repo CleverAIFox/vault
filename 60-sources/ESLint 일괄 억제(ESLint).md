@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://eslint.org/docs/latest/use/suppressions
 creator: ["ESLint"]
 claim: 위반이 많은 코드베이스에서 규칙을 error로 켜되, 지금 있는 위반은 억제 파일에 기록해 두고 새 코드의 위반만 막을 수 있다.

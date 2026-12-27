@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/1602.05753
 creator: ["Mark A. Finlayson", "Tomaž Erjavec"]
 claim: 주석 단계에는 지침 작성, 일정 일치도에 이를 때까지의 주석자 훈련, 일치도 추적, 지침 버전 관리, 여러 주석의 조정이 들어가며, MAMA 반복에서 일치도가 낮거나 범주가 빠지면 모델을 고친다.

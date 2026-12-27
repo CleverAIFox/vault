@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://dl.acm.org/ccs
 creator: ["ACM"]
 claim: ACM 컴퓨팅 분류 체계 2012판의 공식 SKOS 파일에는 개념 2,113개가 있고, 최상위 개념은 13개다.

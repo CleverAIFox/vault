@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
 creator: ["Justin Young", "Anthropic"]
 claim: 여러 맥락 창에 걸쳐 일하는 코딩 에이전트는 일을 다 했다고 일찍 선언하는 경향이 있다. 처음 세션이 요구를 모두 실패 상태로 적은 기능 목록(JSON)을 만들고, 뒤 세션은 한 번에 기능 하나만 하며, 사람처럼 끝에서 끝까지 시험한 뒤에만 그 기능의 통과 칸만 바꾸게 하면 이를 줄일 수 있다.

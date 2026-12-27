@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developer.android.com/studio/write/lint
 creator: ["Android Developers"]
 claim: 지금 있는 경고를 기준선 파일에 적어 두면 그 뒤에는 새로 생긴 문제만 보고된다. 그래서 옛 문제를 먼저 다 고치지 않아도 lint로 빌드를 실패시킬 수 있다.

@@ -90,6 +90,8 @@ fields:
   # 원본 자료의 접근성(노트의 공개 여부가 아님)
   access: {kind: enum, values: [public, restricted]}
   basis: {kind: enum, values: [claim, definition]}
+  # 자료의 품질 종류. 뜻과 쓰는 범위는 00-schema.md와 docs/guides/notes.md 「자료 고르기」
+  source_kind: {kind: enum, values: [law, standard, peer-reviewed, preprint, official-docs, originator, vendor]}
   creator: {kind: texts}
   part_of: {kind: links, target_types: [source]}
   url: {kind: url}
@@ -133,7 +135,7 @@ types:
     optional: [project, prevented_by, derives_from]
   source:
     folder: 60-sources
-    required: [dc_type, access, basis, url, claim]
+    required: [dc_type, access, basis, source_kind, url, claim]
     optional: [creator, part_of, checked, archive]
     # 주장 근거는 최신본을 확인한 날짜가 있어야 한다.
     required_if:

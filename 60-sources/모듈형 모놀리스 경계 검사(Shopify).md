@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: originator
 url: https://shopify.engineering/shopify-monolith
 creator: ["Philip Müller"]
 claim: Shopify는 실행 중 호출 그래프 분석(Wedge)이 느리고 잡음이 많아, 상수 참조를 보는 정적 분석 도구 Packwerk로 바꾸고 PR 단계에서 의존 그래프와 캡슐화를 깨는 변경을 막는다. 2020년 기준 37개 구성 요소 가운데 약 3분의 1에 쓴다.

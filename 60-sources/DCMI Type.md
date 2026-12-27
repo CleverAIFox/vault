@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
 creator: ["DCMI Usage Board"]
 claim: 자료의 종류를 Collection, Dataset, Event, Image, InteractiveResource, MovingImage, PhysicalObject, Service, Software, Sound, StillImage, Text 12개로 나누는 Dublin Core 어휘다.

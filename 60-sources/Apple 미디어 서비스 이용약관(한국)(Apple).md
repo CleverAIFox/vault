@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.apple.com/kr/legal/internet-services/itunes/kr/terms-en.html
 creator: ["Apple"]
 claim: Apple 미디어 서비스 이용약관(한국) F절은 서비스와 콘텐츠를 개인적·비상업적으로만 쓰게 하고, 콘텐츠를 긁어 가거나(scraping) 서비스와 그 출력을 AI 모델 학습에 쓰는 것을 금지한다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.spring.io/spring-modulith/reference/verification.html
 creator: [Spring Modulith]
 claim: Spring Modulith의 ApplicationModules.verify()는 모듈 사이 순환이 없는지, 다른 모듈의 내부 패키지를 참조하지 않는지, 선택적으로 허락한 모듈에만 의존하는지를 검사하고 위반이 있으면 예외를 던진다.

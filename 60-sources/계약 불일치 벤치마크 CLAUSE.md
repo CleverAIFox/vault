@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2511.00340
 creator: ["Manan Roy Choudhury", "Adithya Chandramouli", "Mannan Anand", "Vivek Gupta"]
 claim: 실제 계약서에 10가지 유형의 미묘한 결함을 넣은 7,500건 넘는 변형 계약으로 평가하면, LLM은 미묘한 오류를 자주 놓치고 그 오류를 법적으로 설명하는 데 더 어려움을 겪는다.

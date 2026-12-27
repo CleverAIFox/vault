@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/apple-oss-distributions/Security/blob/main/SecurityTool/macOS/security.1
 creator: ["Apple"]
 claim: macOS `security add-generic-password`는 `-a`(계정)와 `-s`(서비스)가 필수이고, `-w`를 명령 맨 끝에 두면 값을 물어 받으며 매뉴얼은 이 방식을 권한다. `-U`가 없으면 이미 있는 항목을 덮지 않는다.

@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html
 creator: ["Amazon Web Services"]
 claim: 처리에 실패한 메시지를 정해진 수신 횟수 뒤 별도 대기열(DLQ)로 옮겨 따로 살피며, 보존 기간은 원래 대기열보다 길게 둔다.

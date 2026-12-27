@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2407.04869
 creator: ["Taylor Olson", "Roberto Salas-Damian", "Kenneth D. Forbus"]
 claim: 규범 충돌을 Ross(1958)를 바탕으로 직접(전부-전부)·간접(전부-일부)·교차 충돌로 나누고, 의무 상속에 기각 가능 추론을 더한 계산(DDIC)이 충돌을 해소함을 증명한다. 이 틀에서 신법 우선은 실제 모순에서 나오고, 특별법 우선은 상속 아래에서 애초에 충돌이 아닌 경우에서 나온다.

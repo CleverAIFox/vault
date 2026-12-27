@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/1711.02799
 creator: ["Mostafa Dehghani", "Arash Mehrjou", "Stephan Gouws", "Jaap Kamps", "Bernhard Schölkopf"]
 claim: 약한 라벨을 모두 같은 무게로 믿지 않는다. 적은 정답으로 학습한 선생 모델이 약한 라벨마다 믿을 만한 정도를 추정하고, 학생 모델은 믿을 만한 예에서 더 크게, 의심스러운 예에서 더 작게 배운다(Fidelity-Weighted Learning).

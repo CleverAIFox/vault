@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://swehb.nasa.gov/x/AwIfBg
 creator: ["NASA"]
 claim: NASA NPR 7150.2D SWE-052은 프로젝트 관리자가 상위 요구와 소프트웨어 요구, 소프트웨어 요구와 설계·코드·검증·부적합 사이의 양방향 추적을 수행·기록·유지하라고 요구한다. 추적 행렬에는 빈 칸(빠진 관계)이 없어야 하고, 근원이 없는 요소(고아)는 팀이 따로 논의한다.

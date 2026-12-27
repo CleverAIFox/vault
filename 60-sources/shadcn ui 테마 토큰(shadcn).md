@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://ui.shadcn.com/docs/theming
 creator: [shadcn]
 claim: shadcn/ui는 CSS 변수로 background, foreground, primary 같은 의미 토큰을 두고, 표면 토큰과 그 위 글자색 -foreground 토큰을 짝지으며, 다크 모드는 .dark 선택자 안에서 같은 토큰을 덮어써 처리한다.

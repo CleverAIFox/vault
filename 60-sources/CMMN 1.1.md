@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.omg.org/spec/CMMN/1.1/
 creator: ["Object Management Group"]
 claim: 사례(case)는 정해진 순서의 작업으로 운영할 수 없고, 어떤 일을 다음에 할지는 실행 중에 사건·사례 파일 자료·사람의 판단으로 정해진다. CMMN은 순서 대신 "어떤 조건에서 어떤 일이 가능해지나"를 센트리(진입·종료 조건)와 재량 항목으로 모델링한다.

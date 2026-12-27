@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://abseil.io/resources/swe-book/html/ch10.html
 creator: ["Tom Manshreck"]
 claim: 문서는 소유자가 없으면 낡으므로 소유자를 정하고, 마지막으로 검토한 날짜(신선도 날짜)를 문서에 적어 오래 손대지 않으면 알림이 가게 한다.

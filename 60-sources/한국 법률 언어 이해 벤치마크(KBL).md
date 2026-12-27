@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2410.08731
 creator: ["Yeeun Kim", "Young Rok Choi", "Eunkyung Choi", "Jinhwan Choi", "Hai Jin Park", "Wonseok Hwang"]
 claim: 한국 변호사시험 객관식에서 공개 모델(7~72B)과 GPT-3.5는 최빈 답 기준선에 가까웠고 GPT-4도 평균 48.1%였다. 판례·법령 검색(BM25)을 붙이면 GPT-4 지식 과제가 최대 3.3%p 올랐지만 Claude 3·3 Opus는 변호사시험에서 오히려 떨어졌다.

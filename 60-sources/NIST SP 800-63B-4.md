@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://doi.org/10.6028/NIST.SP.800-63b-4
 creator: [David Temoshok, James Fenton, Yee-Yin Choong, Naomi Lefkovitz, Andrew Regenscheid, Ryan Galluzzo, Justin Richer]
 claim: 비밀번호는 길이와 유출 목록 대조로 지키고 조합 규칙과 주기 변경은 강요하지 않으며, 비밀번호·OTP·대역 외 인증은 피싱에 견디지 못한다.

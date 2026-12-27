@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developers.google.com/identity/protocols/oauth2/web-server
 creator: ["Google"]
 claim: Google OAuth 2.0 웹 서버 앱의 리디렉션 URI는 HTTPS여야 하고 원시 IP 호스트를 쓸 수 없지만 localhost와 localhost IP는 두 규칙에서 빠지며, 요청의 redirect_uri는 등록한 URI와 스킴·대소문자·끝 슬래시까지 정확히 같아야 한다.

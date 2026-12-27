@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://sre.google/sre-book/automation-at-google/
 creator: ["Niall Murphy", "John Looney", "Michael Kacirek"]
 claim: 자동화의 첫째 가치는 일관성이고, 잘 정의된 범위에서만 써야 하며, 쓰는 사람이 만든 도구가 가장 잘 돈다.

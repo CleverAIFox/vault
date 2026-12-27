@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://www.cosmicpython.com/book/chapter_02_repository.html
 creator: ["Harry Percival", "Bob Gregory"]
 claim: 고수준 모듈(도메인)이 저수준 모듈(인프라)에 의존하지 않게 의존을 뒤집고, 저장소 패턴으로 영속 저장을 추상화하면 도메인을 저장 기술과 떼어 가짜 저장소로 시험할 수 있다. 포트와 어댑터, 양파 아키텍처는 거의 같은 것을 가리킨다.

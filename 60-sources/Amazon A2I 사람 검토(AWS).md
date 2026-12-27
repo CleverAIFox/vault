@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html
 creator: ["Amazon Web Services"]
 claim: AWS 설명서에 따르면 Amazon A2I는 확신이 낮은 ML 예측이나 무작위 표본을 사람 검토로 보내는 흐름을 만드는 서비스이고, 2026-12-26 현재 새 고객을 받지 않으며 새 기능을 내놓을 계획이 없다.

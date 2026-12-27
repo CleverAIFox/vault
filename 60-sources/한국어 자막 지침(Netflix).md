@@ -7,6 +7,7 @@ tags: [company/netflix]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://partnerhelp.netflixstudios.com/hc/en-us/articles/216001127-Korean-Timed-Text-Style-Guide
 creator: ["Netflix"]
 claim: Netflix 한국어 자막은 한 줄 16자, 최대 두 줄이고 영문·공백·부호는 0.5자로 센다. 노래 가사 줄 끝에는 물음표와 느낌표만 쓴다. 청각장애인용 자막(SDH)은 말한 그대로 받아 적어 '바래'를 '바라'로 고치지 않고, 속어와 방언도 바꾸지 않는다.

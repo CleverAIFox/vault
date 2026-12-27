@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://doi.org/10.1177/0018720813515509
 creator: [Cosima Piepenbrock, Susanne Mayr, Axel Buchner]
 claim: 밝은 바탕 화면의 이점은 글자가 작을수록 커지므로, 작은 글자에는 어두운 바탕 화면을 피해야 한다.

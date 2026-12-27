@@ -7,6 +7,7 @@ tags: [company/netflix]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements
 creator: ["Netflix"]
 claim: Netflix 자막은 최대 두 줄이고 글자 수를 넘지 않으면 한 줄에 둔다. 줄은 부호 뒤, 접속사와 전치사 앞에서 나누고, 관사와 명사, 형용사와 명사, 이름과 성, 주어 대명사와 동사처럼 함께 읽히는 말은 갈라 놓지 않는다.

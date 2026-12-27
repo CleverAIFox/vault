@@ -7,6 +7,7 @@ tags: []
 dc_type: Service
 access: public
 basis: claim
+source_kind: standard
 url: https://pascal.computer.org/
 creator: ["IEEE Computer Society", "ISO/IEC JTC 1/SC 7"]
 claim: 시스템·소프트웨어 공학 용어의 국제 표준 어휘는 ISO/IEC/IEEE 24765:2017이고, 그 정의는 SEVOCAB에서 로그인 없이 찾아볼 수 있다.

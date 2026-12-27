@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://www.kisa.or.kr/2060305/form?postSeq=2
 creator: [한국인터넷진흥원, 과학기술정보통신부]
 claim: 안전한 비밀번호는 두 종류 이상의 문자로 8자 이상이거나 10자 이상이어야 하고, 관리자는 8자 이상을 요구하며 입력 횟수를 제한하고 여러 번의 일방향 해시와 솔트로 저장해야 한다. 주기적 변경 규칙은 두지 않는다.

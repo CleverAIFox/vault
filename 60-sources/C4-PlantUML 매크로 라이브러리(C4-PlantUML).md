@@ -7,6 +7,7 @@ tags: []
 dc_type: Software
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/plantuml-stdlib/C4-PlantUML
 creator: [plantuml-stdlib]
 claim: C4-PlantUML은 PlantUML 위에서 C4 그림(시스템 맥락, 컨테이너, 컴포넌트, 동적, 배포, C4 모양 시퀀스)을 그리는 매크로 모음이며, PlantUML 표준 라이브러리에도 마지막 릴리스가 들어 있어 `!include <C4/C4_Container>`로 인터넷 없이 쓸 수 있다.

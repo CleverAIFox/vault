@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Software
 access: public
 basis: claim
+source_kind: official-docs
 url: https://github.com/ml-explore/mlx-lm
 creator: ["ml-explore"]
 claim: mlx-lm은 Apple silicon에서 MLX로 언어 모델을 돌리고 미세조정하는 MIT 라이선스 파이썬 패키지이고, 양자화한 모델을 주면 QLoRA로 학습한다. 모델 코드에 gemma4 폴더가 있다.

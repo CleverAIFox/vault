@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developers.google.com/identity/openid-connect/openid-connect
 creator: [Google]
 claim: 구글 ID 토큰의 sub는 모든 구글 계정에서 유일하고 재사용되지 않으며 바뀌지 않으므로 사용자 키로 써야 하고 email은 키로 쓰면 안 된다. 구글 로그인 버튼은 표준 색 G 로고를 지키고 다른 소셜 로그인 버튼만큼 눈에 띄게 둬야 하며, 앱 검증을 받으려면 이 규정을 따라야 한다.

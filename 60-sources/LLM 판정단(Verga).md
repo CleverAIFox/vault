@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: preprint
 url: https://arxiv.org/abs/2404.18796
 creator: ["Pat Verga", "Sebastian Hofstätter", "Sophia Althammer", "Yixuan Su", "Aleksandra Piktus", "Arkady Arkhangorodsky", "Minjie Xu", "Naomi White", "Patrick Lewis"]
 claim: 서로 다른 계열의 작은 판정 모델 셋으로 꾸린 판정단(PoLL)이 GPT-4 한 모델보다 사람 판단과 더 잘 맞고, 자기 계열 편향이 작으며, 비용이 7~8분의 1이다(심사 전).

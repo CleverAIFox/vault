@@ -7,6 +7,7 @@ tags: [company/amazon]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.aws.amazon.com/dms/latest/sbs/chap-manageddatabases.postgresql-rds-postgresql-full-load-pd_dump.html
 creator: ["Amazon Web Services"]
 claim: PostgreSQL을 pg_dump와 pg_restore로 옮기는 방법은 DB 크기가 100GB보다 작고 메타데이터까지 옮기며 표가 비교적 많을 때 알맞고, 100GB보다 크거나 중단을 피해야 할 때는 알맞지 않을 수 있다. 걸리는 시간은 DB 크기, 병렬 작업 수, 내보내기·다시 넣기를 돌리는 인스턴스의 자원에 달렸다.

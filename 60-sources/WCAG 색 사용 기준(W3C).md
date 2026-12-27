@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html
 creator: [W3C]
 claim: 색은 정보 전달, 동작 표시, 응답 요청, 요소 구별의 유일한 시각 수단이 되어서는 안 된다.

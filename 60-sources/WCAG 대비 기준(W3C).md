@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
 creator: [W3C]
 claim: 본문 글자는 바탕과 4.5:1(AAA는 7:1), 큰 글자는 3:1(AAA는 4.5:1), UI 구성 요소와 필요한 그래픽은 3:1 이상의 대비가 있어야 한다.

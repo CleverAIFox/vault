@@ -7,6 +7,7 @@ tags: [company/google]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://gemma.ai/tuning/
 creator: ["Google DeepMind"]
 claim: Gemma 4 12B를 2,048토큰 길이로 미세조정할 때 GPU 메모리 최고치는 QLoRA 약 11GB, 전체 미세조정 약 80GB다.

@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: peer-reviewed
 url: https://arxiv.org/abs/2505.00039
 creator: ["Hudson de Martim"]
 claim: 평면 텍스트 검색은 법의 위계·시점·인과 구조를 보지 못해 시대착오적 답을 내므로, 추상 Work와 판이 붙은 Expression을 나누고 개정 행위를 노드로 둔 그래프로 시점 검색, 위계 영향 분석, 출처 재구성을 결정론적으로 할 수 있다.

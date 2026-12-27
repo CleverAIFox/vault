@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: standard
 url: https://www.niso.org/publications/ansiniso-z3919-2005-r2010
 creator: ["NISO"]
 claim: 통제 어휘의 위계 관계는 종류(BTG/NTG), 사례(BTI/NTI), 부분(BTP/NTP) 세 가지로, 논리적으로 다르고 서로 배타적이다.

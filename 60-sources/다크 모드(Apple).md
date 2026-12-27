@@ -7,6 +7,7 @@ tags: [company/apple]
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://developer.apple.com/design/human-interface-guidelines/dark-mode
 creator: [Apple]
 claim: 앱은 시스템의 다크 모드 설정을 따르고, 상황에 맞춰 바뀌는 시맨틱 색을 쓰며, 색 대비를 4.5:1 이상, 작은 글자는 7:1을 목표로 한다.

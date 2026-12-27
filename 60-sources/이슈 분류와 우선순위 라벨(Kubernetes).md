@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://kubernetes.dev/docs/guide/issue-triage
 creator: ["The Kubernetes Authors"]
 claim: Kubernetes는 우선순위를 라벨 다섯(critical-urgent, important-soon, important-longterm, backlog, awaiting-more-evidence)으로 두고, 라벨이 없으면 아직 분류하지 않은 것으로 본다. 90일 활동이 없으면 봇이 stale 표시를 붙이고 결국 자동으로 닫는다.

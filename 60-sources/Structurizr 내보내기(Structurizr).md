@@ -7,6 +7,7 @@ tags: []
 dc_type: Text
 access: public
 basis: claim
+source_kind: official-docs
 url: https://docs.structurizr.com/export
 creator: [Structurizr]
 claim: Structurizr의 무료 오픈소스 export 명령은 작업 공간의 뷰를 PlantUML, C4-PlantUML, Mermaid, WebSequenceDiagrams, 정적 HTML 사이트, PNG·SVG, JSON으로 뷰마다 파일 하나씩 내보내며, 내보낸 형식은 Structurizr 자체 도구의 모양과 기능을 다 지원하지 않는다.
