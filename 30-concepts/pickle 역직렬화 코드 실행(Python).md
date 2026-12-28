@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["언피클링 코드 실행"]
 en_label: "arbitrary code execution during unpickling"
 definition: "악의적으로 만든 pickle 데이터를 언피클링(역직렬화)하면 임의 코드가 실행될 수 있다는, pickle 모듈의 안전하지 않은 점이다. 그래서 믿는 데이터만 언피클링해야 한다."
+related: ["[[모델 저장(scikit-learn)]]"]
 derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 ---
 # pickle 역직렬화 코드 실행(Python)
@@ -18,6 +19,9 @@ derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 
 ## 헷갈리는 것·비교
 - Python 문서는 「원격」이라는 말을 쓰지 않는다. 데이터가 원격에서 오면 원격 코드 실행이 될 수 있다는 것은 이 자료의 내용이 아니다.
+
+## 관계
+- 관련: [[모델 저장(scikit-learn)]]. 자료: 같은 쪽의 저장 방법 비교표가 pickle 형식에 대해 'Loading can execute arbitrary code'라고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `pickle-deserialization-rce`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

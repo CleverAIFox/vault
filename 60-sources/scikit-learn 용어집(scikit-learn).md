@@ -28,8 +28,10 @@ checked: 2026-12-28
 4. hyperparameter → parameter: 추정기를 만들 때 정하는 추정기의 설정. 예를 들어 RandomForestClassifier의 max_depth와 random_state가 그렇다.
 5. API(https://scikit-learn.org/stable/glossary.html#term-API): scikit-learn에 구현된 추정기의 구체적인 인터페이스와, 용어집과 기여자 문서가 설명하는 추정기 유형 전반의 일반화된 관례를 함께 가리키는 scikit-learn의 API다.
 6. sample(https://scikit-learn.org/stable/glossary.html#term-sample): 특성 벡터 하나를 가리킨다. 다른 곳에서는 인스턴스, 데이터 포인트, 관측값이라고도 한다.
+7. categorical feature(https://scikit-learn.org/stable/glossary.html#term-categorical-feature): 데이터 모집단 전체에 걸쳐 유한한 이산 값 집합을 갖는 특성이다. 명목 특성이라고도 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[특성(기계학습)]], [[레이블(기계학습)]], [[지도 학습]], [[하이퍼파라미터]]
 - vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[추정기 API(scikit-learn)]], [[표본(기계학습)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[범주형 특성]]

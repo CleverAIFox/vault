@@ -28,7 +28,9 @@ checked: 2026-12-28
 4. Glossary: LOB(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-A85748CE-C4D4-43ED-BD49-29AFC4AD3A02): 크기가 큰 데이터를 저장하도록 설계한 SQL 자료형들로, BLOB, CLOB, NCLOB, BFILE이 여기에 든다.
 5. 자연 키(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-C697AA5E-12D3-40DC-A5D2-BC7DFDF3E945): 테이블에 이미 있는 속성으로 만든 뜻 있는 식별자다. 예를 들어 조회 테이블의 우편번호가 자연 키일 수 있다.
 6. 대리 키(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-615CBF3E-BEBE-40A1-AE81-5B2F3275ABF3): 테이블 안에서 고유함을 보장하는, 시스템이 만드는 증가 식별자다. 보통 시퀀스가 대리 키를 만든다.
+7. relational database(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-C76D1B18-B273-4163-A12A-F88AC06E8057): 관계형 모델을 따르며 데이터를 단순한 관계들의 집합에 저장하는 데이터베이스다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#224).
 - [[LOB(데이터베이스)]], [[키(데이터베이스)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[관계형 데이터베이스]]

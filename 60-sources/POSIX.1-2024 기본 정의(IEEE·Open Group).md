@@ -23,7 +23,10 @@ checked: 2026-12-28
 
 ## 핵심
 1. 8.1 Environment Variable Definition(https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html#tag_08_01): 프로세스가 시작될 때 주어지는, 환경이라 부르는 name=value 꼴 문자열 배열에 담기는 변수다. 값은 널 바이트를 뺀 임의의 바이트 열이고, 이름에는 '=' 문자가 들어가지 않는다.
+2. 3.308 Regular Expression(https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap03.html#tag_03_308): 문자열의 집합에서 특정 문자열을 골라내는 패턴이다.
+3. 4.19 Seconds Since the Epoch(https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap04.html#tag_04_19): 에포크 이후 흐른 초 수에 가까운 값이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36).
 - [[환경 변수]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[정규 표현식]], [[에포크 이후 초(POSIX)]]

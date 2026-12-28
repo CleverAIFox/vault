@@ -9,6 +9,7 @@ en_label: "datetime"
 definition: "날짜와 시간을 다루는 클래스를 주는 Python 모듈이다."
 broader_generic: ["[[모듈(Python)]]"]
 broader_partitive: ["[[표준 라이브러리]]"]
+related: ["[[시간 관련 개념(pandas)]]"]
 derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 ---
 # datetime 모듈
@@ -25,6 +26,7 @@ derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 - 상위(종류): [[모듈(Python)]]. 자료: 문서가 'The datetime module supplies ...'라고 적는다.
 - 상위(부분): [[표준 라이브러리]]. 자료: datetime 문서는 Python 표준 라이브러리 문서에 실려 있다.
 - 하위(부분): [[timedelta(Python)]]. 자료: timedelta는 datetime 모듈이 주는 클래스다(datetime.timedelta).
+- 관련: [[시간 관련 개념(pandas)]]. 자료: 같은 쪽이 날짜·시각과 시간 차이를 각각 표준 라이브러리의 datetime.datetime, datetime.timedelta와 비슷하다고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `datetime-module`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

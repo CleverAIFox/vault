@@ -30,7 +30,9 @@ checked: 2026-12-28
 6. 2.3.1. Keywords(https://docs.python.org/3/reference/lexical_analysis.html#keywords): 언어의 예약어로 쓰여 보통의 식별자로 쓸 수 없는 이름이다.
 7. 7.6. The return statement(https://docs.python.org/3/reference/simple_stmts.html#the-return-statement): return 문이 현재 함수 호출을 떠날 때 남기는 값으로, 식 목록이 있으면 그 평가 결과이고 없으면 None이다.
 8. 2.1.3. Comments(https://docs.python.org/3/reference/lexical_analysis.html#comments): 문자열 리터럴에 속하지 않은 해시 문자(#)로 시작해 물리적 줄 끝에서 끝나는, 문법이 무시하는 글이다.
+9. 3.3.1. Basic customization: object.__del__(https://docs.python.org/3/reference/datamodel.html#object.__del__): 인스턴스가 곧 파괴되려 할 때 불리는 메서드로, 파이널라이저라고도 하고 (부정확하게) 소멸자라고도 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[정수(Python)]], [[예외(Python)]], [[복소수(Python)]], [[식별자(Python)]], [[리터럴(Python)]], [[키워드(Python)]], [[반환값(Python)]], [[주석(Python)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[__del__(Python)]]

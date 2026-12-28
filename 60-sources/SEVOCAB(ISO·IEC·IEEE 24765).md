@@ -44,6 +44,15 @@ checked: 2026-12-25
 16. software testing (2), ISO/IEC TR 19759:2016 (SWEBOK), 4(https://pascal.computer.org/sev_display/search.action?term=software%20testing): 보통 무한한 실행 영역에서 알맞게 고른 유한한 테스트 케이스로 프로그램이 기대한 동작을 하는지 동적으로 확인하는 일이다.
 17. code review (2), ISO/IEC TR 7052:2023, 3.9(https://pascal.computer.org/sev_display/search.action?term=code%20review): 개발자 한 명 이상이 소스 코드를 훑어 그 품질을 판정하는 활동이다.
 18. safety (1), ISO/IEC/IEEE 12207:2026, 3.1.48(https://pascal.computer.org/sev_display/search.action?term=safety): 정해진 조건에서 시스템이 사람의 생명, 건강, 재산, 환경을 위험에 빠뜨리는 상태로 이어지지 않으리라는 기대다.
+19. variable (3), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=variable): 프로그램 실행 중에 값이 바뀔 수 있는 데이터 항목이다.
+20. constant (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=constant): 값이 바뀔 수 없는 양 또는 데이터 항목이다.
+21. operator (4), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=operator): 연산에서 수행할 동작을 나타내는 수학적 또는 논리적 기호다.
+22. reinforcement learning (1), ISO/IEC TR 29119-11:2020, 3.1.64(https://pascal.computer.org/sev_display/search.action?term=reinforcement%20learning): 목표를 이루려고 시행과 보상의 과정을 써서 기계학습 모델을 만드는 과제다.
+23. interpreter (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=interpreter): 컴퓨터 프로그램의 각 문장이나 구성 요소를 번역하고 실행한 뒤에 다음 것을 번역하고 실행하는 컴퓨터 프로그램이다.
+24. inheritance (ISO/IEC/IEEE 31320-2:2012, 3.1.86)(https://pascal.computer.org/sev_display/search.action?term=inheritance): 하위 클래스의 책임(속성과 제약)이 자기가 따로 선언한 책임에 더해 상위 클래스의 책임까지 포함한다고 보는 의미 개념이다.
+25. integrated development environment (IDE)(https://pascal.computer.org/sev_display/search.action?term=integrated%20development%20environment): 소프트웨어 개발에 필요한 기능을 포괄적으로 제공하는 소프트웨어 도구나 응용 프로그램의 집합이다.
+26. encapsulation (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=encapsulation): 시스템 기능 하나, 또는 데이터와 그 데이터에 대한 연산의 묶음을 모듈 안에 격리하고 그 모듈의 정확한 명세를 제공하는 소프트웨어 개발 기법이다.
+27. abstraction (2), ISO/IEC 10746-2:2009 6.3(https://pascal.computer.org/sev_display/search.action?term=abstraction): 관련 없는 세부를 감추어 단순화한 모형을 세우는 과정, 또는 그 과정의 결과다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -69,3 +78,4 @@ checked: 2026-12-25
 - 쓸 곳: CleverAIFox/vault#85(강의 용어 대표 이름, vault 0.3.0). 대표 이름을 표준 용어와 맞출 때(2026-12-27 조사).
 - vault#224에서 정의 근거로 더 쓴 개념 노트: [[데이터 모델]], [[카디널리티(ER 모델)]], [[파생 속성]], [[연결 테이블]], [[정규형]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[API]], [[소프트웨어 테스트]], [[코드 리뷰]], [[안전(시스템)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[변수]], [[상수]], [[연산자]], [[강화학습]], [[인터프리터]], [[상속]], [[통합 개발 환경]], [[캡슐화]], [[추상화]]

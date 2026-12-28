@@ -58,8 +58,20 @@ checked: 2026-12-28
 34. agent(https://developers.google.com/machine-learning/glossary#agent): 사용자를 대신해 행동을 계획하고 실행하려고 사용자 입력을 두고 추론할 수 있는 소프트웨어다.
 35. guardrails(https://developers.google.com/machine-learning/glossary#guardrails): 사람이나 시스템에 대한 해를 막는 모든 소프트웨어나 과정이다. 데이터 유출이나 허가 없는 접근을 막는 것, LLM의 응답에 불쾌한 내용이 없게 하는 것이 그 예다.
 36. entropy(https://developers.google.com/machine-learning/glossary#entropy): 두 값 "0"과 "1"만 갖는 집합(예: 이진 분류의 레이블)의 엔트로피로, p를 "1"인 예의 비율, q = 1 − p를 "0"인 예의 비율이라 할 때 H = −p log p − q log q이다.
+37. neuron(https://developers.google.com/machine-learning/glossary#neuron): 기계학습에서 신경망 은닉층 안의 한 단위로, 입력값에 저마다의 가중치를 곱한 가중합을 계산하고 그 가중합을 활성화 함수의 입력으로 넘긴다.
+38. convolutional filter(https://developers.google.com/machine-learning/glossary#convolutional-filter): 합성곱 연산의 두 참여자 가운데 하나(다른 하나는 입력 행렬의 한 조각)로, 입력 행렬과 랭크는 같고 모양은 더 작은 행렬이다.
+39. bucketing; binning (binning 항목: Synonym for bucketing.)(https://developers.google.com/machine-learning/glossary#bucketing): 하나의 특성을, 흔히 값의 범위를 기준으로, 버킷 또는 빈이라 부르는 여러 이진 특성으로 바꾸는 일이다. 이렇게 나뉘는 특성은 흔히 연속 특성이다.
+40. batch(https://developers.google.com/machine-learning/glossary#batch): 학습 반복(iteration) 한 번에 쓰는 예(example)의 집합이다.
+41. generalization(https://developers.google.com/machine-learning/glossary#generalization): 새로운, 전에 본 적 없는 데이터에 대해 올바른 예측을 하는 모델의 능력이다.
+42. data set or dataset(https://developers.google.com/machine-learning/glossary#data-set-or-dataset): 흔히(꼭 그렇지는 않지만) 스프레드시트나 CSV 파일 형식으로 정리된 원시 데이터의 모음이다.
+43. optimizer(https://developers.google.com/machine-learning/glossary#optimizer): 경사 하강 알고리즘의 구체적인 구현이다.
+44. natural language processing(https://developers.google.com/machine-learning/glossary#natural-language-processing): 언어 규칙을 써서 사용자가 말하거나 입력한 것을 컴퓨터가 처리하도록 가르치는 분야다. 오늘날의 자연어 처리는 거의 모두 기계학습에 기댄다.
+45. fully connected layer(https://developers.google.com/machine-learning/glossary#fully-connected-layer): 각 노드가 다음 은닉층의 모든 노드와 연결된 은닉층이다. 밀집층(dense layer)이라고도 한다.
+46. outliers(https://developers.google.com/machine-learning/glossary#outliers): 다른 값 대부분에서 멀리 떨어진 값이다.
+47. convolutional neural network(https://developers.google.com/machine-learning/glossary#convolutional-neural-network): 층 가운데 적어도 하나가 합성곱층인 신경망이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[과대적합]], [[분류 임계값]], [[규제(기계학습)]], [[선형 회귀]], [[ROC-AUC]], [[드롭아웃]], [[조기 종료]], [[소프트맥스 함수]], [[시그모이드 함수]], [[교차 엔트로피]], [[이진 분류]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[토큰(언어 모델)]], [[기계학습 모델]], [[학습(기계학습)]], [[가중치(기계학습)]], [[손실 함수]], [[대규모 언어 모델]], [[프롬프트]], [[온도(생성형 AI)]], [[LLM 평가]], [[추론(기계학습)]], [[모델 서빙]], [[임베딩 벡터]], [[인공 신경망]], [[검색 증강 생성]], [[엔트로피(정보 이론)]], [[머신러닝]], [[인공지능]], [[그래디언트]], [[할루시네이션]], [[퓨샷 프롬프팅]], [[사전 학습 모델]], [[검증(기계학습)]], [[AI 에이전트]], [[가드레일]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[뉴런(인공 신경망)]], [[합성곱 필터]], [[구간화]], [[배치(기계학습)]], [[일반화(기계학습)]], [[데이터셋]], [[옵티마이저(기계학습)]], [[자연어 처리]], [[전결합층]], [[이상치]], [[합성곱 신경망]]
