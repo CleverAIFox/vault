@@ -1,0 +1,24 @@
+---
+type: concept
+created: 2026-12-28
+area: ["construction"]
+subject: ["ccs/human-centered-computing"]
+tags: []
+alt_labels: ["geom_jitter"]
+en_label: "jitter geom (ggplot2)"
+definition: "geom_point(position = \"jitter\")를 간편하게 쓰는 ggplot2의 기하 객체로, 각 점의 위치에 작은 무작위 변동을 더해 작은 데이터셋에서 값이 이산적이어서 생기는 겹쳐 그림을 다룬다."
+scope_note: "ggplot2 문서의 뜻이다. 같은 패키지의 position_jitter는 위치 조정 쪽 이름이다."
+derives_from: ["[[ggplot2 참조 문서(ggplot2)]]"]
+---
+# jitter 기하 객체(ggplot2)
+
+> 한 줄 요약: 점 위치에 작은 무작위 변동을 더해 겹침을 다루는 ggplot2 기하 객체다.
+
+## 정의
+- geom_point(position = "jitter")를 간편하게 쓰는 ggplot2의 기하 객체로, 각 점의 위치에 작은 무작위 변동을 더해 작은 데이터셋에서 값이 이산적이어서 생기는 겹쳐 그림을 다룬다. [[ggplot2 참조 문서(ggplot2)]]의 「geom_jitter (Jittered points)」 항목을 우리말로 옮겼다(https://ggplot2.tidyverse.org/reference/geom_jitter.html).
+
+## 헷갈리는 것·비교
+- ggplot2 문서의 뜻이다. 같은 패키지의 position_jitter는 위치 조정 쪽 이름이다.
+
+## 키워드 출처
+- vault#36 교안 키워드 `jittering`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

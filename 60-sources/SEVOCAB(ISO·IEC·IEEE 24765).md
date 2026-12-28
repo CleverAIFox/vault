@@ -71,6 +71,24 @@ checked: 2026-12-25
 43. use case (1) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=use%20case): UML에서, 액터에게 측정할 수 있는 가치 있는 결과를 주는 시스템의 완결된 작업이다.
 44. unit test (1) (ISO/IEC TR 7052:2023, 3.48)(https://pascal.computer.org/sev_display/search.action?term=unit%20test): 개발자나 독립된 시험자가 개별 루틴과 모듈을 시험하는 일이다.
 45. requirements analysis (1) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=requirements%20analysis): 사용자의 요구를 연구해 시스템, 하드웨어, 소프트웨어 요구사항의 정의에 이르는 과정이다.
+46. acceptance criteria (1)(https://pascal.computer.org/sev_display/search.action?term=acceptance%20criteria): 시스템이나 구성 요소가 사용자, 고객, 그 밖의 권한 있는 주체에게 받아들여지려면 충족해야 하는 기준이다.
+47. user interface (1)(https://pascal.computer.org/sev_display/search.action?term=user%20interface): 사용자가 대화형 시스템으로 특정 과업을 이루도록 정보와 조작 수단을 제공하는, 그 대화형 시스템의 구성 요소(소프트웨어나 하드웨어)다.
+48. metadata (1)(https://pascal.computer.org/sev_display/search.action?term=metadata): 다른 데이터를 기술하는 데이터다.
+49. runtime environment (1)(https://pascal.computer.org/sev_display/search.action?term=runtime%20environment): 특정 운영 환경에 맞춰 갖춘 하드웨어와 소프트웨어 구성의 구체적인 한 사례로, 설치된 관심 대상 시스템이 그 위에서 돌아간다.
+50. language (1)(https://pascal.computer.org/sev_display/search.action?term=language): 관례로 정해진 기호, 소리, 몸짓, 표시와 허용되는 표현을 만드는 규칙을 써서 생각을 전달하는 체계적인 수단이다.
+51. probability (2)(https://pascal.computer.org/sev_display/search.action?term=probability): 수학적으로, 무작위 사건에 붙는 0부터 1까지 척도의 실수로, 장기적인 상대 발생 빈도나 사건이 일어나리라는 믿음의 정도와 관련된다.
+52. software engineering (2) (ISO/IEC TR 19759:2016; ISO/IEC/IEEE 12207:2026, 3.1.52)(https://pascal.computer.org/sev_display/search.action?term=software%20engineering): 소프트웨어의 개발, 운영, 유지보수에 체계적이고 규율 있으며 정량화할 수 있는 접근법을 적용하는 일, 곧 소프트웨어에 공학을 적용하는 일이다.
+53. data structure (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=data%20structure): 특정한 데이터 조작 기능을 지원하도록 설계한, 데이터 요소 사이의 물리적 또는 논리적 관계다.
+54. natural language (1) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=natural%20language): 규칙이 그 언어를 쓰기 전에 미리 정해지지 않고 쓰임에 바탕을 두는 언어다.
+55. syntax (1) (ISO/IEC/IEEE 31320-2:2012, 3.1.195)(https://pascal.computer.org/sev_display/search.action?term=syntax): 언어의 구조적 구성 요소나 특징, 그리고 언어 구성 요소를 조립해 문장을 이루는 방식을 정하는 규칙이다.
+56. flowchart (3) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=flowchart): 알맞게 주석을 단 기하 도형으로 연산, 데이터, 장비를 나타내고 화살표로 그 사이의 순차적 흐름을 나타내는 제어 흐름도다.
+57. technical standard (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=technical%20standard): 제품을 만들거나 서비스를 수행할 때 축적된 기술적·관리적 기량과 방법을 적용하는 특성을 기술하는 표준이다.
+58. user experience (ISO TR 25060:2023, 3.1.15)(https://pascal.computer.org/sev_display/search.action?term=user%20experience): 제품, 시스템, 서비스를 사용하거나 사용을 예상하는 데서 생기는 사용자의 지각과 반응이다.
+59. computer science (1), ISO/IEC 2382:2015(https://pascal.computer.org/sev_display/search.action?term=computer%20science): 컴퓨터로 하는 정보 처리를 다루는 과학 기술의 한 분야다.
+60. computer network (1), ISO/IEC 2382:2015(https://pascal.computer.org/sev_display/search.action?term=computer%20network): 데이터 통신을 목적으로 하는 데이터 처리 노드들과 그 상호 연결이다.
+61. information technology (1), ISO/IEC/IEEE 24765c:2014(https://pascal.computer.org/sev_display/search.action?term=information%20technology): 정보를 얻고 처리하고 저장하고 퍼뜨리는 데 필요한 자원이다.
+62. product management (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=product%20management): 개발 주기 동안 제품의 특성을 정의하고 조정하고 통제하는 일이다.
+63. persona (2), ISO/IEC 25063:2014(https://pascal.computer.org/sev_display/search.action?term=persona): 설계에 가장 많은 정보를 주거나 특정 사용자 요구사항을 잘 보여 주는 사용자 특성을 간결하게 요약해 담은, 한 사용자 유형의 표현이다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -98,3 +116,4 @@ checked: 2026-12-25
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[API]], [[소프트웨어 테스트]], [[코드 리뷰]], [[안전(시스템)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[변수]], [[상수]], [[연산자]], [[강화학습]], [[인터프리터]], [[상속]], [[통합 개발 환경]], [[캡슐화]], [[추상화]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[데이터]], [[정보]], [[단언]], [[소스 코드]], [[진입점]], [[객체 합성]], [[초기화]], [[컴파일러]], [[컴파일]], [[소프트웨어 도구]], [[프로그래밍]], [[큐]], [[마스크(비트·문자 패턴)]], [[모니터링]], [[바이트(단위)]], [[유스케이스]], [[단위 테스트]], [[요구사항 분석]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[인수 기준]], [[사용자 인터페이스]], [[메타데이터]], [[실행 환경]], [[언어]], [[확률]], [[소프트웨어 공학]], [[자료구조]], [[자연어]], [[통사론]], [[순서도]], [[기술 표준]], [[사용자 경험]], [[컴퓨터 과학]], [[컴퓨터 네트워크]], [[정보 기술]], [[제품 관리]], [[페르소나]]

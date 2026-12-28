@@ -24,7 +24,9 @@ checked: 2026-12-28
 ## 핵심
 1. 6.4.2.1. Single Moving Average(https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc421.htm): 과거 데이터의 연속된 작은 묶음마다 평균을 계산하되, 한 기간씩 나아가며 맨 앞의 수를 빼고 다음 평균을 계산해 이어 가는 평활화 과정이다.
 2. 1.1.1. What is EDA?(https://www.itl.nist.gov/div898/handbook/eda/section1/eda11.htm): 데이터 세트에 대한 통찰을 최대로 얻고, 숨은 구조를 드러내고, 중요한 변수를 뽑고, 이상치와 이상을 찾고, 밑에 깔린 가정을 시험하고, 간결한 모델을 세우고, 최적 요인 설정을 정하려고 여러 기법(주로 그래프)을 쓰는 데이터 분석의 접근법이자 철학이다.
+3. 7.1.4. What are confidence intervals?(https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm): 표본 통계량이 모집단 값을 얼마나 잘 추정하는지의 문제를 다루려고, 관심 있는 모집단 모수를 담고 있을 가능성이 높은 값의 범위를 주는 것이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36).
 - [[이동 평균]], [[탐색적 데이터 분석]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[신뢰구간]]
