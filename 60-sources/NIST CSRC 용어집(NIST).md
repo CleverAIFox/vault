@@ -40,7 +40,13 @@ checked: 2026-12-28
 16. cyber attack (CNSSI 4009-2022, DoD JP 3-12): 사이버 공간에서 눈에 띄는 거부 효과(성능 저하, 방해, 파괴)를 내거나, 물리 영역의 거부로 이어지는 조작을 하는 행동. 이 정의는 이를 화력(fires)의 한 형태로 본다.
 17. multifactor authentication (CNSSI 4009-2022): 서로 다른 둘 이상의 요소로 하는 인증. 요소는 아는 것(비밀번호 등), 가진 것(토큰 등), 그 사람인 것(생체 정보)이다.
 18. database (NISTIR 7693): 전통적인 관계형 데이터베이스 시스템일 수도 아닐 수도 있는, 정보나 데이터의 저장소. 이 쪽은 맨 앞 정의(NIST SP 800-82r3, 공장 제어 시스템의 정보 저장소)가 좁아 두 번째 정의를 쓴다. 2026-12-28 용어 쪽을 직접 받아 읽었다(vault#214).
+19. cryptography (CNSSI 4009-2022)(https://csrc.nist.gov/glossary/term/cryptography): 평문 정보를 알아볼 수 없게 만들고 암호화된 정보를 다시 알아볼 수 있는 꼴로 되돌리는 원리, 수단, 방법에 관한 기술 또는 과학이다.
+20. threat actor (NIST SP 800-150)(https://csrc.nist.gov/glossary/term/threat_actor): 위협을 가하는 개인이나 집단이다.
+21. False Positive (NIST SP 800-86)(https://csrc.nist.gov/glossary/term/false_positive): 정상 활동을 악성으로 잘못 분류하는 일이다.
+22. privacy (NIST SP 800-130, via NIST SP 1800-10B)(https://csrc.nist.gov/glossary/term/privacy): 어떤 실체에 관한 특정 정보의 기밀성과 그 정보에 대한 접근이 보호된다는 보증이다.
+23. software (CNSSI 4009-2022, from IETF RFC 4949 Ver 2)(https://csrc.nist.gov/glossary/term/software): 컴퓨터 하드웨어에 저장되어 그것으로 실행되는 컴퓨터 프로그램과, 역시 하드웨어에 저장되는 관련 데이터로서, 실행 중에 동적으로 쓰이거나 바뀔 수 있는 것이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[인증]], [[인가]], [[정보 보안]], [[무결성]], [[가용성]], [[기밀성]], [[취약점]], [[위협]], [[보안 위험]], [[자산(보안)]], [[방화벽]], [[피싱]], [[공개키 암호]], [[최소 권한 원칙]], [[샌드박스]], [[사이버 공격]], [[다중 인증]], [[데이터베이스]]
+- vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[암호학]], [[위협 행위자]], [[오탐]], [[프라이버시]], [[소프트웨어]]

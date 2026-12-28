@@ -20,6 +20,7 @@ derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 
 ## 관계
 - 상위(부분): [[잡(GitHub Actions)]]. 자료: 스텝을 잡 안에서 실행되는 스크립트나 액션 하나로 정의한다
+- 하위(부분): [[스텝 출력]]. 자료: 문서가 "a step's output parameter"라고 쓴다.
 - 관련: [[액션(GitHub Actions)]]. 자료: 스텝 정의가 스텝은 셸 스크립트나 액션이라고 말한다
 
 ## 키워드 출처

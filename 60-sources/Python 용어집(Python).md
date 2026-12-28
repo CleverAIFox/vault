@@ -44,7 +44,11 @@ checked: 2026-12-28
 20. namespace: 변수가 저장되는 곳. Python에서는 딕셔너리로 구현하며 지역, 전역, 내장 네임스페이스와 객체 안의 중첩 네임스페이스가 있다. 이름 충돌을 막아 모듈화를 돕는다.
 21. sequence: 정수 인덱스로 원소에 효율적으로 접근하는 `__getitem__()`과 길이를 돌려주는 `__len__()`을 갖춘 이터러블. 내장 시퀀스형에는 list, str, tuple, bytes가 있다.
 22. special method: 덧셈 같은 연산을 할 때 Python이 암묵적으로 부르는 메서드. 이름이 밑줄 두 개로 시작하고 끝난다.
+23. bytecode(https://docs.python.org/3/glossary.html#term-bytecode): Python 소스 코드를 컴파일한 결과로, CPython 인터프리터 안에서 Python 프로그램을 나타내는 내부 표현이다.
+24. parameter (var-positional)(https://docs.python.org/3/glossary.html#term-parameter): 다른 매개변수가 받는 위치 인자에 더해 임의 개수의 위치 인자를 받을 수 있음을 정하는 매개변수로, 이름 앞에 *를 붙여 정의한다.
+25. type(https://docs.python.org/3/glossary.html#term-type): Python 객체가 어떤 종류의 객체인지를 정하는 것으로, 모든 객체는 형을 가진다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[모듈(Python)]], [[패키지(Python)]], [[가상 환경]], [[딕셔너리]], [[리스트(Python)]], [[함수]], [[메서드]], [[클래스]], [[객체]], [[매개변수]], [[이터러블]], [[이터레이터]], [[데코레이터]], [[콜백]], [[표준 라이브러리]], [[속성(Python)]], [[문서 문자열]], [[식]], [[구문]], [[네임스페이스]], [[시퀀스]], [[특별 메서드]]
+- vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[바이트코드(Python)]], [[가변 위치 매개변수(Python)]], [[자료형(Python)]]
