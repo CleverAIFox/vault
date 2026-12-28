@@ -29,6 +29,7 @@ archive: https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-sys
 1. 빌드 시스템은 바뀐 입력에 기대는 작업만, 빌드마다 한 번씩 실행해야 한다(정의 2.1, 최소성).
 2. 빌드 시스템은 실행 순서를 정하는 스케줄러와 다시 할지 정하는 리빌더로 나뉜다.
 3. 두 부품을 바꿔 끼우면 Shake와 Bazel의 장점을 합친 새 시스템을 만들 수 있다(5.4절).
+4. 2 Background; 3.1 Common Vocabulary for Build Systems(https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-systems.pdf): 작업 설명, 목표 키, 저장소를 받아 목표 키와 그 모든 의존 대상이 최신 값을 갖는 새 저장소를 돌려주는 시스템으로, 개인 사용자와 큰 조직의 반복 작업 실행을 자동화한다.
 
 ## 절별 요약
 | 시스템 | 저장하는 빌드 정보 | 스케줄러 | 의존성 | 최소 | 조기 중단 | 클라우드 |
@@ -47,3 +48,4 @@ archive: https://www.microsoft.com/en-us/research/uploads/prod/2018/03/build-sys
 
 ## 어디에 쓸까
 - [[증분 처리]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[빌드 시스템]]

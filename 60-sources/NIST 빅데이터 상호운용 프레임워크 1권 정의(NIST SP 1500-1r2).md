@@ -23,7 +23,9 @@ checked: 2026-12-28
 
 ## 핵심
 1. 2 Big Data and Data Science Definitions; 4.2.2 Non-relational Platforms (NoSQL)(https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf): 데이터의 저장과 조작에 관계 대수를 따르지 않는 논리 데이터 모델로, 비관계형 모델이라고도 한다.
+2. 4.2.2 Non-relational Platforms (NoSQL)(https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf): 비관계형 모델에 따른 새 데이터베이스로, 흔히 NoSQL 시스템이라 부른다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36).
 - [[NoSQL]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[NoSQL 데이터베이스]]

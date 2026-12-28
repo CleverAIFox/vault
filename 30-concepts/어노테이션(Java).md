@@ -24,6 +24,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 
 ## 관계
 - 관련: [[인터페이스(Java)]]. 자료: §9.7이 어노테이션은 어노테이션 인터페이스의 한 인스턴스를 나타낸다고 정한다.
+- 이것을 먼저 알아야 하는 것: [[기본 키 생성 전략(Jakarta Persistence)]]. 자료: 정의 문장이 이 전략을 GeneratedValue annotation으로 지정한다고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `java-annotation`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

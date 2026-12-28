@@ -24,6 +24,7 @@ derives_from: ["[[Jakarta Servlet 명세 6.1(Eclipse Foundation)]]"]
 ## 관계
 - 관련: [[HTTP]]. 자료: 정의가 HTTP 요청과 응답을 처리하는 API라고 적는다.
 - 관련: [[필터(서블릿)]]. 자료: 명세 6장이 'The Jakarta Servlet API provides a lightweight framework for filtering active and static content'라고 적는다.
+- 하위(부분): [[HttpSession(Jakarta Servlet)]]. 자료: 7장이 HttpSession 인터페이스를 이 명세(Jakarta Servlet)가 정의한다고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `servlet-api`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
