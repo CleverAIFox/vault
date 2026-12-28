@@ -1,0 +1,20 @@
+---
+type: concept
+created: 2026-12-28
+area: ["construction"]
+subject: ["ccs/information-systems"]
+tags: []
+alt_labels: ["JavaScript Object Notation"]
+en_label: JavaScript Object Notation
+definition: 가볍고 텍스트 기반이며 언어에 매이지 않는 데이터 교환 형식. 값은 객체, 배열, 수, 문자열, 또는 false, null, true 가운데 하나다.
+derives_from: ["[[JSON 데이터 교환 형식(RFC 8259)]]"]
+---
+# JSON
+
+> 한 줄 요약: 사람도 읽을 수 있는 가벼운 데이터 교환 형식이다.
+
+## 정의
+- 가볍고 텍스트 기반이며 언어에 매이지 않는 데이터 교환 형식. 값은 객체, 배열, 수, 문자열, 또는 false, null, true 가운데 하나다. [[JSON 데이터 교환 형식(RFC 8259)]]의 「Abstract, 3 Values」 항목을 우리말로 옮겼다.
+
+## 키워드 출처
+- vault#36 교안 키워드 `json`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
