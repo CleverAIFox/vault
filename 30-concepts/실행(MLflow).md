@@ -4,7 +4,7 @@ created: 2026-12-28
 area: ["operations"]
 subject: ["ccs/computing-methodologies"]
 tags: []
-alt_labels: ["MLflow run", "런(MLflow)"]
+alt_labels: ["MLflow run", "런(MLflow)", "MLflow 실행"]
 en_label: "run"
 definition: "MLflow Tracking에서 데이터 과학 코드 한 조각을 한 번 실행한 것(예: python train.py 한 번)이다. 실행마다 지표, 매개변수, 시작·종료 시각 같은 메타데이터와 아티팩트를 기록한다."
 broader_partitive: ["[[실험(MLflow)]]"]
@@ -25,3 +25,4 @@ derives_from: ["[[MLflow Tracking 문서(MLflow)]]"]
 
 ## 키워드 출처
 - vault#36 교안 키워드 `ml-run`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
+- vault#36 교안 키워드 `mlflow-run`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

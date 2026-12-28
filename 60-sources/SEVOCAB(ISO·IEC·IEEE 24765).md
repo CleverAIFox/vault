@@ -53,6 +53,24 @@ checked: 2026-12-25
 25. integrated development environment (IDE)(https://pascal.computer.org/sev_display/search.action?term=integrated%20development%20environment): 소프트웨어 개발에 필요한 기능을 포괄적으로 제공하는 소프트웨어 도구나 응용 프로그램의 집합이다.
 26. encapsulation (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=encapsulation): 시스템 기능 하나, 또는 데이터와 그 데이터에 대한 연산의 묶음을 모듈 안에 격리하고 그 모듈의 정확한 명세를 제공하는 소프트웨어 개발 기법이다.
 27. abstraction (2), ISO/IEC 10746-2:2009 6.3(https://pascal.computer.org/sev_display/search.action?term=abstraction): 관련 없는 세부를 감추어 단순화한 모형을 세우는 과정, 또는 그 과정의 결과다.
+28. data (1)(https://pascal.computer.org/sev_display/search.action?term=data): 사실, 개념, 지시를 사람이나 자동 수단이 전달, 해석, 처리하기에 알맞은 방식으로 나타낸 표현이다.
+29. information (2)(https://pascal.computer.org/sev_display/search.action?term=information): 정보 처리에서, 개념을 포함해 사실, 사건, 사물, 과정, 생각 같은 대상에 관한 지식으로, 일정한 맥락에서 특정한 의미를 가진다.
+30. assertion (1)(https://pascal.computer.org/sev_display/search.action?term=assertion): 프로그램 실행 중 특정 지점에서 존재하는 프로그램 상태, 또는 프로그램 변수들이 만족하는 조건의 집합을 지정하는 논리식이다.
+31. source code (1)(https://pascal.computer.org/sev_display/search.action?term=source%20code): 어셈블러, 컴파일러, 그 밖의 번역기에 입력하기에 알맞은 꼴로 표현한 컴퓨터 명령과 데이터 정의다.
+32. entry point (1)(https://pascal.computer.org/sev_display/search.action?term=entry%20point): 소프트웨어 모듈에서 그 모듈의 실행이 시작될 수 있는 지점이다.
+33. composition (1)(https://pascal.computer.org/sev_display/search.action?term=composition): 둘 이상의 객체를 결합해 다른 추상화 수준의 새 객체를 내는 것이다.
+34. initialize (1)(https://pascal.computer.org/sev_display/search.action?term=initialize): 변수, 레지스터, 그 밖의 저장 위치를 시작 값으로 정하는 일이다.
+35. compiler (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=compiler): 고급 언어로 표현된 프로그램을 그에 해당하는 기계어로 번역하는 컴퓨터 프로그램이다.
+36. compile (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=compile): 고급 언어로 표현된 컴퓨터 프로그램을 그에 해당하는 기계어로 번역하는 일이다.
+37. software tool (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=software%20tool): 프로그램이나 그 문서를 개발, 시험, 분석, 유지보수하는 데 쓰는 컴퓨터 프로그램이다.
+38. programming (ISO/IEC 2382:2015)(https://pascal.computer.org/sev_display/search.action?term=programming): 프로그램을 설계하고, 작성하고, 수정하고, 시험하는 일이다.
+39. queue (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=queue): 항목을 리스트의 마지막 자리에 덧붙이고 리스트의 첫 자리에서 꺼내는 리스트다.
+40. mask (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=mask): 알지 못하는 데이터 항목과 논리적으로 결합해 그 데이터 항목의 일부를 남기거나 지우도록 설계한 비트나 문자의 패턴이다.
+41. monitoring (ISO/IEC 19770-1:2017, 3.35)(https://pascal.computer.org/sev_display/search.action?term=monitoring): 시스템, 프로세스, 활동의 상태를 판정하는 일이다.
+42. byte (3) (ISO/IEC 2382:2015)(https://pascal.computer.org/sev_display/search.action?term=byte): 여러 비트로 이루어진 열로, 한 단위로 다뤄지며 보통 문자 하나나 문자의 일부를 나타낸다.
+43. use case (1) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=use%20case): UML에서, 액터에게 측정할 수 있는 가치 있는 결과를 주는 시스템의 완결된 작업이다.
+44. unit test (1) (ISO/IEC TR 7052:2023, 3.48)(https://pascal.computer.org/sev_display/search.action?term=unit%20test): 개발자나 독립된 시험자가 개별 루틴과 모듈을 시험하는 일이다.
+45. requirements analysis (1) (ISO/IEC/IEEE 24765:2017)(https://pascal.computer.org/sev_display/search.action?term=requirements%20analysis): 사용자의 요구를 연구해 시스템, 하드웨어, 소프트웨어 요구사항의 정의에 이르는 과정이다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -79,3 +97,4 @@ checked: 2026-12-25
 - vault#224에서 정의 근거로 더 쓴 개념 노트: [[데이터 모델]], [[카디널리티(ER 모델)]], [[파생 속성]], [[연결 테이블]], [[정규형]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[API]], [[소프트웨어 테스트]], [[코드 리뷰]], [[안전(시스템)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[변수]], [[상수]], [[연산자]], [[강화학습]], [[인터프리터]], [[상속]], [[통합 개발 환경]], [[캡슐화]], [[추상화]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[데이터]], [[정보]], [[단언]], [[소스 코드]], [[진입점]], [[객체 합성]], [[초기화]], [[컴파일러]], [[컴파일]], [[소프트웨어 도구]], [[프로그래밍]], [[큐]], [[마스크(비트·문자 패턴)]], [[모니터링]], [[바이트(단위)]], [[유스케이스]], [[단위 테스트]], [[요구사항 분석]]

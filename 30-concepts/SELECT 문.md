@@ -29,6 +29,7 @@ derives_from: ["[[PostgreSQL 용어집(PostgreSQL)]]"]
 - 관련: [[공통 테이블 식]]. 자료: 인용문이 보조 문장과 주 문장이 SELECT일 수 있다고 적는다.
 - 관련: [[뷰(데이터베이스)]]. 정의 견줌: 뷰는 SELECT 문으로 정의하는 관계다.
 - 관련: [[윈도 함수]]. 정의 견줌: 윈도 함수는 질의 안에서 쓰이며, PostgreSQL SELECT 명령 쪽은 WINDOW 절이 SELECT 목록이나 ORDER BY 절의 윈도 함수 동작을 지정한다고 적는다.
+- 이것을 먼저 알아야 하는 것: [[열 별칭(Oracle Database)]]. 자료: 정의가 SELECT 문의 select list item 이름을 바꾸는 것이라 SELECT 문을 먼저 알아야 한다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `select-statement`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

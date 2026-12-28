@@ -27,6 +27,7 @@ derives_from: ["[[MDN Web Docs 용어집(Mozilla)]]"]
 - 상위(부분): [[문서 객체 모델]]. 자료: MDN Element 항목의 'elements are part of the DOM' 문장이 요소를 DOM의 부분으로 적는다.
 - 이것을 먼저 알아야 하는 것: [[속성(HTML)]]. 자료: MDN Attribute 항목이 속성을 'extends an HTML or XML element'로 정의해 요소를 먼저 알아야 한다.
 - 관련: [[HTML]]. 자료: MDN Element 항목이 XML과 HTML에서의 요소를 정의한다.
+- 하위(종류): [[table 요소(HTML)]]. 자료: 명세가 이것을 The table element라고 부르는 HTML 요소의 하나로 정의한다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `html-element`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

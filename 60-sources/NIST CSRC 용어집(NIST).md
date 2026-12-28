@@ -48,6 +48,9 @@ checked: 2026-12-28
 24. generative artificial intelligence(https://csrc.nist.gov/glossary/term/generative_artificial_intelligence): 입력 데이터의 구조와 특성을 흉내 내어 파생된 합성 콘텐츠를 만들어 내는 AI 모델의 부류다. 그 콘텐츠에는 이미지, 영상, 소리, 글과 다른 디지털 콘텐츠가 들어갈 수 있다.
 25. impact(https://csrc.nist.gov/glossary/term/impact): 정보나 정보 시스템의 기밀성, 무결성, 가용성을 잃었을 때 조직의 운영, 조직의 자산, 개인, 다른 조직, 국가(미국의 국가 안보 이익 포함)에 미치는 결과다.
 26. pseudorandom (FIPS 186-5)(https://csrc.nist.gov/glossary/term/pseudorandom): 과정이나 그 과정이 만든 데이터가, 결과는 결정적이면서도 과정의 내부 동작이 관찰에서 숨겨져 있는 한 사실상 무작위일 때 이를 의사 무작위라고 한다.
+27. bit (FIPS 197)(https://csrc.nist.gov/glossary/term/bit): 0 또는 1인 이진 숫자다.
+28. standards developing organization (NISTIR 8074 Vol. 2)(https://csrc.nist.gov/glossary/term/standards_developing_organization): 참여자 사이의 합의를 이루는 여러 방법으로 표준을 개발하고 승인하는 조직이다.
+29. Cloud Provider (NIST SP 500-292, NISTIR 8006)(https://csrc.nist.gov/glossary/term/cloud_provider): 관심 있는 당사자들이 서비스를 쓸 수 있게 하는 책임을 지는 개체(개인이나 조직)다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
@@ -55,3 +58,4 @@ checked: 2026-12-28
 - vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[암호학]], [[위협 행위자]], [[오탐]], [[프라이버시]], [[소프트웨어]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[생성형 AI]], [[영향(보안)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[의사 무작위]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[비트]], [[표준 개발 기구]], [[클라우드 제공자]]

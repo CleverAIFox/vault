@@ -7,7 +7,7 @@ tags: []
 en_label: "method invocation expression"
 definition: "클래스 메서드나 인스턴스 메서드를 호출하는 데 쓰이는 Java의 식이다."
 prerequisites: ["[[메서드]]"]
-related: ["[[오버로딩(Java)]]"]
+related: ["[[오버로딩(Java)]]", "[[Java Virtual Machine 스택]]"]
 derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 ---
 # 메서드 호출식(Java)
@@ -23,6 +23,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 ## 관계
 - 먼저 알 것: [[메서드]]. 자료: §15.12가 메서드 호출식을 클래스 메서드나 인스턴스 메서드를 호출하는 식으로 정한다.
 - 관련: [[오버로딩(Java)]]. 자료: §15.12가 컴파일 시점의 메서드 이름 결정이 메서드 오버로딩 때문에 복잡하다고 적는다.
+- 관련: [[Java Virtual Machine 스택]]. 자료: 2.5.2절이 JVM 스택은 지역 변수와 부분 결과를 담고 메서드 호출과 반환에 한몫한다고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `method-call`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
