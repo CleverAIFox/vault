@@ -6,7 +6,7 @@ subject: [ccs/software-and-its-engineering]
 tags: []
 detected_by: human
 project: []
-prevented_by: ["https://github.com/CleverAIFox/aind/blob/main/docs/adr/0004-just-clean-규칙.md", "https://github.com/CleverAIFox/aind/blob/main/template/scripts/clean.py", "https://github.com/CleverAIFox/aind/issues/119"]
+prevented_by: ["https://github.com/CleverAIFox/aind/blob/main/docs/adr/0004-just-clean-규칙.md", "https://github.com/CleverAIFox/aind/blob/main/template/scripts/clean.py", "https://github.com/CleverAIFox/aind/issues/119", "https://github.com/CleverAIFox/aind/pull/153"]
 derives_from: []
 ---
 # just clean이 넘겨받은 원고를 지움
@@ -34,7 +34,7 @@ derives_from: []
 | --- | --- | --- |
 | `just clean --dry-run`: 지울 것과 미정만 보여 주고 지우지 않는다(aind `template/scripts/clean.py`) | 장치 | 끝남 |
 | 이슈나 문서가 가리키는 파일은 `.tmp/`에 두지 않는다(aind ADR-0004) | 문서 | 끝남 |
-| 문서 규칙만으로는 다시 일어났다([[just sync가 측정 원자료를 지움]]). 가리키는 곳이 있는 `.tmp/` 파일을 지우지 않는 장치(CleverAIFox/aind#119) | 장치 | 아니오 |
+| 문서 규칙만으로는 다시 일어났다([[just sync가 측정 원자료를 지움]]). 가리키는 곳이 있는 `.tmp/` 파일을 지우지 않는 장치(CleverAIFox/aind#119). aind#153이 추적 파일이나 열린 이슈 본문이 가리키는 `.tmp/` 경로는 지우지 않고 알리며, 이슈를 읽지 못하면 `.tmp/`를 지우지 않는다. 하위 저장소에는 aind 다음 릴리스로 들어간다 | 장치 | 끝남(aind#153, 2026-12-28 병합) |
 
 ## 배운 것
 - 일회용 폴더라는 정의와 넘겨받기 장소라는 용도를 한 폴더에 겹치면 안 된다.

@@ -6,7 +6,7 @@ subject: [ccs/software-and-its-engineering]
 tags: []
 detected_by: human
 project: ["[[dotfiles]]"]
-prevented_by: ["https://github.com/CleverAIFox/dotfiles/pull/35", "https://github.com/CleverAIFox/aind/issues/119"]
+prevented_by: ["https://github.com/CleverAIFox/dotfiles/pull/35", "https://github.com/CleverAIFox/aind/issues/119", "https://github.com/CleverAIFox/aind/pull/153"]
 derives_from: []
 ---
 # just sync가 측정 원자료를 지움
@@ -31,7 +31,7 @@ derives_from: []
 | 할 일 | 종류(장치·습관·문서) | 끝났나 |
 | --- | --- | --- |
 | dotfiles: 측정 원자료를 `.bench/`에 두고 `.clean-rules`의 둘 것에 넣었다(dotfiles#35) | 장치 | 끝남 |
-| 템플릿: `.tmp/`를 지우기 전에 막거나 알리는 장치(CleverAIFox/aind#119) | 장치 | 아니오 |
+| 템플릿: `.tmp/`를 지우기 전에 막거나 알리는 장치(CleverAIFox/aind#119). aind#153이 추적 파일이나 열린 이슈 본문이 가리키는 `.tmp/` 경로는 지우지 않고 알린다. 하위 저장소에는 aind 다음 릴리스로 들어간다 | 장치 | 끝남(aind#153, 2026-12-28 병합) |
 
 ## 배운 것
 - 같은 사고가 다시 나면 문서 규칙만으로는 막지 못한 것이다. 장치로 올린다.
