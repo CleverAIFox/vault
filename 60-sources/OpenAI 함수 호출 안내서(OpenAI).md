@@ -23,7 +23,9 @@ checked: 2026-12-28
 
 ## 핵심
 1. Function calling(https://platform.openai.com/docs/guides/function-calling): OpenAI 모델이 외부 시스템과 연결하고 학습 데이터 밖의 데이터에 접근하게 하는 방식이다. 도구 호출(tool calling)이라고도 한다.
+2. Tool calls - requests from the model to use tools(https://developers.openai.com/api/docs/guides/function-calling): 모델이 프롬프트를 살펴보고 그 지시를 따르려면 사용할 수 있게 해 둔 도구 가운데 하나를 호출해야 한다고 판단할 때 모델에서 받을 수 있는 특별한 종류의 응답이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36).
 - [[함수 호출(OpenAI API)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[도구 호출(OpenAI API)]]

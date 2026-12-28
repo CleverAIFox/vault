@@ -69,9 +69,11 @@ checked: 2026-12-28
 45. fully connected layer(https://developers.google.com/machine-learning/glossary#fully-connected-layer): 각 노드가 다음 은닉층의 모든 노드와 연결된 은닉층이다. 밀집층(dense layer)이라고도 한다.
 46. outliers(https://developers.google.com/machine-learning/glossary#outliers): 다른 값 대부분에서 멀리 떨어진 값이다.
 47. convolutional neural network(https://developers.google.com/machine-learning/glossary#convolutional-neural-network): 층 가운데 적어도 하나가 합성곱층인 신경망이다.
+48. sentiment analysis(https://developers.google.com/machine-learning/glossary#sentiment-analysis): 통계 알고리즘이나 기계학습 알고리즘을 써서 서비스, 제품, 조직, 주제에 대한 한 집단의 전반적 태도가 긍정인지 부정인지를 판정하는 일이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[과대적합]], [[분류 임계값]], [[규제(기계학습)]], [[선형 회귀]], [[ROC-AUC]], [[드롭아웃]], [[조기 종료]], [[소프트맥스 함수]], [[시그모이드 함수]], [[교차 엔트로피]], [[이진 분류]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[토큰(언어 모델)]], [[기계학습 모델]], [[학습(기계학습)]], [[가중치(기계학습)]], [[손실 함수]], [[대규모 언어 모델]], [[프롬프트]], [[온도(생성형 AI)]], [[LLM 평가]], [[추론(기계학습)]], [[모델 서빙]], [[임베딩 벡터]], [[인공 신경망]], [[검색 증강 생성]], [[엔트로피(정보 이론)]], [[머신러닝]], [[인공지능]], [[그래디언트]], [[할루시네이션]], [[퓨샷 프롬프팅]], [[사전 학습 모델]], [[검증(기계학습)]], [[AI 에이전트]], [[가드레일]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[뉴런(인공 신경망)]], [[합성곱 필터]], [[구간화]], [[배치(기계학습)]], [[일반화(기계학습)]], [[데이터셋]], [[옵티마이저(기계학습)]], [[자연어 처리]], [[전결합층]], [[이상치]], [[합성곱 신경망]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[감성 분석]]

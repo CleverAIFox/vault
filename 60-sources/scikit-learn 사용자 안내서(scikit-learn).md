@@ -32,9 +32,11 @@ checked: 2026-12-28
 8. 11. Model persistence(https://scikit-learn.org/stable/model_persistence.html#model-persistence): 학습한 scikit-learn 모델을 다시 학습하지 않고 나중에 쓸 수 있도록 영속시켜 두는 일이다.
 9. 1.9.2. Multinomial Naive Bayes(https://scikit-learn.org/stable/modules/naive_bayes.html#multinomial-naive-bayes): 학습 표본에 없는 특성을 반영하고 이후 계산에서 확률이 0이 되는 것을 막는 평활 사전값 α를 1로 정한 것이다.
 10. 1.4.7 Mathematical formulation (SVC)(https://scikit-learn.org/stable/modules/svm.html#svc): SVC 쌍대 문제의 행렬 원소 Q_ij = y_i y_j K(x_i, x_j)에 쓰이는 함수 K(x_i, x_j) = φ(x_i)^T φ(x_j)다. 이 쌍대 표현은 훈련 벡터가 함수 φ로 더 높은(무한일 수도 있는) 차원의 공간에 암묵적으로 사상됨을 보여 준다.
+11. 2.8.2. Kernel Density Estimation(https://scikit-learn.org/stable/modules/density.html#kernel-density-estimation): 커널 밀도 추정에서 평활 매개변수로 작용해, 결과의 편향과 분산 사이의 균형을 조절하는 매개변수다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[파이프라인(scikit-learn)]], [[층화 k-겹 교차검증]], [[부트스트랩 표본]], [[보팅 분류기]], [[커널 밀도 추정]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[코사인 유사도]], [[다층 퍼셉트론]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[모델 저장(scikit-learn)]], [[라플라스 스무딩]], [[커널 함수(SVM)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[대역폭(커널 밀도 추정)]]
