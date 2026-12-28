@@ -169,7 +169,7 @@
    "질문": "renovate.yml을 just renovate로 손으로도 돌리려면 워크플로에 어떤 이벤트를 걸어야 하고, 그 이벤트는 릴리스 공개나 매일 일정 실행과 어떤 관계인가?",
    "필요한_개념": [
     "수동 실행 트리거",
-    "워크플로 트리거",
+    "이벤트(GitHub Actions)",
     "워크플로(GitHub Actions)"
    ],
    "출처": "aind docs/adr/0007-Renovate-자체-실행.md",

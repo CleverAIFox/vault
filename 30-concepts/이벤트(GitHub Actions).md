@@ -4,14 +4,14 @@ created: 2026-12-28
 area: ["operations"]
 subject: ["ccs/software-and-its-engineering"]
 tags: []
-alt_labels: ["워크플로우 트리거", "이벤트(GitHub Actions)", "workflow trigger"]
-en_label: event (GitHub Actions)
-definition: 저장소에서 일어나 워크플로 실행을 일으키는 특정 활동.
-scope_note: GitHub 문서의 이름은 event다. 교안 키워드는 트리거였다.
+alt_labels: ["워크플로 트리거", "워크플로우 트리거", "workflow trigger"]
+en_label: "event (GitHub Actions)"
+definition: "저장소에서 일어나 워크플로 실행을 일으키는 특정 활동."
+scope_note: "GitHub 문서의 이름은 event다. 옛 노트 이름 「워크플로 트리거」는 교안 키워드에서 왔고 별명으로 남겼다(사용자 결정, vault#36 2026-12-28)."
 related: ["[[워크플로(GitHub Actions)]]"]
 derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 ---
-# 워크플로 트리거
+# 이벤트(GitHub Actions)
 
 > 한 줄 요약: 워크플로를 시작시키는 저장소의 활동이다.
 
