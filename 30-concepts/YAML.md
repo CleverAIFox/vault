@@ -1,0 +1,24 @@
+---
+type: concept
+created: 2026-12-28
+area: ["construction"]
+subject: ["ccs/information-systems"]
+tags: []
+alt_labels: ["YAML Ain't Markup Language"]
+en_label: YAML Ain't Markup Language
+definition: 사람이 읽기 쉽고 현대 프로그래밍 언어와 잘 맞도록 설계한, 유니코드 기반 데이터 직렬화 언어.
+related: ["[[JSON]]"]
+derives_from: ["[[YAML 1.2.2 명세(YAML)]]"]
+---
+# YAML
+
+> 한 줄 요약: 사람이 읽고 쓰기 쉬운 데이터 직렬화 언어다.
+
+## 정의
+- 사람이 읽기 쉽고 현대 프로그래밍 언어와 잘 맞도록 설계한, 유니코드 기반 데이터 직렬화 언어. [[YAML 1.2.2 명세(YAML)]]의 「1 Introduction」 항목을 우리말로 옮겼다.
+
+## 관련
+- [[JSON]]
+
+## 키워드 출처
+- vault#36 교안 키워드 `yaml`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
