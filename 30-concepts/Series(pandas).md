@@ -25,6 +25,7 @@ derives_from: ["[[pandas 문서(pandas)]]"]
 ## 관계
 - 먼저 알 것: [[인덱스(pandas)]]. 자료: 인용문이 Series의 축 레이블들을 모아 인덱스라고 부른다고 적는다.
 - 관련: [[ndarray]]. 자료: pandas.Series API 페이지가 Series를 축 레이블이 붙은 1차원 ndarray(One-dimensional ndarray with axis labels)라고 적는다.
+- 이것을 먼저 알아야 하는 것: [[함수 적용(pandas)]]. 자료: 인용이 함수가 작용하는 대상으로 「an entire DataFrame or Series」를 든다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `series`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

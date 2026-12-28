@@ -59,7 +59,9 @@ checked: 2026-12-28
 35. 15.19. Shift Operators(https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.19): <<(왼쪽 시프트), >>(부호 있는 오른쪽 시프트), >>>(부호 없는 오른쪽 시프트)를 함께 이르는 Java의 연산자다. 왼쪽 피연산자는 옮길 값이고, 오른쪽 피연산자는 옮길 거리다.
 36. 15.17.3. Remainder Operator %(https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.17.3): 두 피연산자 사이의 암묵적 나눗셈에서 나온 나머지를 내는 Java의 이항 연산자 %다. 왼쪽 피연산자가 피제수, 오른쪽 피연산자가 제수다.
 37. 9.7. Annotations(https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html#jls-9.7): 프로그램 요소에 정보를 연결하되 실행 시점에는 효과가 없는 표지다.
+38. Chapter 5. Conversions and Contexts(https://docs.oracle.com/javase/specs/jls/se21/html/jls-5.html#jls-5): 자료형 S의 식을 컴파일 시점에 자료형 T인 것처럼 다룰 수 있게 하는 Java의 변환이다. 경우에 따라 실행 시점에 변환이 타당한지 검사하거나, 식의 실행 시점 값을 새 자료형 T에 맞는 형태로 옮기는 동작이 따른다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[반복문(Java)]], [[반복문(Java)]], [[반복문(Java)]], [[반복문(Java)]], [[break 문(Java)]], [[switch 문(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[16진 숫자 표기(Java)]], [[필드(Java)]], [[생성자(Java)]], [[참조 값(Java)]], [[null 참조(Java)]], [[final 변수(Java)]], [[기본값(Java)]], [[디폴트 메서드(Java)]], [[인터페이스(Java)]], [[implements 절(Java)]], [[접근 제어(Java)]], [[접근 제어(Java)]], [[protected 접근(Java)]], [[접근 제어(Java)]], [[배열(Java)]], [[배열(Java)]], [[메서드 호출식(Java)]], [[클래스 인스턴스 생성식(Java)]], [[캐스트 식(Java)]], [[오버로딩(Java)]], [[메서드 오버라이딩(Java)]], [[시프트 연산자(Java)]], [[나머지 연산자(Java)]], [[어노테이션(Java)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[형 변환(Java)]]

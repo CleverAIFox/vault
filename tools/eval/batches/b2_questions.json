@@ -1,0 +1,259 @@
+{
+ "batch": "b2",
+ "questions": [
+  {
+   "id": "b2-q1",
+   "kind": "single",
+   "question": "파이썬 decimal 모듈의 10진 연산을 쓰면 이진 부동소수점(float)과 비교해 무엇이 달라지며, 왜 회계 같은 응용에서 선호되는가?",
+   "answer": "decimal 모듈에서는 10진수를 정확하게 표현할 수 있어 1.1, 2.2 같은 수가 오차 없이 표현되고 그 정확성이 연산에도 이어진다(0.1+0.1+0.1-0.3이 정확히 0이 된다). 이진 부동소수점에서는 이런 수를 정확히 표현할 수 없어 0에 가깝지만 0이 아닌 결과가 나오고, 이 차이 때문에 동등 비교를 믿을 수 없으며 오차가 누적될 수 있다. 그래서 엄격한 동등 불변식이 있는 회계 응용에서 decimal이 선호된다. 또한 decimal은 사용자가 바꿀 수 있는 정밀도(기본 28자리)를 가진다.",
+   "must_have": [
+    "10진수(예: 0.1, 1.1)를 정확하게 표현함",
+    "이진 부동소수점은 정확히 표현하지 못해 동등 비교가 불안정하고 오차가 누적됨",
+    "엄격한 동등 불변식이 있는 회계 응용에서 선호됨"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/library/decimal.html",
+     "quote": "Decimal numbers can be represented exactly. In contrast, numbers like 1.1 and 2.2 do not have exact representations in binary floating point."
+    },
+    {
+     "url": "https://docs.python.org/3/library/decimal.html",
+     "quote": "The exactness carries over into arithmetic. In decimal floating point, 0.1 + 0.1 + 0.1 - 0.3 is exactly equal to zero. In binary floating point, the result is 5.5511151231257827e-017. While near to zero, the differences prevent reliable equality testing and differences can accumulate. For this reason, decimal is preferred in accounting applications which have strict equality invariants."
+    },
+    {
+     "url": "https://docs.python.org/3/library/decimal.html",
+     "quote": "Unlike hardware based binary floating point, the decimal module has a user alterable precision (defaulting to 28 places) which can be as large as needed for a given problem"
+    }
+   ]
+  },
+  {
+   "id": "b2-q2",
+   "kind": "multi",
+   "question": "파이썬 random 모듈이 만드는 수는 왜 '의사 난수'라고 하며, 암호나 보안 용도에는 무엇을 써야 하는가?",
+   "answer": "random 모듈은 의사 난수 생성기를 구현하며 핵심 생성기로 메르센 트위스터를 쓴다. 메르센 트위스터는 완전히 결정적(deterministic)이므로 모든 용도에 맞지는 않고 암호 용도에는 전혀 맞지 않는다. 따라서 random 모듈의 의사 난수 생성기는 보안 목적으로 쓰지 말고, 보안이나 암호 용도에는 secrets 모듈을 써야 한다.",
+   "must_have": [
+    "핵심 생성기는 메르센 트위스터이며 완전히 결정적임",
+    "암호·보안 용도에는 부적합",
+    "보안 용도에는 secrets 모듈을 씀"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/library/random.html",
+     "quote": "This module implements pseudo-random number generators for various distributions."
+    },
+    {
+     "url": "https://docs.python.org/3/library/random.html",
+     "quote": "Python uses the Mersenne Twister as the core generator. It produces 53-bit precision floats and has a period of 2**19937-1. The underlying implementation in C is both fast and threadsafe. The Mersenne Twister is one of the most extensively tested random number generators in existence. However, being completely deterministic, it is not suitable for all purposes, and is completely unsuitable for cryptographic purposes."
+    },
+    {
+     "url": "https://docs.python.org/3/library/random.html",
+     "quote": "The pseudo-random generators of this module should not be used for security purposes. For security or cryptographic uses, see the secrets module."
+    }
+   ]
+  },
+  {
+   "id": "b2-q3",
+   "kind": "multi",
+   "question": "파이썬에서 SQL 질의에 변수 값을 넣을 때 문자열 포맷팅으로 질의를 조립하는 것과 매개변수화 질의(자리 표시자)를 쓰는 것은 어떻게 다르며, 왜 후자를 써야 하는가?",
+   "answer": "문자열 연산(포맷팅)으로 SQL 질의를 조립하면 SQL 주입 공격에 취약하다. 예를 들어 공격자가 작은따옴표를 닫고 OR TRUE를 넣어 모든 행을 선택하게 할 수 있다. sqlite3에서는 ? 같은 자리 표시자(placeholder)를 쓰고 값을 따로 바인딩하는 매개변수화 질의를 써야 하며, 문서는 SQL 주입을 피하려면 항상 문자열 포맷팅 대신 자리 표시자를 쓰라고 한다.",
+   "must_have": [
+    "문자열 포맷팅으로 조립한 질의는 SQL 주입에 취약함",
+    "자리 표시자(? 등)로 값을 바인딩함",
+    "SQL 주입을 막으려면 항상 자리 표시자를 씀"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/library/sqlite3.html",
+     "quote": "beware of using Python’s string operations to assemble queries, as they are vulnerable to SQL injection attacks. For example, an attacker can simply close the single quote and inject OR TRUE to select all rows"
+    },
+    {
+     "url": "https://docs.python.org/3/library/sqlite3.html",
+     "quote": "Notice that ? placeholders are used to bind data to the query. Always use placeholders instead of string formatting to bind Python values to SQL statements, to avoid SQL injection attacks"
+    }
+   ]
+  },
+  {
+   "id": "b2-q4",
+   "kind": "multi",
+   "question": "홀드아웃 검증(검증 세트를 따로 떼어 두는 방식)과 k-겹 교차검증은 어떻게 다르며, 교차검증을 할 때도 테스트 세트는 필요한가?",
+   "answer": "홀드아웃 방식은 데이터 일부를 테스트 세트(필요하면 검증 세트까지)로 떼어 두고 나머지로 학습한다. 데이터를 학습·검증·테스트 셋으로 나누면 학습에 쓸 표본이 크게 줄고, 결과가 (학습, 검증) 세트를 어떻게 무작위로 나눴는지에 따라 달라질 수 있다. k-겹 교차검증은 학습 세트를 k개의 작은 세트(폴드)로 나누고, 각 폴드마다 k-1개 폴드로 학습한 뒤 남은 폴드로 검증하며, 보고하는 성능은 k번 계산한 값의 평균이다. 계산 비용은 크지만 데이터를 덜 낭비한다. 교차검증을 하면 별도 검증 세트는 필요 없지만 최종 평가용 테스트 세트는 여전히 떼어 두어야 한다.",
+   "must_have": [
+    "홀드아웃: 일부를 떼어 두어 학습 표본이 줄고 결과가 분할에 따라 달라짐",
+    "k-겹: k개 폴드 중 k-1개로 학습, 나머지 1개로 검증, k번 결과 평균",
+    "교차검증에서도 최종 평가용 테스트 세트는 따로 둠(검증 세트는 불필요)"
+   ],
+   "evidence": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "quote": "However, by partitioning the available data into three sets, we drastically reduce the number of samples which can be used for learning the model, and the results can depend on a particular random choice for the pair of (train, validation) sets."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "quote": "A test set should still be held out for final evaluation, but the validation set is no longer needed when doing CV. In the basic approach, called k-fold CV, the training set is split into k smaller sets"
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "quote": "A model is trained using \\(k-1\\) of the folds as training data; the resulting model is validated on the remaining part of the data"
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "quote": "The performance measure reported by k-fold cross-validation is then the average of the values computed in the loop. This approach can be computationally expensive, but does not waste too much data"
+    }
+   ]
+  },
+  {
+   "id": "b2-q5",
+   "kind": "multi",
+   "question": "그리드 서치는 무엇이며, 하이퍼파라미터 탐색에서 교차검증과는 어떤 관계인가? 랜덤 탐색과는 무엇이 다른가?",
+   "answer": "그리드 서치(scikit-learn의 GridSearchCV)는 param_grid로 지정한 매개변수 값들의 격자에서 후보를 만들어 모든 매개변수 조합을 빠짐없이(exhaustively) 검토하는 하이퍼파라미터 탐색 방법이다. 매개변수 탐색은 추정기, 매개변수 공간, 후보를 찾거나 표집하는 방법, 교차검증 방식, 점수 함수로 이루어지므로 교차검증은 탐색의 구성 요소로 쓰인다. RandomizedSearchCV는 모든 조합 대신 지정한 분포를 가진 매개변수 공간에서 정해진 수의 후보를 표집한다.",
+   "must_have": [
+    "지정한 격자의 모든 매개변수 조합을 빠짐없이 검토함",
+    "탐색에 교차검증 방식이 구성 요소로 들어감",
+    "랜덤 탐색은 분포에서 정해진 수의 후보만 표집함"
+   ],
+   "evidence": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+     "quote": "A search consists of: an estimator (regressor or classifier such as sklearn.svm.SVC()); a parameter space; a method for searching or sampling candidates; a cross-validation scheme; and a score function."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+     "quote": "for given values, GridSearchCV exhaustively considers all parameter combinations, while RandomizedSearchCV can sample a given number of candidates from a parameter space with a specified distribution."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+     "quote": "The grid search provided by GridSearchCV exhaustively generates candidates from a grid of parameter values specified with the param_grid parameter."
+    }
+   ]
+  },
+  {
+   "id": "b2-q6",
+   "kind": "multi",
+   "question": "pandas에서 .loc와 .iloc는 어떻게 다른가? 슬라이스의 끝점 처리와 찾는 항목이 없을 때의 동작도 비교하라.",
+   "answer": ".loc는 주로 라벨(인덱스 이름) 기반 선택이고 .iloc는 주로 0부터 길이-1까지의 정수 위치 기반 선택이며, 둘 다 불리언 배열도 받는다. .loc에서 5 같은 정수도 위치가 아니라 인덱스의 라벨로 해석된다. .loc의 라벨 슬라이스는 보통의 파이썬 슬라이스와 달리 시작과 끝을 모두 포함한다. 항목이 없을 때 .loc는 KeyError를, .iloc는 범위를 벗어난 인덱서에 IndexError를 낸다(단, 슬라이스 인덱서는 범위를 벗어나도 허용한다).",
+   "must_have": [
+    ".loc는 라벨 기반, .iloc는 정수 위치 기반",
+    ".loc 라벨 슬라이스는 끝점을 포함함",
+    ".loc는 KeyError, .iloc는 IndexError(슬라이스는 예외)"
+   ],
+   "evidence": [
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/indexing.html",
+     "quote": ".loc is primarily label based, but may also be used with a boolean array. .loc will raise KeyError when the items are not found."
+    },
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/indexing.html",
+     "quote": "A slice object with labels 'a':'f' (Note that contrary to usual Python slices, both the start and the stop are included, when present in the index!"
+    },
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/indexing.html",
+     "quote": ".iloc is primarily integer position based (from 0 to length-1 of the axis), but may also be used with a boolean array. .iloc will raise IndexError if a requested indexer is out-of-bounds, except slice indexers which allow out-of-bounds indexing."
+    }
+   ]
+  },
+  {
+   "id": "b2-q7",
+   "kind": "multi",
+   "question": "pandas에서 시계열의 리샘플링(resample)은 그룹 집계(groupby)와 어떤 관계이며, 무엇을 할 때 쓰는가?",
+   "answer": "pandas의 그룹 연산(group by)은 어떤 기준으로 데이터를 그룹으로 나누고(split), 각 그룹에 독립적으로 함수를 적용하고(apply), 결과를 하나의 자료구조로 합치는(combine) 과정이다. resample()은 시간 기준의 groupby이고, 각 그룹에 축약(reduction) 메서드를 적용한다. 리샘플링은 빈도 변환 중에 쓰이며, 예를 들어 초 단위 데이터를 5분 단위 데이터로 바꿀 때 쓴다.",
+   "must_have": [
+    "resample은 시간 기준 groupby + 각 그룹에 축약 메서드",
+    "groupby는 분할-적용-결합(split-apply-combine) 과정",
+    "빈도 변환(예: 초 단위 → 5분 단위)에 씀"
+   ],
+   "evidence": [
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+     "quote": "pandas has a simple, powerful, and efficient functionality for performing resampling operations during frequency conversion (e.g., converting secondly data into 5-minutely data)."
+    },
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+     "quote": "resample() is a time-based groupby, followed by a reduction method on each of its groups."
+    },
+    {
+     "url": "https://pandas.pydata.org/docs/user_guide/groupby.html",
+     "quote": "Splitting the data into groups based on some criteria. Applying a function to each group independently. Combining the results into a data structure."
+    }
+   ]
+  },
+  {
+   "id": "b2-q8",
+   "kind": "multi",
+   "question": "Keras에서 Sequential 모델과 함수형(Functional) API는 각각 언제 쓰는가?",
+   "answer": "Sequential 모델은 각 층이 정확히 하나의 입력 텐서와 하나의 출력 텐서를 가지는 단순한 층 쌓기에 맞다. 모델이나 어떤 층이 여러 입력·출력을 가질 때, 층을 공유해야 할 때, 잔차 연결이나 여러 갈래 모델처럼 비선형 위상(topology)이 필요할 때는 Sequential이 맞지 않는다. 함수형 API는 Sequential보다 유연하게 모델을 만드는 방법으로, 비선형 위상, 공유 층, 여러 입력·출력을 다룰 수 있으며, 모델을 층의 방향성 비순환 그래프(DAG)로 만든다.",
+   "must_have": [
+    "Sequential: 각 층이 입력 하나·출력 하나인 단순한 층 쌓기",
+    "여러 입출력, 층 공유, 비선형 위상(잔차·다중 분기)에는 Sequential 부적합",
+    "함수형 API는 층의 DAG를 만들며 이런 경우를 처리함"
+   ],
+   "evidence": [
+    {
+     "url": "https://keras.io/guides/sequential_model/",
+     "quote": "A Sequential model is appropriate for a plain stack of layers where each layer has exactly one input tensor and one output tensor."
+    },
+    {
+     "url": "https://keras.io/guides/sequential_model/",
+     "quote": "A Sequential model is not appropriate when: Your model has multiple inputs or multiple outputs Any of your layers has multiple inputs or multiple outputs You need to do layer sharing You want non-linear topology (e.g. a residual connection, a multi-branch model)"
+    },
+    {
+     "url": "https://keras.io/guides/functional_api/",
+     "quote": "The Keras functional API is a way to create models that are more flexible than the keras.Sequential API. The functional API can handle models with non-linear topology, shared layers, and even multiple inputs or outputs. The main idea is that a deep learning model is usually a directed acyclic graph (DAG) of layers."
+    }
+   ]
+  },
+  {
+   "id": "b2-q9",
+   "kind": "single",
+   "question": "RFC 4180이 정한 CSV 형식에서 쉼표, 큰따옴표, 줄바꿈이 들어 있는 필드는 어떻게 써야 하는가?",
+   "answer": "RFC 4180에서 각 레코드는 줄바꿈(CRLF)으로 구분된 한 줄에 있고, 필드는 쉼표로 구분한다. 줄바꿈(CRLF), 큰따옴표, 쉼표가 들어 있는 필드는 큰따옴표로 감싸야 한다(should). 큰따옴표로 감싼 필드 안에 큰따옴표가 나오면 그 앞에 큰따옴표를 하나 더 붙여 이스케이프해야 한다(예: \"b\"\"bb\"). 감싸지 않은 필드에는 큰따옴표가 나올 수 없다.",
+   "must_have": [
+    "줄바꿈·큰따옴표·쉼표가 든 필드는 큰따옴표로 감쌈",
+    "필드 안의 큰따옴표는 큰따옴표를 하나 더 붙여 이스케이프함",
+    "필드는 쉼표로, 레코드는 줄바꿈(CRLF)으로 구분"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+     "quote": "Each record is located on a separate line, delimited by a line break (CRLF)."
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+     "quote": "Within the header and each record, there may be one or more fields, separated by commas."
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+     "quote": "If fields are not enclosed with double quotes, then double quotes may not appear inside the fields."
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+     "quote": "Fields containing line breaks (CRLF), double quotes, and commas should be enclosed in double-quotes."
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+     "quote": "If double-quotes are used to enclose fields, then a double-quote appearing inside a field must be escaped by preceding it with another double quote."
+    }
+   ]
+  },
+  {
+   "id": "b2-q10",
+   "kind": "single",
+   "question": "유닉스 시간(에포크 이후 초)에서 '에포크'는 언제이며, '에포크 이후 초'에 윤초는 들어가는가?",
+   "answer": "에포크는 시간이 시작하는 지점으로, 모든 플랫폼에서 1970년 1월 1일 00:00:00(UTC)이다. '에포크 이후 초'는 에포크부터 지난 초의 총합이며 보통 윤초를 빼고 센다. POSIX 호환 플랫폼에서는 윤초가 이 합계에서 빠진다.",
+   "must_have": [
+    "에포크는 1970-01-01 00:00:00 UTC",
+    "에포크부터 지난 초의 총합",
+    "윤초는 (POSIX 플랫폼에서) 빼고 셈"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/library/time.html",
+     "quote": "The epoch is the point where the time starts, the return value of time.gmtime(0). It is January 1, 1970, 00:00:00 (UTC) on all platforms."
+    },
+    {
+     "url": "https://docs.python.org/3/library/time.html",
+     "quote": "The term seconds since the epoch refers to the total number of elapsed seconds since the epoch, typically excluding leap seconds. Leap seconds are excluded from this total on all POSIX-compliant platforms."
+    }
+   ]
+  }
+ ]
+}

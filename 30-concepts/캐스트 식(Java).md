@@ -8,7 +8,7 @@ alt_labels: ["cast expression"]
 en_label: "cast expression"
 definition: "실행 시점에 한 수 자료형의 값을 다른 수 자료형의 비슷한 값으로 바꾸거나, 컴파일 시점에 식의 자료형이 boolean임을 확인하거나, 실행 시점에 참조 값이 지정한 참조 자료형(또는 그 목록)과 맞는 클래스의 객체나 기본 자료형 값을 담은 객체를 가리키는지 검사하는 Java의 식이다."
 scope_note: "괄호와 그 안의 자료형을 캐스트 연산자라 한다(§15.16). 캐스트 문맥에서는 축소 기본 변환(narrowing primitive conversion)도 쓸 수 있다(§5.5)."
-related: ["[[참조 값(Java)]]"]
+related: ["[[참조 값(Java)]]", "[[형 변환(Java)]]"]
 derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 ---
 # 캐스트 식(Java)
@@ -24,6 +24,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 
 ## 관계
 - 관련: [[참조 값(Java)]]. 자료: §15.16이 캐스트 식이 참조 값이 가리키는 객체의 클래스를 실행 시점에 검사한다고 정한다.
+- 관련: [[형 변환(Java)]]. 자료: JLS §5.5가 캐스팅 문맥을 캐스트 식의 피연산자를 캐스트 연산자가 지정한 자료형으로 변환하게 하는 문맥으로 정한다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `explicit-type-conversion`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
