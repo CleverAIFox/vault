@@ -32,4 +32,4 @@ checked: 2026-12-28
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
-- [[워크플로(GitHub Actions)]], [[워크플로 트리거]], [[수동 실행 트리거]], [[잡(GitHub Actions)]], [[스텝(GitHub Actions)]], [[액션(GitHub Actions)]], [[러너(GitHub Actions)]]
+- [[워크플로(GitHub Actions)]], [[이벤트(GitHub Actions)]], [[수동 실행 트리거]], [[잡(GitHub Actions)]], [[스텝(GitHub Actions)]], [[액션(GitHub Actions)]], [[러너(GitHub Actions)]]

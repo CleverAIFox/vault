@@ -18,7 +18,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 - 자신을 둘러싼 문 밖으로 제어를 넘기는 Java 문이다. [[Java 언어 명세 SE 21(Oracle)]]의 「14.15. The break Statement」 항목을 우리말로 옮겼다(https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.15).
 
 ## 헷갈리는 것·비교
-- [[continue 문(Java)]]은 반복문을 빠져나가지 않고 다음 반복을 시작한다.
+- [[반복문(Java)]]은 반복문을 빠져나가지 않고 다음 반복을 시작한다.
 
 ## 관계
 - 관련: [[switch 문(Java)]]. 자료: §14.15가 레이블 없는 break 문의 대상에 switch 문을 넣는다.
