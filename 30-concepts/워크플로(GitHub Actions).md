@@ -7,7 +7,7 @@ tags: []
 alt_labels: ["GitHub Actions 워크플로", "workflow"]
 en_label: workflow
 definition: 잡을 하나 이상 실행하는, 설정할 수 있는 자동 과정.
-related: ["[[잡(GitHub Actions)]]", "[[워크플로 트리거]]", "[[러너(GitHub Actions)]]"]
+related: ["[[워크플로 트리거]]", "[[CI·CD]]"]
 derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 ---
 # 워크플로(GitHub Actions)
@@ -17,10 +17,10 @@ derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 ## 정의
 - 잡을 하나 이상 실행하는, 설정할 수 있는 자동 과정. [[GitHub Actions 이해하기(GitHub)]]의 「Workflows」 항목을 우리말로 옮겼다.
 
-## 관련
-- [[잡(GitHub Actions)]]
-- [[워크플로 트리거]]
-- [[러너(GitHub Actions)]]
+## 관계
+- 하위(부분): [[잡(GitHub Actions)]]. 자료: 워크플로를 잡을 하나 이상 실행하는 과정으로, 잡을 워크플로 안의 스텝 묶음으로 정의한다
+- 관련: [[CI·CD]]. 정의 견줌: 워크플로는 설정할 수 있는 자동 과정이고, CI·CD의 자동 빌드·시험을 돌리는 데 쓴다. GitHub 문서의 CI/CD 표현은 이번에 확인하지 않아 정의 견줌으로 둔다
+- 관련: [[워크플로 트리거]]. 자료: 트리거(event)를 워크플로 실행을 일으키는 활동으로 정의한다
 
 ## 키워드 출처
 - vault#36 교안 키워드 `workflow`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

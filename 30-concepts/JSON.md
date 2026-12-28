@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["JavaScript Object Notation"]
 en_label: JavaScript Object Notation
 definition: 가볍고 텍스트 기반이며 언어에 매이지 않는 데이터 교환 형식. 값은 객체, 배열, 수, 문자열, 또는 false, null, true 가운데 하나다.
+related: ["[[YAML]]"]
 derives_from: ["[[JSON 데이터 교환 형식(RFC 8259)]]"]
 ---
 # JSON
@@ -15,6 +16,9 @@ derives_from: ["[[JSON 데이터 교환 형식(RFC 8259)]]"]
 
 ## 정의
 - 가볍고 텍스트 기반이며 언어에 매이지 않는 데이터 교환 형식. 값은 객체, 배열, 수, 문자열, 또는 false, null, true 가운데 하나다. [[JSON 데이터 교환 형식(RFC 8259)]]의 「Abstract, 3 Values」 항목을 우리말로 옮겼다.
+
+## 관계
+- 관련: [[YAML]]. 정의 견줌: 둘 다 사람이 읽을 수 있는 데이터 직렬화·교환 형식이다
 
 ## 키워드 출처
 - vault#36 교안 키워드 `json`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

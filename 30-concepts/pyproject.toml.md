@@ -6,7 +6,7 @@ subject: ["ccs/software-and-its-engineering"]
 tags: []
 en_label: pyproject.toml
 definition: 도구에 매이지 않는 프로젝트 명세 파일. PEP 518에서 정의했다.
-related: ["[[빌드 백엔드]]", "[[배포 패키지]]"]
+related: ["[[빌드 백엔드]]"]
 derives_from: ["[[Python 패키징 용어집(PyPA)]]"]
 ---
 # pyproject.toml
@@ -16,9 +16,8 @@ derives_from: ["[[Python 패키징 용어집(PyPA)]]"]
 ## 정의
 - 도구에 매이지 않는 프로젝트 명세 파일. PEP 518에서 정의했다. [[Python 패키징 용어집(PyPA)]]의 「pyproject.toml」 항목을 우리말로 옮겼다.
 
-## 관련
-- [[빌드 백엔드]]
-- [[배포 패키지]]
+## 관계
+- 관련: [[빌드 백엔드]]. 정의 견줌: 프로젝트 명세 파일에 빌드 백엔드를 적는다. PyPA 용어집의 정의 문장은 이 관계를 직접 말하지 않는다
 
 ## 키워드 출처
 - vault#36 교안 키워드 `pyproject-toml`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

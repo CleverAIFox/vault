@@ -8,6 +8,7 @@ alt_labels: [PostgreSQL major version upgrade, 주 버전 업그레이드]
 en_label: PostgreSQL major version upgrade
 definition: 내부 저장 형식이 바뀔 수 있는 PostgreSQL 주 버전 사이에서 데이터를 새 버전 서버로 옮기는 일. 내보내고 다시 넣기, pg_upgrade, 논리 복제의 세 방법이 있다.
 scope_note: 부 버전 올리기(실행 파일만 바꾸면 되는 것)는 다루지 않는다.
+related: ["[[데이터베이스]]"]
 derives_from: ["[[PostgreSQL 주 버전 올리기(PostgreSQL)]]", "[[RDS PostgreSQL 주 버전 올리기와 블루·그린 배포(AWS)]]"]
 ---
 # PostgreSQL 주 버전 올리기
@@ -44,6 +45,9 @@ derives_from: ["[[PostgreSQL 주 버전 올리기(PostgreSQL)]]", "[[RDS Postgre
 1. 부 버전 올리기는 왜 실행 파일만 바꾸면 되는가?
 2. pg_upgrade의 `--link`로 새 클러스터를 시작한 뒤 되돌리려면 무엇이 필요한가?
 3. 논리 복제로 올릴 때 따로 챙겨야 하는 것 둘을 들어 보라.
+
+## 관계
+- 관련: [[데이터베이스]]. 정의 견줌: 주 버전 올리기는 데이터베이스의 데이터를 새 버전 서버로 옮기는 일이다
 
 ## 관련
 - [[PostgreSQL 주 버전 올리기(PostgreSQL)]]

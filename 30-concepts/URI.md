@@ -7,7 +7,7 @@ tags: []
 alt_labels: ["통합 자원 식별자"]
 en_label: Uniform Resource Identifier
 definition: 추상적이거나 물리적인 자원을 식별하는 짧은 문자열.
-related: ["[[URL]]", "[[HTTP]]"]
+related: ["[[HTTP]]"]
 derives_from: ["[[URI 일반 문법(RFC 3986)]]"]
 ---
 # URI
@@ -20,9 +20,9 @@ derives_from: ["[[URI 일반 문법(RFC 3986)]]"]
 ## 헷갈리는 것·비교
 - RFC 3986은 앞으로의 명세가 URL·URN보다 일반 용어 URI를 쓰라고 권한다.
 
-## 관련
-- [[URL]]
-- [[HTTP]]
+## 관계
+- 하위(종류): [[URL]]. 자료: URL을 「URI의 부분집합」으로 정의한다
+- 관련: [[HTTP]]. 정의 견줌: HTTP 요청은 대상 자원을 URI로 가리킨다
 
 ## 키워드 출처
 - vault#36 교안 키워드 `uri`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
