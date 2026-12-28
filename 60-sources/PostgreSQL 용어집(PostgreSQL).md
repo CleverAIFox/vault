@@ -34,7 +34,17 @@ checked: 2026-12-28
 10. Join: 여러 관계의 데이터를 합치려고 질의에서 쓰는 연산이자 SQL 키워드.
 11. Primary key: 테이블(또는 다른 관계)에 정의한 고유 제약의 특별한 경우로, 기본 키의 모든 속성이 널이 아님을 보장한다. 테이블마다 하나만 있다.
 12. Foreign key: 테이블의 하나 이상의 열에 정의한 제약으로, 그 열의 값이 다른(드물게 같은) 테이블의 행 0개나 1개를 가리키도록 요구한다.
+13. Select(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-SELECT): 데이터베이스에 데이터를 요청하는 SQL 명령이다. 보통 데이터베이스를 바꾸지 않지만, 질의 안에서 부른 함수의 부수 효과로 데이터가 바뀔 수는 있다.
+14. Window function (routine)(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-WINDOW-FUNCTION): 질의에서 쓰는 함수의 한 종류로, 질의 결과 집합의 파티션에 적용되며 결과가 같은 파티션이나 프레임에 있는 행들의 값에 따라 정해진다.
+15. Trigger(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-TRIGGER): 관계에 특정 연산(INSERT, UPDATE, DELETE, TRUNCATE)이 적용될 때마다 실행되도록 정의할 수 있는 함수다. 트리거는 자기를 부른 문장과 같은 트랜잭션 안에서 실행되며, 함수가 실패하면 부른 문장도 실패한다.
+16. Index (relation)(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-INDEX): 테이블이나 구체화된 뷰에서 이끌어 낸 데이터를 담는 관계로, 내부 구조가 원래 데이터를 빠르게 찾고 접근하도록 돕는다.
+17. Null(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-NULL): 관계형 데이터베이스 이론의 중심 원리인 비존재의 개념으로, 확정된 값이 없음을 나타낸다.
+18. Role(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-ROLE): 인스턴스에 대한 접근 권한의 모음이다. 롤 자체도 다른 롤에 부여할 수 있는 권한이다.
+19. Constraint(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-CONSTRAINT): 테이블 안에, 또는 도메인의 속성에 허용되는 데이터 값에 대한 제한이다.
+20. Session(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-SESSION): 클라이언트와 백엔드가 연결을 통해 통신하며 상호작용할 수 있게 하는 상태다.
+21. Instance (Database server: See Instance)(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-INSTANCE): 공통 공유 메모리 영역으로 통신하는 백엔드 프로세스와 보조 프로세스의 묶음이다. postmaster 프로세스 하나가 인스턴스를 관리하고, 인스턴스 하나는 데이터베이스 클러스터 하나와 그 안의 모든 데이터베이스를 관리한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[트랜잭션]], [[ACID 성질]], [[잠금(데이터베이스)]], [[행(데이터베이스)]], [[열(데이터베이스)]], [[뷰(데이터베이스)]], [[테이블]], [[스키마(데이터베이스)]], [[데이터베이스]], [[조인]], [[기본 키]], [[외래 키]]
+- vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[SELECT 문]], [[윈도 함수]], [[트리거(데이터베이스)]], [[인덱스(데이터베이스)]], [[널(SQL)]], [[롤(데이터베이스)]], [[제약 조건(데이터베이스)]], [[세션(데이터베이스)]], [[인스턴스(PostgreSQL)]]

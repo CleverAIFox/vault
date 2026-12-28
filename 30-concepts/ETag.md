@@ -8,7 +8,7 @@ alt_labels: ["엔터티 태그", "entity tag"]
 en_label: entity tag
 definition: 응답의 ETag 헤더 필드가 주는, 선택된 표현의 현재 엔터티 태그. 엔터티 태그는 시간에 따른 상태 변화나 내용 협상으로 생긴 같은 자원의 여러 표현을 구별하는 불투명한 검증자다.
 broader_partitive: ["[[HTTP]]"]
-related: ["[[HTTP 상태 코드]]"]
+related: ["[[HTTP 상태 코드]]", "[[HTTP 캐싱]]"]
 derives_from: ["[[HTTP 의미론(RFC 9110)]]"]
 ---
 # ETag
@@ -25,6 +25,7 @@ derives_from: ["[[HTTP 의미론(RFC 9110)]]"]
 ## 관계
 - 상위(부분): [[HTTP]]. 정의 견줌: ETag는 HTTP 응답의 헤더 필드로만 있다
 - 관련: [[HTTP 상태 코드]]. 정의 견줌: 조건부 요청에서 ETag가 맞으면 서버가 304 같은 상태 코드로 답한다. RFC 9110 노트의 다른 절에서 견줬다
+- 관련: [[HTTP 캐싱]]. 정의 견줌: 캐시된 응답이 신선하지 않으면 원 서버에 검증(validation)하며, ETag는 그 검증에 쓰는 엔티티 태그다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `etag`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

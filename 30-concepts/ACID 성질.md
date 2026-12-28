@@ -7,7 +7,7 @@ tags: []
 alt_labels: ["ACID"]
 en_label: ACID
 definition: 원자성, 일관성, 격리성, 지속성. 동시 실행이나 오류, 정전이 있어도 데이터베이스 트랜잭션이 올바르게 하려는 성질들이다.
-related: ["[[트랜잭션]]"]
+related: ["[[트랜잭션]]", "[[인스턴스(PostgreSQL)]]"]
 derives_from: ["[[PostgreSQL 용어집(PostgreSQL)]]"]
 ---
 # ACID 성질
@@ -21,6 +21,7 @@ derives_from: ["[[PostgreSQL 용어집(PostgreSQL)]]"]
 - 용어집은 원자성(모두 되거나 모두 안 됨), 일관성(데이터가 늘 무결성 제약을 지킴), 격리성(커밋 전에는 다른 트랜잭션에 효과가 보이지 않음), 지속성(커밋한 변경은 장애 뒤에도 남음)을 따로 정의한다.
 
 ## 관계
+- 관련: [[인스턴스(PostgreSQL)]]. 자료: 용어집 Instance 항목 둘째 문단이 인스턴스가 ACID 성질을 보장한다고 적는다.
 - 관련: [[트랜잭션]]. 자료: ACID를 트랜잭션이 올바르게 하려는 성질들로 정의한다
 
 ## 키워드 출처

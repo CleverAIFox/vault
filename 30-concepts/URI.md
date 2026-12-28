@@ -22,6 +22,7 @@ derives_from: ["[[URI 일반 문법(RFC 3986)]]"]
 
 ## 관계
 - 하위(종류): [[URL]]. 자료: URL을 「URI의 부분집합」으로 정의한다
+- 하위(부분): [[조각 식별자]]. 자료: 정의가 'The fragment identifier component of a URI'라고 URI의 구성 요소로 적는다.
 - 관련: [[HTTP]]. 정의 견줌: HTTP 요청은 대상 자원을 URI로 가리킨다
 
 ## 키워드 출처

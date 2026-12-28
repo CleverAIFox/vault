@@ -1,0 +1,28 @@
+---
+type: concept
+created: 2026-12-28
+area: ["operations"]
+subject: ["ccs/software-and-its-engineering"]
+tags: []
+alt_labels: ["AWS Command Line Interface", "AWS 명령줄 인터페이스"]
+en_label: "AWS Command Line Interface"
+definition: "명령줄 셸의 명령으로 AWS 서비스와 상호작용하게 하는 오픈 소스 도구이다."
+scope_note: "브라우저 기반 AWS Management Console과 같은 기능을 터미널에서 실행하게 한다."
+related: ["[[액세스 키(AWS)]]"]
+derives_from: ["[[AWS CLI 사용 설명서(AWS)]]"]
+---
+# AWS CLI
+
+> 한 줄 요약: 터미널에서 명령으로 AWS를 다루는 공식 도구.
+
+## 정의
+- 명령줄 셸의 명령으로 AWS 서비스와 상호작용하게 하는 오픈 소스 도구이다. [[AWS CLI 사용 설명서(AWS)]]의 「What is the AWS Command Line Interface?」 항목을 우리말로 옮겼다(https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html).
+
+## 헷갈리는 것·비교
+- 브라우저 기반 AWS Management Console과 같은 기능을 터미널에서 실행하게 한다.
+
+## 관계
+- 관련: [[액세스 키(AWS)]]. 자료: 같은 문서가 액세스 키로 AWS CLI 요청에 서명한다고 쓴다.
+
+## 키워드 출처
+- vault#36 교안 키워드 `aws-cli`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
