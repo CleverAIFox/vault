@@ -8,11 +8,7 @@ alt_labels: [데브옵스]
 en_label: DevOps
 definition: 새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는, 조직 안의 협업적·다분야 노력.
 scope_note: 특정 도구나 직무 이름이 아니다. ML 시스템에 넓힌 것은 MLOps다.
-broader_generic: []
-broader_partitive: []
-broader_instantial: []
-related: ["[[MLOps]]"]
-prerequisites: []
+related: ["[[CI·CD]]"]
 derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 ---
 # DevOps
@@ -31,6 +27,10 @@ derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 이 분류는 이 노트의 것이고, 각 저장소의 ADR이 쓴 이름이 아니다.
 - maat: 소비자 오류 처리와 DLQ(maat ADR-0006), `just secret`으로 값을 주입하는 로컬 Compose 운영(maat ADR-0013, maat PROJECT.md)이 운영 쪽이다.
 - Ptah: 포맷 뒤 한 명령 복구(`just up`, Ptah ADR-0005)가 운영 쪽이다.
+
+## 관계
+- 이것을 먼저 알아야 하는 것: [[MLOps]]. 자료: MLOps를 소프트웨어 공학(특히 DevOps)을 함께 쓰는 실무로 정의한다(기존 관계)
+- 관련: [[CI·CD]]. 자료: Leite는 지속적 통합을 DevOps의 전달 개념 가운데 하나로 든다. 지속적 통합은 DevOps 밖(XP, Fowler)에도 있어 부분 관계로 두지 않는다(vault#214 관계 표본 검사에서 고침)
 
 ## 관련
 - [[CI·CD]], [[MLOps]], [[LLMOps]], [[06 운영]]

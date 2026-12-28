@@ -8,11 +8,8 @@ alt_labels: [머신러닝 운영]
 en_label: MLOps
 definition: ML 제품을 운영에 올리려고 ML, 소프트웨어 공학(특히 DevOps), 데이터 공학을 함께 쓰는 공학 실무. 데이터·모델·코드의 버전 관리, CI/CD 자동화, 지속적 학습·평가·감시를 원칙으로 둔다.
 scope_note: LLM만의 운영은 LLMOps로 따로 부른다.
-broader_generic: []
-broader_partitive: []
-broader_instantial: []
-related: ["[[DevOps]]", "[[CI·CD]]"]
 prerequisites: ["[[DevOps]]"]
+related: ["[[CI·CD]]"]
 derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
 ---
 # MLOps
@@ -29,6 +26,11 @@ derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
 
 ## 헷갈리는 것·비교
 - MLOps와 DevOps: Kreuzberger 외는 MLOps를 DevOps의 종류라 하지 않고, DevOps를 포함한 소프트웨어 공학을 ML·데이터 공학과 함께 쓰는 실무라 한다. 그래서 이 노트는 DevOps를 상위 개념이 아니라 관련 개념으로 둔다.
+
+## 관계
+- 먼저 알 것: [[DevOps]]. 자료: MLOps를 소프트웨어 공학(특히 DevOps)을 함께 쓰는 실무로 정의한다(기존 관계)
+- 하위(종류): [[LLMOps]]. 자료: LLMOps를 「MLOps의 한 종류」로 정의한다(기존 관계)
+- 관련: [[CI·CD]]. 자료: MLOps 정의가 CI/CD 자동화를 원칙으로 둔다(기존 관계)
 
 ## 관련
 - [[DevOps]], [[LLMOps]], [[CI·CD]]

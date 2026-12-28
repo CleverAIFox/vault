@@ -1,0 +1,647 @@
+{
+ "설명": "vault 시험 질문(competency questions) 30개(vault#214). 정답은 노트가 아니라 바깥 자료로 정했다. 질문과 정답은 노트를 쓰지 않은 에이전트가 만들었고, 사람이 확정한 것이 아니다. 점수는 별도 에이전트가 노트 사본만 보고 푼 답을 또 다른 에이전트가 1/0.5/0으로 채점한 것이다.",
+ "질문": [
+  {
+   "id": "cq01",
+   "묶음": "연습",
+   "종류": "single",
+   "질문": "인증 스타터 v1에 넣기로 한 감사 로그는 무엇을 남기는 기록인가?",
+   "필요한_개념": [
+    "감사 로그"
+   ],
+   "출처": "aind docs/adr/0012-인증-스타터.md",
+   "정답": "감사 로그는 시스템에서 일어난 활동을 시간 순서대로 남긴 기록으로, 일정 기간의 시스템 접근과 수행된 작업 기록을 포함한다.",
+   "정답_근거": [
+    {
+     "url": "https://csrc.nist.gov/glossary/term/audit_log",
+     "quote": "A chronological record of system activities, including records of system accesses and operations performed in a given period."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq02",
+   "묶음": "최종",
+   "종류": "single",
+   "질문": "maat가 일시 오류 재시도에 쓰는 지수 백오프는 재시도 간격을 어떻게 정하는 방식이고, 지터는 왜 더하는가?",
+   "필요한_개념": [
+    "지수 백오프"
+   ],
+   "출처": "maat docs/adr/0006-판단-보류와-재시도.md",
+   "정답": "지수 백오프는 재시도 사이의 대기 시간을 지수적으로 늘리되 최대 대기 시간에서 멈추는 방식이다. 지터는 대기 시간에 무작위 요소를 더해 여러 클라이언트의 재시도가 한꺼번에 몰려 서비스를 압도하지 않게 한다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.cloud.google.com/storage/docs/retry-strategy",
+     "quote": "retries requests using exponentially increasing waiting times between requests, up to a maximum backoff time; jitter adds a random element to prevent retries from overwhelming the service."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq03",
+   "묶음": "연습",
+   "종류": "single",
+   "질문": "RabbitMQ에서 메시지가 DLQ(데드 레터 큐)로 옮겨지는 경우는 어떤 것들인가?",
+   "필요한_개념": [
+    "DLQ"
+   ],
+   "출처": "maat#70 (소비자 오류 처리: 깨진 작업은 바로 DLQ)",
+   "정답": "메시지가 requeue=false로 거부(basic.reject/basic.nack)될 때, 메시지 TTL이 지났을 때, 큐 길이 제한을 넘어 버려질 때, 쿼럼 큐에서 delivery-limit보다 많이 반환될 때 데드 레터 익스체인지로 다시 발행된다.",
+   "정답_근거": [
+    {
+     "url": "https://www.rabbitmq.com/docs/dlx",
+     "quote": "Messages are republished to an exchange when: rejected with basic.reject/basic.nack requeue=false; expires due to per-message TTL; dropped because queue exceeded a length limit; returned more times to a quorum queue than the delivery-limit."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq04",
+   "묶음": "연습",
+   "종류": "single",
+   "질문": "PostgreSQL을 주 버전(예: 16에서 17)으로 올릴 때 바이너리만 바꿔서는 안 되는 이유와 쓸 수 있는 방법은?",
+   "필요한_개념": [
+    "PostgreSQL 주 버전 올리기"
+   ],
+   "출처": "maat docs/adr/0013-기술-스택.md; ptah#5 (PostgreSQL compose, 백업과 되살리기)",
+   "정답": "부 버전은 내부 저장 형식을 바꾸지 않아 실행 파일만 바꾸면 되지만, 주 버전은 내부 데이터 저장 형식이 바뀔 수 있다. 그래서 pg_dumpall 같은 논리 백업 후 복원, pg_upgrade, 또는 논리 복제로 옮긴다.",
+   "정답_근거": [
+    {
+     "url": "https://www.postgresql.org/docs/current/upgrading.html",
+     "quote": "Minor releases never change the internal storage format ... For major releases of PostgreSQL, the internal data storage format is subject to change ... you must use a logical backup tool like pg_dumpall; pg_upgrade allows an installation to be migrated in-place; logical replication methods can also be used."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq05",
+   "묶음": "연습",
+   "종류": "single",
+   "질문": "just sync가 main을 최신으로 맞춘 뒤 Git의 HEAD는 무엇을 가리키는가? HEAD가 분리(detached)됐다는 것은 무슨 뜻인가?",
+   "필요한_개념": [
+    "HEAD"
+   ],
+   "출처": "aind docs/adr/0006-공통-버튼-다섯.md",
+   "정답": "HEAD는 현재 브랜치를 가리키는 참조이고 작업 트리는 보통 HEAD가 가리키는 트리에서 나온다. 분리된 HEAD는 브랜치가 아니라 임의의 커밋을 직접 가리키는 상태다.",
+   "정답_근거": [
+    {
+     "url": "https://git-scm.com/docs/gitglossary",
+     "quote": "HEAD: The current branch ... HEAD is a reference to one of the heads in your repository, except when using a detached HEAD, in which case it directly references an arbitrary commit."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq06",
+   "묶음": "최종",
+   "종류": "single",
+   "질문": "대한민국에서 법률과 대통령령은 시행일을 따로 정하지 않으면 언제부터 효력이 생기는가?",
+   "필요한_개념": [
+    "공포·시행·적용과 부칙"
+   ],
+   "출처": "maat docs/adr/0007-시점과-조문-단위.md (공포일·시행일·적용일을 따로 저장)",
+   "정답": "법률은 특별한 규정이 없으면 공포한 날부터 20일이 지나면 효력이 생기고(헌법 제53조 제7항), 대통령령·총리령·부령도 특별한 규정이 없으면 공포한 날부터 20일이 지나 효력이 생긴다(법령 등 공포에 관한 법률 제13조).",
+   "정답_근거": [
+    {
+     "url": "https://www.law.go.kr/법령/대한민국헌법/제53조",
+     "quote": "⑦법률은 특별한 규정이 없는 한 공포한 날로부터 20일을 경과함으로써 효력을 발생한다."
+    },
+    {
+     "url": "https://www.law.go.kr/법령/법령%20등%20공포에%20관한%20법률/제13조",
+     "quote": "대통령령, 총리령 및 부령은 특별한 규정이 없으면 공포한 날부터 20일이 경과함으로써 효력을 발생한다."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq07",
+   "묶음": "최종",
+   "종류": "single",
+   "질문": "Hermes가 ~/dev에 쓰지 못하게 막아 둔 것처럼, 믿을 수 없는 프로그램을 권한이 제한된 환경에서 돌리는 것을 무엇이라 하는가?",
+   "필요한_개념": [
+    "샌드박스"
+   ],
+   "출처": "dotfiles docs/adr/0004-hermes-자료-탐색-범위-한정.md",
+   "정답": "샌드박스다. 잠재적으로 악성인 소프트웨어가 허가된 것 외의 시스템 자원에 접근하지 못하게 막는, 제한되고 통제된 실행 환경이다.",
+   "정답_근거": [
+    {
+     "url": "https://csrc.nist.gov/glossary/term/sandbox",
+     "quote": "A restricted, controlled execution environment that prevents potentially malicious software ... from accessing any system resources except those for which the software is authorized."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq08",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "Renovate를 개인 액세스 토큰 대신 GitHub App 설치 토큰으로 돌리기로 했다. GitHub 공식 문서는 개인 액세스 토큰을 어떤 용도로 보고, 이 선택은 어떤 보안 원칙과 이어지는가?",
+   "필요한_개념": [
+    "개인 액세스 토큰",
+    "최소 권한 원칙"
+   ],
+   "출처": "aind docs/adr/0007-Renovate-자체-실행.md",
+   "정답": "개인 액세스 토큰은 자기 자신을 대신해 GitHub 자원에 접근하는 용도이고, 조직을 대신하거나 오래 사는 통합에는 GitHub App을 쓰라고 권한다. 토큰에는 필요한 최소 권한만 주라는 권고는 최소 권한 원칙(맡은 일에 필요한 최소한으로 접근 권한을 제한)과 같다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+     "quote": "Personal access tokens are intended to access GitHub resources on behalf of yourself. To access resources on behalf of an organization, or for long-lived integrations, you should use a GitHub App. You should choose the minimal permissions necessary for your needs."
+    },
+    {
+     "url": "https://csrc.nist.gov/glossary/term/least_privilege",
+     "quote": "A security principle that a system should restrict the access privileges of users ... to the minimum necessary to accomplish assigned tasks."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq09",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "renovate.yml을 just renovate로 손으로도 돌리려면 워크플로에 어떤 이벤트를 걸어야 하고, 그 이벤트는 릴리스 공개나 매일 일정 실행과 어떤 관계인가?",
+   "필요한_개념": [
+    "수동 실행 트리거",
+    "워크플로 트리거",
+    "워크플로(GitHub Actions)"
+   ],
+   "출처": "aind docs/adr/0007-Renovate-자체-실행.md",
+   "정답": "workflow_dispatch 이벤트를 설정해야 손으로 실행할 수 있다. 워크플로 트리거는 워크플로를 실행시키는 이벤트이고, workflow_dispatch(수동), release(릴리스 활동), schedule(정해진 시각)은 모두 그 트리거의 종류다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows",
+     "quote": "Workflow triggers are events that cause a workflow to run. To enable a workflow to be triggered manually, you need to configure the workflow_dispatch event. The schedule event allows you to trigger a workflow at a scheduled time. release: Runs your workflow when release activity in your repository occurs."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq10",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "PR 필수 검사를 GitHub Actions로 돌릴 때 워크플로, 잡, 스텝, 액션, 러너는 서로 어떻게 포함되고 어디서 실행되는가?",
+   "필요한_개념": [
+    "워크플로(GitHub Actions)",
+    "잡(GitHub Actions)",
+    "스텝(GitHub Actions)",
+    "액션(GitHub Actions)",
+    "러너(GitHub Actions)"
+   ],
+   "출처": "aind docs/adr/0011-검사의-때와-자리.md",
+   "정답": "워크플로는 하나 이상의 잡을 돌리는 자동화 과정이고, 잡은 같은 러너에서 실행되는 스텝들의 묶음이다. 스텝은 셸 스크립트이거나 액션(재사용할 수 있는 미리 정의된 코드)이며 순서대로 실행된다. 러너는 워크플로를 실행하는 서버이고 잡마다 자기 러너(가상 머신 또는 컨테이너)를 받으며, 잡은 기본적으로 병렬로 돈다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+     "quote": "A workflow is a configurable automated process that will run one or more jobs. A job is a set of steps in a workflow that is executed on the same runner. Each step is either a shell script that will be executed, or an action that will be run. A runner is a server that runs your workflows when they're triggered. By default, jobs have no dependencies and run in parallel."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq11",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "설치 스크립트를 Git 태그 대신 커밋 해시로 고정하면 왜 받은 코드가 바뀌지 않았다고 더 확신할 수 있는가?",
+   "필요한_개념": [
+    "커밋 해시",
+    "커밋(Git)",
+    "무결성"
+   ],
+   "출처": "dotfiles docs/adr/0002-hermes-판-고정.md",
+   "정답": "Git은 모든 것을 내용으로 계산한 SHA-1 체크섬으로 저장하고 그 값으로 가리키므로, 내용이 바뀌면 해시도 바뀌어 Git이 알아챈다. 반면 경량 태그는 특정 커밋을 가리키는 포인터일 뿐이라 가리키는 대상이 커밋의 내용 자체를 보증하지 않는다.",
+   "정답_근거": [
+    {
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+     "quote": "Everything in Git is checksummed before it is stored and is then referred to by that checksum. This means it's impossible to change the contents of any file or directory without Git knowing about it. ... SHA-1 hash ... calculated based on the contents"
+    },
+    {
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Tagging",
+     "quote": "A lightweight tag is very much like a branch that doesn't change — it's just a pointer to a specific commit."
+    }
+   ],
+   "점수_전": 0,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq12",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "Docker Compose에 적는 컨테이너 이미지를 태그(예: postgres:17)로만 지정하면 어떤 위험이 있고, 늘 같은 이미지를 쓰려면 무엇으로 고정하는가?",
+   "필요한_개념": [
+    "이미지 태그",
+    "컨테이너 이미지"
+   ],
+   "출처": "maat docs/adr/0013-기술-스택.md",
+   "정답": "이미지 태그는 바뀔 수 있어 게시자가 같은 태그가 새 이미지를 가리키게 갱신할 수 있다. 다이제스트로 고정하면 언제나 같은 이미지 판을 쓴다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.docker.com/build/building/best-practices/",
+     "quote": "Image tags are mutable, meaning a publisher can update a tag to point to a new image. By pinning your images to a digest, you're guaranteed to always use the same image version."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 0
+  },
+  {
+   "id": "cq13",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "도커파일에서 멀티 스테이지 빌드를 쓰면 어떻게 최종 컨테이너 이미지가 작아지는가?",
+   "필요한_개념": [
+    "멀티 스테이지 빌드",
+    "도커파일",
+    "컨테이너 이미지"
+   ],
+   "출처": "maat docs/adr/0013-기술-스택.md",
+   "정답": "도커파일에 FROM을 여러 번 써서 각 FROM이 새 빌드 단계를 시작하게 하고, 앞 단계에서 필요한 산출물만 골라 다음 단계로 복사한다. 빌드 도구와 중간 파일은 최종 이미지에 남지 않아 크기가 줄어든다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.docker.com/build/building/multi-stage/",
+     "quote": "With multi-stage builds, you use multiple FROM statements in your Dockerfile. Each FROM instruction ... begins a new stage of the build. You can selectively copy artifacts from one stage to another, leaving behind everything you don't want in the final image."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq14",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "곡 정보를 고치다 프로세스가 죽어도 반쯤 바뀐 값이 남지 않게 하는 트랜잭션의 성질은 ACID 가운데 무엇이고, 커밋한 뒤 장애가 나도 바뀐 값이 남는 성질은 무엇인가?",
+   "필요한_개념": [
+    "ACID 성질",
+    "트랜잭션"
+   ],
+   "출처": "ptah docs/adr/0009-DB는-맥-안의-SQLite-파일-하나.md",
+   "정답": "원자성(Atomicity)으로, 트랜잭션의 작업은 한 단위로 모두 끝나거나 하나도 끝나지 않으며 장애 뒤 복구해도 부분 결과가 보이지 않는다. 커밋 뒤 장애에도 변경이 남는 것은 지속성(Durability)이다.",
+   "정답_근거": [
+    {
+     "url": "https://www.postgresql.org/docs/current/glossary.html",
+     "quote": "Atomicity: The property of a transaction that either all its operations complete as a single unit or none do ... no partial results are visible after recovery. Durability: The assurance that once a transaction has been committed, the changes remain even after a system failure or crash."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq15",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "인증 스타터가 로그인 표와 프로필 표를 나눌 때, 프로필 표가 로그인 표의 계정을 가리키게 하는 제약은 무엇이고 가리킴을 받는 열은 어떤 조건을 갖춰야 하는가?",
+   "필요한_개념": [
+    "외래 키",
+    "기본 키",
+    "테이블"
+   ],
+   "출처": "aind docs/adr/0012-인증-스타터.md",
+   "정답": "외래 키 제약으로, 한 열의 값이 다른 테이블의 어떤 행의 값과 일치해야 하게 해 참조 무결성을 지킨다. 참조되는 열은 기본 키이거나 고유 제약(또는 부분이 아닌 고유 인덱스)이어야 하며, 기본 키는 값이 고유하고 null이 아니어야 한다.",
+   "정답_근거": [
+    {
+     "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "quote": "A foreign key constraint specifies that the values in a column ... must match the values appearing in some row of another table ... referential integrity. A foreign key must reference columns that either are a primary key or form a unique constraint ... primary key ... requires that the values be both unique and not null."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq16",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "비밀값을 키체인에 두는 결정은 정보 보안의 세 목표 가운데 무엇을 지키려는 것이고, 세 목표는 각각 무엇인가?",
+   "필요한_개념": [
+    "정보 보안",
+    "기밀성",
+    "무결성",
+    "가용성"
+   ],
+   "출처": "aind docs/adr/0014-비밀값-목록과-주입.md",
+   "정답": "정보 보안은 정보와 시스템을 무단 접근·사용·공개·방해·수정·파괴로부터 보호해 기밀성, 무결성, 가용성을 제공하는 것이다. 비밀값을 파일에 두지 않는 것은 주로 기밀성(허가된 접근·공개 제한 유지)을 지키며, 무결성은 부적절한 수정·파괴를 막는 것, 가용성은 정보에 제때 믿을 수 있게 접근하는 것이다.",
+   "정답_근거": [
+    {
+     "url": "https://csrc.nist.gov/glossary/term/information_security",
+     "quote": "(A) integrity, which means guarding against improper information modification or destruction ... (B) confidentiality, which means preserving authorized restrictions on access and disclosure ... (C) availability, which means ensuring timely and reliable access to and use of information."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq17",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "maat 로그인에서 카카오·구글로 신원을 확인하는 단계와 허용한 검토자만 판정 결과를 승인하게 하는 단계는 각각 무엇이고 어느 쪽이 먼저인가?",
+   "필요한_개념": [
+    "인증",
+    "인가"
+   ],
+   "출처": "maat docs/adr/0014-로그인.md",
+   "정답": "신원 확인은 인증으로, 사용자·프로세스·기기의 신원을 확인하는 것이며 보통 자원 접근을 허용하기 전의 전제 조건이다. 허용 목록으로 승인 권한을 주는 것은 인가로, 사용자에게 접근 권한을 부여하는 것이다. 인증이 먼저다.",
+   "정답_근거": [
+    {
+     "url": "https://csrc.nist.gov/glossary/term/authentication",
+     "quote": "Verifying the identity of a user, process, or device, often as a prerequisite to allowing access to resources"
+    },
+    {
+     "url": "https://csrc.nist.gov/glossary/term/authorization",
+     "quote": "Access privileges granted to a user, program, or process or the act of granting those privileges."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq18",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "인증 스타터가 나중에 넣기로 한 패스키는 어떤 암호 방식에 기대고, 왜 비밀번호보다 피싱에 강한가?",
+   "필요한_개념": [
+    "패스키",
+    "공개키 암호",
+    "피싱"
+   ],
+   "출처": "aind docs/adr/0012-인증-스타터.md",
+   "정답": "패스키는 비밀번호를 암호 키 쌍으로 바꾸는 기술로, 비대칭(공개키) 암호 기반의 도전-응답 인증을 쓴다. 서버와 공유하는 비밀이 없어 피싱 저항적이다.",
+   "정답_근거": [
+    {
+     "url": "https://fidoalliance.org/passkeys/",
+     "quote": "Passkeys replace passwords with cryptographic key pairs for phishing-resistant sign-in security ... a challenge-response authentication protocol based on asymmetric cryptography ... designed so that there are no shared secrets."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq19",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "공격자가 진짜 사이트와 사용자 사이에서 로그인을 실시간으로 중계하는 중간자 피싱 앞에서, 일회용 코드를 손으로 입력하는 다중 인증은 왜 피싱 저항적이지 않은가? 무엇이 있어야 저항적인가?",
+   "필요한_개념": [
+    "중간자 피싱",
+    "다중 인증",
+    "피싱"
+   ],
+   "출처": "aind docs/adr/0012-인증-스타터.md (문자 인증 안 함, 패스키·인증 앱 미룸)",
+   "정답": "손으로 입력하는 인증기 출력은 인증 중인 그 세션에 묶이지 않아 중계된 사이트에 입력해도 그대로 쓰일 수 있으므로 NIST는 피싱 저항적으로 보지 않는다. 채널 바인딩이나 검증자 이름 바인딩이 있어야 피싱 저항적이다.",
+   "정답_근거": [
+    {
+     "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+     "quote": "Authenticators that involve the manual entry of an authenticator output ... SHALL NOT be considered phishing-resistant ... does not bind the authenticator output to the specific session being authenticated. Two methods of phishing resistance are recognized: channel binding and verifier name binding. (phishing resistance was once called strongly MitM-resistant)"
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq20",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "인증 스타터 v1의 계정·IP 시도 제한은 크리덴셜 스터핑을 막는 데 충분한가? OWASP는 무엇을 가장 좋은 방어로 보는가?",
+   "필요한_개념": [
+    "크리덴셜 스터핑",
+    "다중 인증"
+   ],
+   "출처": "aind docs/adr/0012-인증-스타터.md",
+   "정답": "크리덴셜 스터핑은 다른 사이트 유출에서 얻은 아이디·비밀번호 쌍을 시험하는 공격이다. 프록시 네트워크로 IP당 요청량을 낮게 유지하면 IP 차단과 시도 제한을 우회할 수 있어 IP 차단을 유일한 방어로 쓰면 안 되며, OWASP는 다중 인증을 가장 좋은 방어로 본다.",
+   "정답_근거": [
+    {
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html",
+     "quote": "Testing username/password pairs obtained from the breach of another site. MFA is by far the best defense against the majority of password-related attacks. IP blocking should not be used as the sole or primary defense ... proxy networks can defeat both IP block-lists and rate limiting."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq21",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "원문을 다시 모을 때 바뀌지 않은 문서를 다시 받지 않으려면 HTTP의 ETag를 어떻게 쓰고, 서버는 어떤 상태 코드로 답하는가?",
+   "필요한_개념": [
+    "ETag",
+    "HTTP 상태 코드",
+    "HTTP"
+   ],
+   "출처": "maat#83 (엔진 1: 법령·조례·판례 원문을 모아 그대로 저장하기)",
+   "정답": "ETag는 응답이 주는, 표현을 구분하는 불투명한 검증자(엔티티 태그)다. 받아 둔 ETag를 If-None-Match에 넣어 조건부 GET을 보내면, 바뀌지 않았을 때 서버는 본문 없이 304 Not Modified로 답해 저장된 표현을 쓰게 한다.",
+   "정답_근거": [
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3",
+     "quote": "The ETag field in a response provides the current entity tag for the selected representation ... An entity tag is an opaque validator"
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.5",
+     "quote": "The 304 (Not Modified) status code indicates that a conditional GET or HEAD request has been received and would have resulted in a 200 (OK) response if it were not for the fact that the condition evaluated to false."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq22",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "law-mcp·LLM 호출 감싸개에서 연결 실패 때 지수 백오프로 자동 재시도해도 되는 HTTP 메서드는 어떤 것이고 POST는 왜 조심해야 하는가?",
+   "필요한_개념": [
+    "HTTP 메서드",
+    "지수 백오프",
+    "HTTP"
+   ],
+   "출처": "maat docs/adr/0006-판단-보류와-재시도.md",
+   "정답": "멱등 메서드(PUT, DELETE와 GET·HEAD·OPTIONS·TRACE 같은 안전한 메서드)는 같은 요청을 여러 번 보내도 의도한 효과가 한 번과 같아 통신 실패 때 자동으로 다시 보낼 수 있다. POST는 멱등이 아니므로 요청이 실제로 멱등이라는 것을 알 수단이 없으면 자동 재시도하면 안 된다.",
+   "정답_근거": [
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2",
+     "quote": "Of the request methods defined by this specification, PUT, DELETE, and safe request methods are idempotent. ... the request can be repeated automatically if a communication failure occurs ... A client SHOULD NOT automatically retry a request with a non-idempotent method unless it has some means to know that the request semantics are actually idempotent"
+    },
+    {
+     "url": "https://docs.cloud.google.com/storage/docs/retry-strategy",
+     "quote": "use exponential backoff with jitter to retry requests that meet both the response and idempotency criteria."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq23",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "Python 뼈대의 pyproject.toml에서 [build-system] 표는 무엇을 정하고, 거기 적는 빌드 백엔드의 예는 무엇인가?",
+   "필요한_개념": [
+    "pyproject.toml",
+    "빌드 백엔드",
+    "배포 패키지"
+   ],
+   "출처": "ptah#4 (Python 뼈대와 언어 층)",
+   "정답": "[build-system] 표는 프로젝트가 어떤 빌드 백엔드를 쓰는지와 빌드에 필요한 다른 의존성을 선언하며 늘 있어야 한다. build-backend 키에 hatchling.build, setuptools.build_meta, flit_core.buildapi, pdm.backend, uv_build 같은 값을 적는다.",
+   "정답_근거": [
+    {
+     "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/",
+     "quote": "The [build-system] table allows you to declare which build backend you use and which other dependencies are needed to build your project ... should always be present ... Hatchling: hatchling.build; setuptools: setuptools.build_meta; Flit: flit_core.buildapi; PDM: pdm.backend; uv-build: uv_build"
+    }
+   ],
+   "점수_전": 0,
+   "점수_뒤": 0
+  },
+  {
+   "id": "cq24",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "FastAPI 서버에서 경로마다 붙이는 @app.get(...) 같은 데코레이터는 Python에서 함수와 어떤 관계인가?",
+   "필요한_개념": [
+    "데코레이터",
+    "함수"
+   ],
+   "출처": "ptah#8 (FastAPI 서버)",
+   "정답": "데코레이터는 다른 함수를 돌려주는 함수로, 보통 @wrapper 문법으로 함수를 변환하는 데 쓴다. @ 문법은 함수를 정의한 뒤 데코레이터에 넘겨 다시 이름에 묶는 것과 같은 문법적 설탕이다.",
+   "정답_근거": [
+    {
+     "url": "https://docs.python.org/3/glossary.html#term-decorator",
+     "quote": "A function returning another function, usually applied as a function transformation using the @wrapper syntax ... The decorator syntax is merely syntactic sugar"
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq25",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "가사 교정 결과를 골든셋과 견줄 때, 고친 것 가운데 맞게 고친 비율과 고쳐야 할 것 가운데 실제로 고친 비율은 각각 어떤 지표이며 정확도와 어떻게 다른가?",
+   "필요한_개념": [
+    "정밀도(분류)",
+    "재현율",
+    "정확도(분류)",
+    "골든셋"
+   ],
+   "출처": "ptah#42 (가사 교정의 편집 다수결을 골든셋과 견준 뒤 정하기)",
+   "정답": "앞의 것은 정밀도 tp/(tp+fp)로 음성을 양성으로 잘못 표시하지 않는 능력이고, 뒤의 것은 재현율 tp/(tp+fn)로 양성을 모두 찾는 능력이다. 정확도는 양성·음성을 가리지 않고 전체 예측 중 맞은 예측의 비율이다.",
+   "정답_근거": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+     "quote": "Intuitively, precision is the ability of the classifier not to label as positive a sample that is negative, and recall is the ability of the classifier to find all the positive samples. precision = tp/(tp+fp), recall = tp/(tp+fn). accuracy_score computes ... the fraction ... of correct predictions."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq26",
+   "묶음": "최종",
+   "종류": "multi",
+   "질문": "판례 데이터로 하이퍼파라미터를 고를 때 시험 세트만 쓰면 어떤 문제가 생기고, 검증 세트와 k-겹 교차검증은 이를 어떻게 푸는가?",
+   "필요한_개념": [
+    "하이퍼파라미터",
+    "검증 세트",
+    "k-겹 교차검증",
+    "그리드 서치"
+   ],
+   "출처": "maat docs/adr/0011-학습-계획.md",
+   "정답": "시험 세트 성능이 가장 좋아질 때까지 하이퍼파라미터를 조정하면 시험 세트 정보가 모델로 새어 일반화 성능을 보고하지 못한다. 검증 세트를 따로 떼어 조정하고 시험 세트는 마지막 평가에만 쓰며, k-겹 교차검증은 훈련 세트를 k개로 나눠 k-1개로 학습하고 나머지로 검증하기를 반복해 평균을 내므로 별도 검증 세트가 필요 없다. 그리드 서치는 교차검증으로 최적 하이퍼파라미터를 고르는 방법이다.",
+   "정답_근거": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "quote": "there is still a risk of overfitting on the test set because the parameters can be tweaked ... knowledge about the test set can leak into the model ... yet another part of the dataset can be held out as a so-called validation set ... the validation set is no longer needed when doing CV ... A model is trained using (k-1) of the folds ... validated on the remaining part ... The best parameters can be determined by grid search techniques."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq27",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "2단계에서 쓰려는 LoRA는 전체 파인튜닝과 무엇이 다르고, 학습하는 매개변수 수에 어떤 차이가 나는가?",
+   "필요한_개념": [
+    "LoRA",
+    "파인튜닝",
+    "매개변수"
+   ],
+   "출처": "maat docs/adr/0011-학습-계획.md",
+   "정답": "전체 파인튜닝은 모델의 모든 매개변수를 다시 학습하지만, LoRA는 사전학습 가중치를 얼려 두고 각 Transformer 층에 학습 가능한 저랭크 분해 행렬을 넣어 그것만 학습한다. 논문은 GPT-3 175B에서 학습할 매개변수 수를 1만 배 줄일 수 있다고 보고한다.",
+   "정답_근거": [
+    {
+     "url": "https://arxiv.org/abs/2106.09685",
+     "quote": "full fine-tuning, which retrains all model parameters, becomes less feasible ... LoRA freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer ... can reduce the number of trainable parameters by 10,000 times."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq28",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "just ship이 브랜치에 커밋할 때, 작업 트리에서 고친 파일이 커밋에 들어가기까지 스테이징 영역은 어떤 역할을 하는가?",
+   "필요한_개념": [
+    "작업 트리",
+    "스테이징 영역",
+    "커밋(Git)"
+   ],
+   "출처": "aind docs/adr/0006-공통-버튼-다섯.md",
+   "정답": "작업 트리에서 파일을 고친 뒤, 다음 커밋에 넣을 변경만 골라 스테이징 영역(인덱스)에 올린다. 커밋은 스테이징 영역에 있는 그대로의 파일을 스냅숏으로 Git 디렉터리에 영구 저장한다.",
+   "정답_근거": [
+    {
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+     "quote": "You modify files in your working tree. You selectively stage just those changes you want to be part of your next commit, which adds only those changes to the staging area. You do a commit, which takes the files as they are in the staging area and stores that snapshot permanently to your Git directory."
+    }
+   ],
+   "점수_전": 0.5,
+   "점수_뒤": 1
+  },
+  {
+   "id": "cq29",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "조례가 상위법과 충돌하는지 볼 때, 조례로 주민의 의무를 부과하거나 벌칙을 정하려면 어떤 조건이 필요하고 이는 어떤 원칙의 표현인가?",
+   "필요한_개념": [
+    "조례 제정 범위",
+    "법률유보 원칙",
+    "법령 위계"
+   ],
+   "출처": "maat docs/adr/0003-문제-재정의.md (규범 쌍: 조례 조문과 상위법 조문)",
+   "정답": "지방자치단체는 법령의 범위에서 그 사무에 관해 조례를 제정할 수 있지만, 주민의 권리 제한·의무 부과나 벌칙을 정할 때는 법률의 위임이 있어야 한다(지방자치법 제28조 제1항). 권리 제한·의무 부과에 법률 근거를 요구하는 법률유보 원칙의 표현이고, '법령의 범위에서'는 조례가 법령 아래에 있다는 위계를 보여 준다(헌법 제117조 제1항).",
+   "정답_근거": [
+    {
+     "url": "https://www.law.go.kr/법령/지방자치법/제28조",
+     "quote": "① 지방자치단체는 법령의 범위에서 그 사무에 관하여 조례를 제정할 수 있다. 다만, 주민의 권리 제한 또는 의무 부과에 관한 사항이나 벌칙을 정할 때에는 법률의 위임이 있어야 한다."
+    },
+    {
+     "url": "https://www.law.go.kr/법령/대한민국헌법/제117조",
+     "quote": "①지방자치단체는 ... 법령의 범위 안에서 자치에 관한 규정을 제정할 수 있다."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 0.5
+  },
+  {
+   "id": "cq30",
+   "묶음": "연습",
+   "종류": "multi",
+   "질문": "규범 상태에서 위헌결정을 폐지와 따로 다룰 때, 위헌으로 결정된 법률은 언제부터 효력을 잃고 형벌 조항은 어떻게 다른가?",
+   "필요한_개념": [
+    "위헌결정·무효·폐지의 효력 시점",
+    "비소급"
+   ],
+   "출처": "maat docs/adr/0010-보는-시점과-규범-상태.md",
+   "정답": "위헌으로 결정된 법률이나 조항은 결정이 있는 날부터 장래를 향해 효력을 잃는다(헌법재판소법 제47조 제2항). 형벌에 관한 법률·조항은 소급해 효력을 잃되, 이전에 합헌결정이 있었으면 그 결정이 있는 날의 다음 날로 소급한다(같은 조 제3항).",
+   "정답_근거": [
+    {
+     "url": "https://www.law.go.kr/법령/헌법재판소법/제47조",
+     "quote": "② 위헌으로 결정된 법률 또는 법률의 조항은 그 결정이 있는 날부터 효력을 상실한다. ③ 제2항에도 불구하고 형벌에 관한 법률 또는 법률의 조항은 소급하여 그 효력을 상실한다. 다만, ... 종전에 합헌으로 결정한 사건이 있는 경우에는 그 결정이 있는 날의 다음 날로 소급하여 효력을 상실한다."
+    }
+   ],
+   "점수_전": 1,
+   "점수_뒤": 1
+  }
+ ]
+}

@@ -8,6 +8,7 @@ alt_labels: [Backend for Frontend]
 en_label: Backend for Frontend
 definition: 브라우저 앱 대신 기밀 클라이언트로 OAuth를 처리하고 토큰을 서버 쪽 세션에만 두는 백엔드 구성 요소.
 scope_note: RFC 10017이 브라우저 앱 구조 셋 가운데 가장 안전하다고 꼽는 구조다. 토큰을 브라우저에 내주는 토큰 중개 백엔드와 구분한다.
+related: ["[[인가]]"]
 derives_from: ["[[RFC 10017]]"]
 ---
 # BFF
@@ -40,6 +41,9 @@ derives_from: ["[[RFC 10017]]"]
 1. BFF에서 접근 토큰은 어디에 있는가?
 2. 토큰 중개 백엔드와 BFF는 무엇이 다른가?
 3. BFF 쿠키에 반드시 켜야 하는 두 플래그는?
+
+## 관계
+- 관련: [[인가]]. 정의 견줌: BFF는 OAuth(인가 프레임워크)를 기밀 클라이언트로 처리한다. RFC 10017 노트에서 견줬다
 
 ## 관련
 - [[RFC 10017]]
