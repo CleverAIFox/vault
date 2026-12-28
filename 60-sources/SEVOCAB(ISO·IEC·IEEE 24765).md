@@ -29,6 +29,17 @@ checked: 2026-12-25
 1. 최신 발행 판은 2017년 2판이다. IEEE SA에는 개정 초안 P24765가 "Active PAR"(개정 작업 승인 상태)로 올라 있다. 새 판의 발행일은 나와 있지 않다.
 2. 표준 원문은 유료다. IEEE 페이지에 구매 단추가 있고, SEVOCAB 첫 화면에도 출처 표준 구매 안내(ISO/IEC, IEEE, PMI)가 있다.
 3. SEVOCAB 검색은 로그인 없이 된다. 용어 하나에 여러 표준의 정의를 번호를 붙여 보여 주고, 정의마다 출처 표준과 절 번호를 단다. 출처를 밝히면 정의를 옮겨 쓸 수 있다(첫 화면의 저작권 안내).
+4. data model (1), ISO/IEC 16350:2015, 4.15(https://pascal.computer.org/sev_display/search.action (term=data model)): 데이터의 성질, 구조, 상호 관계를 지정하는, 데이터의 그래픽 또는 어휘적 표현이다.
+5. cardinality (1), ISO/IEC 15474-1:2002, 4.2(https://pascal.computer.org/sev_display/search.action (term=cardinality)): 대상 개체와 관계를 통해 이어지는 개체 인스턴스의 수에 대한 제약이다.
+6. derived property (1), ISO/IEC/IEEE 31320-2:2012, 3.1.50(https://pascal.computer.org/sev_display/search.action (term=derived attribute)): 값이 계산으로 정해지는 특성에 붙이는 지정이다.
+7. 개념 모델(https://pascal.computer.org/sev_display/search.action (term=conceptual model; ISO/IEC/IEEE 31320-2:2012, 3.1.39)): 어떤 일에 관련된 개념들의 모델이다.
+8. 논리 데이터 모델(https://pascal.computer.org/sev_display/search.action (term=data model, Note)): 조직의 데이터를 개체와 관계로 짜서 나타낸 표현으로, 특정 데이터 관리 기술에 매이지 않는 데이터 모델이다.
+9. 기술 데이터 모델(https://pascal.computer.org/sev_display/search.action (term=data model, Note)): 데이터가 데이터베이스에 어떤 형태로 기록되고 어떤 방식으로 접근되는지를 정하는 데이터 모델이다.
+10. 일대다 관계(https://pascal.computer.org/sev_display/search.action (term=one-to-many; ISO/IEC/IEEE 31320-2:2012, 3.1.131)): 자식 클래스라 부르는 한 클래스의 각 인스턴스가, 부모 클래스라 부르는 두 번째 클래스의 인스턴스 많아야 하나와만 이어지도록 제약된, 두 상태 클래스 사이의 관계다.
+11. 다대다 관계(https://pascal.computer.org/sev_display/search.action (term=many-to-many; ISO/IEC/IEEE 31320-2:2012, 3.1.106)): 한 클래스의 각 인스턴스가 두 번째 클래스의 인스턴스 몇 개(없을 수도 있음)와도 이어질 수 있고, 두 번째 클래스의 각 인스턴스도 첫 클래스의 인스턴스 몇 개(없을 수도 있음)와도 이어질 수 있는, 두 상태 클래스(서로 같을 수도 있음) 사이의 관계다.
+12. 연관 개체(https://pascal.computer.org/sev_display/search.action (term=associative entity; ISO/IEC 15474-1:2002, 4.2)): 다른 개체들 사이의 관계를 나타내는 데 쓰는 개체다.
+13. 제2정규형(https://pascal.computer.org/sev_display/search.action (term=second normal form; ISO/IEC/IEEE 24765a:2011)): 키가 아닌 각 속성이 그 데이터 묶음의 키 속성과 키 속성의 모든 부분에 종속하도록 데이터 묶음을 바꾸는 정규화 과정의 결과다.
+14. 제3정규형(https://pascal.computer.org/sev_display/search.action (term=third normal form; ISO/IEC/IEEE 24765a:2011)): 키가 아닌 각 속성이 키가 아닌 다른 어떤 속성에도 종속하지 않도록 데이터 묶음을 바꾸는 정규화 과정의 결과다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -52,3 +63,4 @@ checked: 2026-12-25
 - [[ISO 25964-1]]
 - [[볼트 온톨로지 v1]]
 - 쓸 곳: CleverAIFox/vault#85(강의 용어 대표 이름, vault 0.3.0). 대표 이름을 표준 용어와 맞출 때(2026-12-27 조사).
+- vault#224에서 정의 근거로 더 쓴 개념 노트: [[데이터 모델]], [[카디널리티(ER 모델)]], [[파생 속성]], [[연결 테이블]], [[정규형]]

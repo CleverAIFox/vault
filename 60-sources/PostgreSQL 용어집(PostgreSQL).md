@@ -43,8 +43,10 @@ checked: 2026-12-28
 19. Constraint(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-CONSTRAINT): 테이블 안에, 또는 도메인의 속성에 허용되는 데이터 값에 대한 제한이다.
 20. Session(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-SESSION): 클라이언트와 백엔드가 연결을 통해 통신하며 상호작용할 수 있게 하는 상태다.
 21. Instance (Database server: See Instance)(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-INSTANCE): 공통 공유 메모리 영역으로 통신하는 백엔드 프로세스와 보조 프로세스의 묶음이다. postmaster 프로세스 하나가 인스턴스를 관리하고, 인스턴스 하나는 데이터베이스 클러스터 하나와 그 안의 모든 데이터베이스를 관리한다.
+22. Key(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-KEY): 테이블이나 다른 관계 안의 행을, 그 관계의 속성 하나 이상에 담긴 값으로 식별하는 수단이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[트랜잭션]], [[ACID 성질]], [[잠금(데이터베이스)]], [[행(데이터베이스)]], [[열(데이터베이스)]], [[뷰(데이터베이스)]], [[테이블]], [[스키마(데이터베이스)]], [[데이터베이스]], [[조인]], [[기본 키]], [[외래 키]]
 - vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[SELECT 문]], [[윈도 함수]], [[트리거(데이터베이스)]], [[인덱스(데이터베이스)]], [[널(SQL)]], [[롤(데이터베이스)]], [[제약 조건(데이터베이스)]], [[세션(데이터베이스)]], [[인스턴스(PostgreSQL)]]
+- vault#224에서 정의 근거로 더 쓴 개념 노트: [[키(데이터베이스)]]

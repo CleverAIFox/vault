@@ -27,7 +27,9 @@ checked: 2026-12-28
 3. 7.8. WITH Queries (Common Table Expressions)(https://www.postgresql.org/docs/current/queries-with.html#QUERIES-WITH): WITH 절 안에 적어 더 큰 질의에서 쓰는 보조 문장으로, 한 질의 동안만 있는 임시 테이블을 정의하는 것으로 볼 수 있다. 보조 문장과 WITH 절이 붙는 주 문장은 SELECT, INSERT, UPDATE, DELETE, MERGE 가운데 하나다.
 4. DECLARE — define a cursor(https://www.postgresql.org/docs/current/sql-declare.html#SQL-DECLARE): 큰 질의의 결과에서 한 번에 적은 수의 행씩 꺼내는 데 쓰는 것으로, DECLARE로 만들고 FETCH로 행을 가져온다.
 5. 5.9. Privileges(https://www.postgresql.org/docs/current/ddl-priv.html#DDL-PRIV): 대부분의 객체는 처음에 소유자(또는 슈퍼유저)만 다룰 수 있으므로, 다른 롤이 그 객체를 쓸 수 있도록 부여해야 하는 허가다.
+6. 생성 열(PostgreSQL)(https://www.postgresql.org/docs/current/ddl-generated-columns.html#DDL-GENERATED-COLUMNS): 늘 다른 열로부터 계산되는 특별한 열이다. 열에 대해서는 뷰가 테이블에 대해 하는 역할을 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[ORDER BY 절]], [[DISTINCT 절]], [[공통 테이블 식]], [[커서(데이터베이스)]], [[권한(데이터베이스)]]
+- vault#224에서 정의 근거로 더 쓴 개념 노트: [[파생 속성]]

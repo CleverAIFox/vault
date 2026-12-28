@@ -1,0 +1,34 @@
+---
+type: source
+created: 2026-12-28
+area: ["design"]
+subject: ["ccs/information-systems"]
+tags: []
+dc_type: Text
+access: public
+basis: definition
+source_kind: official-docs
+url: https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html
+creator: ["Oracle"]
+claim: "Oracle Database Concepts 21c 용어집은 자연 키, 대리 키, LOB 같은 데이터베이스 용어의 뜻을 정한다."
+checked: 2026-12-28
+---
+# Oracle Database 개념 안내서 용어집(Oracle)
+
+> 한 줄 요약: Oracle Database Concepts 21c 용어집은 자연 키, 대리 키, LOB 같은 데이터베이스 용어의 뜻을 정한다.
+
+## 출처
+- Oracle, Oracle Database Database Concepts 21c, Glossary
+- 읽은 곳: https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html (2026-12-28, 원문 전체를 받아 읽음)
+
+## 핵심
+1. 자연 키는 테이블에 이미 있는 속성으로 만든 뜻 있는 식별자다.
+2. 대리 키는 테이블 안에서 고유함을 보장하는, 시스템이 만드는 증가 식별자이고 보통 시퀀스가 만든다.
+3. LOB에는 SQL 자료형 BLOB, CLOB, NCLOB, BFILE이 들며 큰 데이터를 저장하도록 설계되었다.
+4. Glossary: LOB(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-A85748CE-C4D4-43ED-BD49-29AFC4AD3A02): 크기가 큰 데이터를 저장하도록 설계한 SQL 자료형들로, BLOB, CLOB, NCLOB, BFILE이 여기에 든다.
+5. 자연 키(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-C697AA5E-12D3-40DC-A5D2-BC7DFDF3E945): 테이블에 이미 있는 속성으로 만든 뜻 있는 식별자다. 예를 들어 조회 테이블의 우편번호가 자연 키일 수 있다.
+6. 대리 키(https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/glossary.html#GUID-615CBF3E-BEBE-40A1-AE81-5B2F3275ABF3): 테이블 안에서 고유함을 보장하는, 시스템이 만드는 증가 식별자다. 보통 시퀀스가 대리 키를 만든다.
+
+## 어디에 쓸까
+- 아래 개념 노트의 정의 근거(vault#224).
+- [[LOB(데이터베이스)]], [[키(데이터베이스)]]
