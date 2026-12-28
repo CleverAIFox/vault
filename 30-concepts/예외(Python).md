@@ -20,5 +20,8 @@ derives_from: ["[[Python 언어 레퍼런스(Python)]]"]
 ## 헷갈리는 것·비교
 - Python 인터프리터가 실행 중 오류를 발견할 때 내기도 하고, 프로그램이 raise 문으로 직접 내기도 한다. 처리기는 try … except 문으로 정한다.
 
+## 관계
+- 하위(종류): [[HTTPException(FastAPI)]]. 자료: FastAPI 문서가 HTTPException을 「a normal Python exception」이라 적는다.
+
 ## 키워드 출처
 - vault#36 교안 키워드 `exception`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

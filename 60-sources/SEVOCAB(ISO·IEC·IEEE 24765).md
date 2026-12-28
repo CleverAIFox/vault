@@ -40,6 +40,10 @@ checked: 2026-12-25
 12. 연관 개체(https://pascal.computer.org/sev_display/search.action (term=associative entity; ISO/IEC 15474-1:2002, 4.2)): 다른 개체들 사이의 관계를 나타내는 데 쓰는 개체다.
 13. 제2정규형(https://pascal.computer.org/sev_display/search.action (term=second normal form; ISO/IEC/IEEE 24765a:2011)): 키가 아닌 각 속성이 그 데이터 묶음의 키 속성과 키 속성의 모든 부분에 종속하도록 데이터 묶음을 바꾸는 정규화 과정의 결과다.
 14. 제3정규형(https://pascal.computer.org/sev_display/search.action (term=third normal form; ISO/IEC/IEEE 24765a:2011)): 키가 아닌 각 속성이 키가 아닌 다른 어떤 속성에도 종속하지 않도록 데이터 묶음을 바꾸는 정규화 과정의 결과다.
+15. application programming interface (API) (1), ISO/IEC/IEEE 26514:2022, 3.1.6(https://pascal.computer.org/sev_display/search.action?term=application%20programming%20interface): 외부 시스템이나 서비스의 기능 또는 데이터와 맞물리는 소프트웨어를 만드는 데 쓰는, 여러 형식의 함수, 프로토콜, 매개변수, 객체의 집합이다.
+16. software testing (2), ISO/IEC TR 19759:2016 (SWEBOK), 4(https://pascal.computer.org/sev_display/search.action?term=software%20testing): 보통 무한한 실행 영역에서 알맞게 고른 유한한 테스트 케이스로 프로그램이 기대한 동작을 하는지 동적으로 확인하는 일이다.
+17. code review (2), ISO/IEC TR 7052:2023, 3.9(https://pascal.computer.org/sev_display/search.action?term=code%20review): 개발자 한 명 이상이 소스 코드를 훑어 그 품질을 판정하는 활동이다.
+18. safety (1), ISO/IEC/IEEE 12207:2026, 3.1.48(https://pascal.computer.org/sev_display/search.action?term=safety): 정해진 조건에서 시스템이 사람의 생명, 건강, 재산, 환경을 위험에 빠뜨리는 상태로 이어지지 않으리라는 기대다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -64,3 +68,4 @@ checked: 2026-12-25
 - [[볼트 온톨로지 v1]]
 - 쓸 곳: CleverAIFox/vault#85(강의 용어 대표 이름, vault 0.3.0). 대표 이름을 표준 용어와 맞출 때(2026-12-27 조사).
 - vault#224에서 정의 근거로 더 쓴 개념 노트: [[데이터 모델]], [[카디널리티(ER 모델)]], [[파생 속성]], [[연결 테이블]], [[정규형]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[API]], [[소프트웨어 테스트]], [[코드 리뷰]], [[안전(시스템)]]

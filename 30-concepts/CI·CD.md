@@ -1,13 +1,13 @@
 ---
 type: concept
 created: 2026-12-27
-area: [operations]
-subject: [ccs/software-and-its-engineering]
+area: ["operations"]
+subject: ["ccs/software-and-its-engineering"]
 tags: []
-alt_labels: ["CI/CD", "지속적 통합·지속적 전달"]
-en_label: CI/CD
-definition: 변경을 적어도 하루에 한 번 공동 코드베이스에 합쳐 자동으로 빌드·시험하고(CI), 그 결과를 언제든 운영에 내보낼 수 있는 상태로 지키는(CD) DevOps의 실무.
-scope_note: CD는 보통 지속적 전달을 뜻한다. 모든 변경이 자동으로 운영에 나가는 지속적 배포와 구별한다.
+alt_labels: ["CI/CD", "지속적 통합·지속적 전달", "지속적 통합", "지속적 전달"]
+en_label: "CI/CD"
+definition: "변경을 적어도 하루에 한 번 공동 코드베이스에 합쳐 자동으로 빌드·시험하고(CI), 그 결과를 언제든 운영에 내보낼 수 있는 상태로 지키는(CD) DevOps의 실무."
+scope_note: "CD는 보통 지속적 전달을 뜻한다. 모든 변경이 자동으로 운영에 나가는 지속적 배포와 구별한다."
 related: ["[[상태 검사]]", "[[워크플로(GitHub Actions)]]", "[[MLOps]]", "[[DevOps]]"]
 derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "[[DevOps 개념과 과제 조사(Leite)]]"]
 ---
@@ -37,3 +37,7 @@ derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "
 
 ## 관련
 - [[DevOps]], [[MLOps]]
+
+## 키워드 출처
+- vault#36 교안 키워드 `continuous-integration`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
+- vault#36 교안 키워드 `continuous-delivery`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

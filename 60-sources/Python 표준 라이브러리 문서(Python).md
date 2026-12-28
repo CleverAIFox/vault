@@ -42,7 +42,9 @@ checked: 2026-12-28
 18. statistics.mean()(https://docs.python.org/3/library/statistics.html#statistics.mean): 데이터의 합을 데이터 개수로 나눈 값으로, 데이터의 중심 위치의 척도다.
 19. statistics.variance()(https://docs.python.org/3/library/statistics.html#statistics.variance): 평균에 대한 2차 적률로, 데이터의 변동성(퍼짐)의 척도다. 분산이 크면 데이터가 넓게 퍼져 있고, 작으면 평균 가까이 모여 있다.
 20. Built-in functions: property(https://docs.python.org/3/library/functions.html#property): 속성 값을 얻는 함수(fget), 설정하는 함수(fset), 지우는 함수(fdel)로 관리되는 속성이다.
+21. pickle — Python object serialization (Warning; Security considerations)(https://docs.python.org/3/library/pickle.html#pickle-security): 악의적으로 만든 pickle 데이터를 언피클링(역직렬화)하면 임의 코드가 실행될 수 있다는, pickle 모듈의 안전하지 않은 점이다. 그래서 믿는 데이터만 언피클링해야 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[내장 함수(Python)]], [[문자열(Python)]], [[None(Python)]], [[집합(Python)]], [[튜플(Python)]], [[sys 모듈]], [[range(Python)]], [[enumerate(Python)]], [[zip(Python)]], [[math 모듈]], [[datetime 모듈]], [[Counter(Python)]], [[__main__ 검사(Python)]], [[불리언(Python)]], [[timedelta(Python)]], [[최빈값]], [[중앙값]], [[산술 평균]], [[분산(통계)]], [[프로퍼티(Python)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[pickle 역직렬화 코드 실행(Python)]]

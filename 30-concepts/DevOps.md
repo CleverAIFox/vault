@@ -1,13 +1,13 @@
 ---
 type: concept
 created: 2026-12-27
-area: [operations]
-subject: [ccs/software-and-its-engineering]
+area: ["operations"]
+subject: ["ccs/software-and-its-engineering"]
 tags: []
-alt_labels: [데브옵스]
-en_label: DevOps
-definition: 새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는, 조직 안의 협업적·다분야 노력.
-scope_note: 특정 도구나 직무 이름이 아니다. ML 시스템에 넓힌 것은 MLOps다.
+alt_labels: ["데브옵스"]
+en_label: "DevOps"
+definition: "새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는, 조직 안의 협업적·다분야 노력."
+scope_note: "특정 도구나 직무 이름이 아니다. ML 시스템에 넓힌 것은 MLOps다."
 related: ["[[CI·CD]]"]
 derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 ---
@@ -34,3 +34,6 @@ derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 
 ## 관련
 - [[CI·CD]], [[MLOps]], [[LLMOps]], [[06 운영]]
+
+## 키워드 출처
+- vault#36 교안 키워드 `devops`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

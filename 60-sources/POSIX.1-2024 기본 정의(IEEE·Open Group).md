@@ -1,0 +1,29 @@
+---
+type: source
+created: 2026-12-28
+area: ["configuration", "operations"]
+subject: ["ccs/software-and-its-engineering"]
+tags: []
+dc_type: Text
+access: public
+basis: definition
+source_kind: standard
+url: https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html
+creator: ["IEEE", "The Open Group"]
+claim: "프로세스가 시작될 때 name=value 꼴 문자열 배열인 환경이 주어지고, 환경 변수의 값은 널 바이트를 뺀 바이트 열이다."
+checked: 2026-12-28
+---
+# POSIX.1-2024 기본 정의(IEEE·Open Group)
+
+> 한 줄 요약: 프로세스가 시작될 때 name=value 꼴 문자열 배열인 환경이 주어지고, 환경 변수의 값은 널 바이트를 뺀 바이트 열이다.
+
+## 출처
+- IEEE Std 1003.1-2024 (The Open Group Base Specifications Issue 8), 8장
+- 읽은 곳: https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html (2026-12-28) (2026-12-28, 원문 전체를 받아 읽음)
+
+## 핵심
+1. 8.1 Environment Variable Definition(https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html#tag_08_01): 프로세스가 시작될 때 주어지는, 환경이라 부르는 name=value 꼴 문자열 배열에 담기는 변수다. 값은 널 바이트를 뺀 임의의 바이트 열이고, 이름에는 '=' 문자가 들어가지 않는다.
+
+## 어디에 쓸까
+- 아래 개념 노트의 정의 근거(vault#36).
+- [[환경 변수]]

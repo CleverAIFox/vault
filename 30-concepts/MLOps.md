@@ -1,15 +1,15 @@
 ---
 type: concept
 created: 2026-12-27
-area: [operations]
-subject: [ccs/software-and-its-engineering]
+area: ["operations"]
+subject: ["ccs/software-and-its-engineering"]
 tags: []
-alt_labels: [머신러닝 운영]
-en_label: MLOps
-definition: ML 제품을 운영에 올리려고 ML, 소프트웨어 공학(특히 DevOps), 데이터 공학을 함께 쓰는 공학 실무. 데이터·모델·코드의 버전 관리, CI/CD 자동화, 지속적 학습·평가·감시를 원칙으로 둔다.
-scope_note: LLM만의 운영은 LLMOps로 따로 부른다.
+alt_labels: ["머신러닝 운영"]
+en_label: "MLOps"
+definition: "ML 제품을 운영에 올리려고 ML, 소프트웨어 공학(특히 DevOps), 데이터 공학을 함께 쓰는 공학 실무. 데이터·모델·코드의 버전 관리, CI/CD 자동화, 지속적 학습·평가·감시를 원칙으로 둔다."
+scope_note: "LLM만의 운영은 LLMOps로 따로 부른다."
 prerequisites: ["[[DevOps]]"]
-related: ["[[CI·CD]]"]
+related: ["[[CI·CD]]", "[[모델 스테이지(MLflow)]]"]
 derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
 ---
 # MLOps
@@ -31,6 +31,10 @@ derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
 - 먼저 알 것: [[DevOps]]. 자료: MLOps를 소프트웨어 공학(특히 DevOps)을 함께 쓰는 실무로 정의한다(기존 관계)
 - 하위(종류): [[LLMOps]]. 자료: LLMOps를 「MLOps의 한 종류」로 정의한다(기존 관계)
 - 관련: [[CI·CD]]. 자료: MLOps 정의가 CI/CD 자동화를 원칙으로 둔다(기존 관계)
+- 관련: [[모델 스테이지(MLflow)]]. 자료: 같은 쪽이 폐기 까닭을 'the inflexibility of model stages for expressing MLOps workflows'로 적는다.
 
 ## 관련
 - [[DevOps]], [[LLMOps]], [[CI·CD]]
+
+## 키워드 출처
+- vault#36 교안 키워드 `mlops`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

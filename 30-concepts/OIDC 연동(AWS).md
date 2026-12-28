@@ -30,3 +30,4 @@ derives_from: ["[[IAM 사용 설명서(AWS)]]"]
 
 ## 키워드 출처
 - vault#36 교안 키워드 `web-identity-federation`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
+- vault#36 교안 키워드 `oidc-federation`. 이 노트와 같은 개념이라 별명으로 더했다. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

@@ -45,8 +45,11 @@ checked: 2026-12-28
 21. False Positive (NIST SP 800-86)(https://csrc.nist.gov/glossary/term/false_positive): 정상 활동을 악성으로 잘못 분류하는 일이다.
 22. privacy (NIST SP 800-130, via NIST SP 1800-10B)(https://csrc.nist.gov/glossary/term/privacy): 어떤 실체에 관한 특정 정보의 기밀성과 그 정보에 대한 접근이 보호된다는 보증이다.
 23. software (CNSSI 4009-2022, from IETF RFC 4949 Ver 2)(https://csrc.nist.gov/glossary/term/software): 컴퓨터 하드웨어에 저장되어 그것으로 실행되는 컴퓨터 프로그램과, 역시 하드웨어에 저장되는 관련 데이터로서, 실행 중에 동적으로 쓰이거나 바뀔 수 있는 것이다.
+24. generative artificial intelligence(https://csrc.nist.gov/glossary/term/generative_artificial_intelligence): 입력 데이터의 구조와 특성을 흉내 내어 파생된 합성 콘텐츠를 만들어 내는 AI 모델의 부류다. 그 콘텐츠에는 이미지, 영상, 소리, 글과 다른 디지털 콘텐츠가 들어갈 수 있다.
+25. impact(https://csrc.nist.gov/glossary/term/impact): 정보나 정보 시스템의 기밀성, 무결성, 가용성을 잃었을 때 조직의 운영, 조직의 자산, 개인, 다른 조직, 국가(미국의 국가 안보 이익 포함)에 미치는 결과다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[인증]], [[인가]], [[정보 보안]], [[무결성]], [[가용성]], [[기밀성]], [[취약점]], [[위협]], [[보안 위험]], [[자산(보안)]], [[방화벽]], [[피싱]], [[공개키 암호]], [[최소 권한 원칙]], [[샌드박스]], [[사이버 공격]], [[다중 인증]], [[데이터베이스]]
 - vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[암호학]], [[위협 행위자]], [[오탐]], [[프라이버시]], [[소프트웨어]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[생성형 AI]], [[영향(보안)]]
