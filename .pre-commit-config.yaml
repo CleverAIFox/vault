@@ -59,3 +59,12 @@ repos:
         additional_dependencies: [pyyaml==6.0.5]
         files: (^schema\.yaml|\.md)$
         require_serial: true
+      # 개념 위계(vault#36, 사용자 결정 2026-12-29): 모든 개념 노트가 부모나 「상위 없음」을 하나만 적고
+      # 위계가 순환하지 않는지 본다. vault가 소유하는 훅이다(aind 템플릿 밖).
+      - id: check-hierarchy
+        name: concept hierarchy (parent or no_broader, no cycles)
+        entry: python scripts/hierarchy.py check
+        language: python
+        additional_dependencies: [pyyaml==6.0.5]
+        files: ^(30-concepts/.*\.md|schema\.yaml)$
+        pass_filenames: false
