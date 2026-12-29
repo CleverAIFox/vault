@@ -1,0 +1,12 @@
+{"grades": [
+{"id": "b4-q1", "score": 0.5, "why": "스케일=데이터 값과 시각 값의 대응은 있으나 미적 요소 정의가 약하고 일대일 조건이 빠짐"},
+{"id": "b4-q2", "score": 0.5, "why": "날짜·시각 변수 유형(temporal)은 맞으나 연속·이산 스케일 모두 가능하다는 점이 빠짐"},
+{"id": "b4-q3", "score": 0.5, "why": "지터링=작은 무작위 이동과 겹침은 있으나 부분 투명도와 지터링의 위험이 빠짐"},
+{"id": "b4-q4", "score": 0, "why": "노트에 없음"},
+{"id": "b4-q5", "score": 0, "why": "노트에 없음"},
+{"id": "b4-q6", "score": 0, "why": "노트에 없음"},
+{"id": "b4-q7", "score": 0, "why": "OWASP 내용 없음, AWS 내용으로 대체했고 중앙화·즉시 순환 등 필수 요소 없음"},
+{"id": "b4-q8", "score": 0, "why": "노트에 없음"},
+{"id": "b4-q9", "score": 0, "why": "노트에 없음"},
+{"id": "b4-q10", "score": 0.5, "why": "name·description·input_schema와 JSON 스키마는 맞으나 tool_use/tool_result 블록이 빠짐"}
+], "total": 2.5}
