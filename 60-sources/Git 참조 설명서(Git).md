@@ -10,17 +10,18 @@ basis: definition
 source_kind: official-docs
 url: https://git-scm.com/docs
 creator: ["Git 프로젝트"]
-claim: "Git 명령 설명서는 git reset, status, add, clone, init, config, merge, commit, branch와 gitignore의 동작과 형식을 정의한다."
+claim: "Git 명령 설명서는 git reset, status, add, clone, init, config, merge, commit, branch, tag와 gitignore의 동작과 형식을 정의한다."
 checked: 2026-12-29
 ---
 # Git 참조 설명서(Git)
 
-> 한 줄 요약: Git 명령 설명서는 git reset, status, add, clone, init, config, merge, commit, branch와 gitignore의 동작과 형식을 정의한다.
+> 한 줄 요약: Git 명령 설명서는 git reset, status, add, clone, init, config, merge, commit, branch, tag와 gitignore의 동작과 형식을 정의한다.
 
 ## 출처
 - git-scm.com 최신판. 쪽마다 last updated 표시: git-reset 2.54.0, git-status 2.53.0, git-commit 2.55.0, 나머지 2.98.0
 - 읽은 곳: https://git-scm.com/docs/git-reset, git-status, git-add, git-clone, git-init, git-config, git-merge, git-commit, git-branch, gitignore, 2026-12-28
 - 읽은 곳(더함): https://git-scm.com/docs/git-gc (git-gc last updated in 2.98.0; --prune, gc.pruneExpire, gc.worktreePruneExpire, NOTES), https://git-scm.com/docs/git-prune (--expire), 2026-12-29
+- 읽은 곳(더함): https://git-scm.com/docs/git-tag (git-tag last updated in 2.55.0, 2026-06-29; 2.55.1 → 2.98.0 no changes) 의 DESCRIPTION, OPTIONS(-f, -d), DISCUSSION의 On Re-tagging, 2026-12-29
 
 ## 핵심
 1. git-reset NAME, DESCRIPTION(https://git-scm.com/docs/git-reset#_description): HEAD나 인덱스를 알려진 상태로 맞추는 Git 명령이다. 커밋을 주면 HEAD가 가리키는 커밋을 바꾸어 커밋, 병합, 리베이스, 풀 같은 작업을 되돌릴 수 있게 하고, 파일이나 디렉터리를 주면 그 파일들의 스테이징된 판을 고친다.
@@ -37,8 +38,14 @@ checked: 2026-12-29
 12. gc.pruneExpire(https://git-scm.com/docs/git-gc#Documentation/git-gc.txt-gcpruneExpire): git gc는 prune --expire 2.weeks.ago를 부른다. 이 설정은 그 유예 기간(grace period)을 바꾼다. "now"는 유예 기간을 없애 도달할 수 없는 객체를 바로 지우고, "never"는 지우지 않는다. 이 기능은 git gc가 저장소에 쓰는 다른 프로세스와 동시에 돌 때 저장소가 깨지는 것을 막는 데 돕는다. gc.worktreePruneExpire는 같은 뜻으로 작업 트리 정리에 3개월을 둔다.
 13. git gc NOTES(https://git-scm.com/docs/git-gc#NOTES): git gc는 브랜치, 태그, 인덱스, 원격 추적 브랜치, reflog, refs/* 아래의 무엇이든 가리키는 객체를 남긴다. 동시에 도는 다른 프로세스가 쓰고 있지만 아직 참조를 만들지 않은 객체를 지울 위험이 있고, 그 프로세스가 지워진 객체에 나중에 참조를 더하면 저장소가 깨질 수 있다. 이를 크게 줄이는 기능은 둘이다. --prune 날짜보다 수정 시각이 새로운 객체와 거기서 닿는 모든 것은 남긴다. 객체를 더하는 대부분의 작업은 이미 있는 객체의 수정 시각을 갱신한다. 이것도 완전한 해결은 아니어서 동시에 명령을 돌리는 사용자는 낮은 깨짐 위험을 안고 간다.
 14. git prune --expire <time>(https://git-scm.com/docs/git-prune): time보다 오래된 느슨한 객체만 만료시킨다. 대부분의 경우 사용자는 git prune을 부르는 git gc를 돌린다.
+15. git-tag DESCRIPTION(https://git-scm.com/docs/git-tag#_description): refs/tags/ 아래에 태그 참조를 더하는 Git 명령이다. -f를 주지 않으면 같은 이름의 태그가 아직 없어야 한다. -a, -s, -u <key-id> 가운데 하나를 주면 태그 객체를 만들고 태그 메시지를 요구한다. 셋 없이 -m, -F, --trailer를 주면 -a를 준 것으로 본다. 그 어느 것도 없으면 주어진 객체를 바로 가리키는 태그 참조, 곧 경량(lightweight) 태그를 만든다.
+16. git-tag DESCRIPTION(https://git-scm.com/docs/git-tag#_description): -a, -s, -u로 만든 태그 객체를 주석(annotated) 태그라 한다. 주석 태그는 만든 날짜, 태그한 사람의 이름과 메일, 태그 메시지, 선택적인 암호 서명을 담는다. 경량 태그는 객체(보통 커밋 객체)에 붙인 이름일 뿐이다. 주석 태그는 릴리스용이고 경량 태그는 개인용이나 임시 표시용이다. 그래서 git describe 같은 일부 명령은 기본으로 경량 태그를 무시한다.
+17. git-tag OPTIONS(https://git-scm.com/docs/git-tag#_options): -f(--force)는 같은 이름의 태그가 있으면 실패하지 않고 바꾼다. -d(--delete)는 주어진 이름의 태그를 지운다. -s와 -u <key-id>는 암호 서명된 태그를 만든다.
+18. git-tag On Re-tagging(https://git-scm.com/docs/git-tag#_on_re_tagging): 잘못된 커밋에 태그를 붙였을 때, 아직 아무것도 내보내지 않았으면 -f로 다시 붙이면 된다. 이미 내보냈으면(또는 남이 저장소를 바로 읽을 수 있으면) 남들이 옛 태그를 이미 보았으므로, 같은 이름을 쓰면 두 사람이 서로 다른 「버전 X」를 갖게 된다. 그래서 다른 이름(예: X.1)을 쓰는 것을 권한다. Git은 사용자 몰래 태그를 바꾸지 않으며, git pull이 이미 받은 옛 태그를 덮어쓰지 않는다. 사람들이 태그 이름을 믿을 수 있어야 하므로 이를 큰 보안 문제로 다룬다. 같은 이름을 꼭 다시 써야 하면 공개로 알리고, 받은 사람이 git tag -d X와 git fetch origin tag X로 직접 바꾸게 해야 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[git reset]], [[git status]], [[git add]], [[git clone]], [[git init]], [[git config]], [[충돌 마커]], [[gitignore 파일]], [[커밋 메시지]], [[git branch]]
 - vault#239: 개념 [[유예 기간(Git)]]의 정의 근거(고아 파일과 유예 기간).
+- 릴리스 태그를 바꾸지 않는 규칙의 근거(aind·ptah 릴리스): 내보낸 태그는 다시 붙이지 않고 새 이름을 쓴다(git-tag On Re-tagging). 실증은 [[Git 태그 변경의 대규모 실증 연구(Rapaport 외)]].
+- 경량 태그와 주석 태그의 정의 근거(git-tag DESCRIPTION).
