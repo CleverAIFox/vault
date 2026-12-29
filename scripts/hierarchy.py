@@ -5,10 +5,12 @@ broader_generic(종류), broader_partitive(부분), broader_instantial(사례)�
 
     python scripts/hierarchy.py check
         훅과 CI: 모든 개념 노트가 상위 개념(broader_*)이나 「상위 없음」(no_broader)을
-        하나만 적었는지, 위계가 순환하지 않는지 본다. 어긋나면 1(막는다)
+        하나만 적었는지, 위계가 순환하지 않는지, 머리 정보의 관계마다 본문 「관계」 절에
+        그 노트를 가리키는 줄이 있는지(상위 개념이면 근거 「자료」나 「정의 견줌」까지) 본다.
+        어긋나면 1(막는다)
     python scripts/hierarchy.py report [--out 파일]
-        때때로: 상위 없는 노트, 이어지지 않은 노트, 가장 큰 덩어리, 자식이 많은 노트를
-        센다. 고치지 않고 늘 0
+        때때로: 상위 없는 노트, 이어지지 않은 노트, 가장 큰 덩어리, 자식이 많은 노트,
+        아무 노트도 가리키지 않는 자료 노트를 센다. 고치지 않고 늘 0
     python scripts/hierarchy.py pr --base <커밋> < PR본문
         PR: 개념 노트를 새로 쓰거나 정의를 바꿨으면 PR 본문의 「## 위계 다시 봄」 칸에
         부모·형제·자식을 다시 본 기록이 있어야 한다. 없으면 1
@@ -35,6 +37,9 @@ NO_BROADER = "no_broader"
 MANY_CHILDREN = 15
 LINK = re.compile(r"(?<!!)\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 SECTION = "## 위계 다시 봄"
+RELATION_SECTION = "## 관계"
+BASIS_WORDS = ("자료", "정의 견줌")
+SOURCES = "60-sources"
 
 
 def front(text: str) -> tuple[dict, str]:
@@ -101,15 +106,40 @@ def cycles(notes: dict[str, tuple[dict, str]]) -> list[list[str]]:
 def check(root: Path) -> list[str]:
     notes = load(root)
     errs = []
-    for n, (fm, _) in notes.items():
+    for n, (fm, body) in notes.items():
         has = bool(parents(fm))
         reason = fm.get(NO_BROADER)
         if not has and not (isinstance(reason, str) and reason.strip()):
             errs.append(f"{FOLDER}/{n}.md: 상위 개념(broader_*)도 「상위 없음」(no_broader: 까닭)도 없음")
         if has and reason:
             errs.append(f"{FOLDER}/{n}.md: 상위 개념과 「상위 없음」을 함께 적음")
+        errs += relation_lines(n, fm, body)
     for c in cycles(notes):
         errs.append("위계 순환: " + " → ".join(c))
+    return errs
+
+
+def relation_section(body: str) -> str:
+    """본문 「관계」 절의 글. 없으면 빈 글."""
+    m = re.search(rf"^{re.escape(RELATION_SECTION)}\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    return m.group(1) if m else ""
+
+
+def relation_lines(n: str, fm: dict, body: str) -> list[str]:
+    """머리 정보의 관계(LINK_FIELDS)마다 「관계」 절에 그 노트를 가리키는 줄이 있는지 본다.
+
+    상위 개념(BROADER)의 줄에는 근거 종류(「자료」 또는 「정의 견줌」)가 있어야 한다
+    (00-hierarchy.md 「부모를 적는 법」).
+    """
+    lines = relation_section(body).splitlines()
+    errs = []
+    for k in LINK_FIELDS:
+        for t in names(fm.get(k)):
+            hit = [ln for ln in lines if t in {m.strip() for m in LINK.findall(ln)}]
+            if not hit:
+                errs.append(f"{FOLDER}/{n}.md: {k}의 [[{t}]]를 「관계」 절에 적은 줄이 없음")
+            elif k in BROADER and not any(w in ln for ln in hit for w in BASIS_WORDS):
+                errs.append(f"{FOLDER}/{n}.md: {k}의 [[{t}]] 줄에 근거(「자료」 또는 「정의 견줌」)가 없음")
     return errs
 
 
@@ -140,8 +170,17 @@ def components(notes: dict[str, tuple[dict, str]]) -> list[set[str]]:
     return sorted(out, key=len, reverse=True)
 
 
+def unlinked_sources(root: Path) -> list[str]:
+    """어느 노트도 [[링크]](머리 정보나 본문)로 가리키지 않는 자료 노트."""
+    linked: set[str] = set()
+    for p in root.glob("[0-9]*/*.md"):
+        linked |= {m.strip() for m in LINK.findall(p.read_text(encoding="utf-8"))} - {p.stem}
+    return sorted(p.stem for p in (root / SOURCES).glob("*.md") if p.stem not in linked)
+
+
 def report(root: Path) -> str:
     notes = load(root)
+    lonely_sources = unlinked_sources(root)
     with_parent = [n for n, (fm, _) in notes.items() if parents(fm)]
     no_parent = sorted(n for n, (fm, _) in notes.items() if not parents(fm) and fm.get(NO_BROADER))
     missing = sorted(n for n, (fm, _) in notes.items() if not parents(fm) and not fm.get(NO_BROADER))
@@ -169,13 +208,18 @@ def report(root: Path) -> str:
         f"| 이어지지 않은 노트 | {len(isolated)} |",
         f"| 자식이 {MANY_CHILDREN}개를 넘는 노트 | {len(many)} |",
         f"| 위계 순환 | {len(cyc)} |",
+        f"| 아무 노트도 가리키지 않는 자료 노트 | {len(lonely_sources)} |",
     ]
     if many:
         lines += ["", f"## 자식이 {MANY_CHILDREN}개를 넘는 노트", ""] + [f"- [[{p}]]: {c}개" for p, c in many]
     if no_parent:
         lines += ["", "## 「상위 없음」", ""]
         lines += [f"- [[{n}]]: {notes[n][0][NO_BROADER]}" for n in no_parent]
-    for title, items in (("상위 개념도 「상위 없음」도 없는 노트", missing), ("이어지지 않은 노트", isolated)):
+    for title, items in (
+        ("상위 개념도 「상위 없음」도 없는 노트", missing),
+        ("이어지지 않은 노트", isolated),
+        ("아무 노트도 가리키지 않는 자료 노트", lonely_sources),
+    ):
         if items:
             lines += ["", f"## {title}", ""] + [f"- [[{n}]]" for n in items]
     if cyc:
