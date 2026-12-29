@@ -63,9 +63,16 @@ checked: 2026-12-28
 39. 8.1.1.2 final Classes; 8.4.3.3 final Methods; 4.12.4 final Variables(https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.1.1.2): 클래스, 메서드, 변수의 선언에 붙이는 Java 수식어로, 클래스에는 정의가 완성되어 하위 클래스가 필요 없을 때 붙이고, 메서드에 붙이면 하위 클래스가 재정의하거나 숨기지 못하며, 변수에 붙이면 한 번만 대입받는다.
 40. 8.1.1.2 final Classes(https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.1.1.2): 정의가 완성되었고 하위 클래스가 필요 없을 때 final로 선언한 클래스다.
 41. 8.4.3.3 final Methods(https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.4.3.3): 하위 클래스가 재정의하거나 숨기지 못하게 final로 선언한 메서드다.
+42. 14. Blocks, Statements, and Patterns(장 머리말)(https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html): Java 프로그램의 실행 순서를 제어하는 프로그램 요소로, 효과를 위해 실행되며 값을 갖지 않는다. 다른 문을 하위 문으로 품을 수 있다.
+43. 4.12. Variables(https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html#jls-4.12): 기본 자료형이나 참조 자료형인 컴파일 시점 자료형이 딸린 저장 위치로, 그 값은 대입이나 전위·후위 ++, -- 연산자로 바뀐다.
+44. 4.1. The Kinds of Types and Values(https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html#jls-4.1): 변수에 저장되고, 인자로 넘겨지고, 메서드가 돌려주고, 연산 대상이 되는 Java의 데이터 값으로, 기본 값과 참조 값 두 종류가 있다.
+45. 15.1. Evaluation, Denotation, and Result(https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.1): Java 프로그램 안에서 평가(실행)되는 요소로, 평가 결과는 변수, 값, 없음(void) 셋 가운데 하나를 나타낸다.
+46. 8.1. Class Declarations(https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.1): 클래스를 지정하는 Java 선언으로, 일반 클래스 선언, enum 선언, 레코드 선언 세 종류가 있다.
+47. 3.10. Literals; 3.10.1. Integer Literals(https://docs.oracle.com/javase/specs/jls/se21/html/jls-3.html#jls-3.10.1): 기본 자료형 값의 소스 코드 표현인 Java 리터럴 가운데, 10진, 16진, 8진, 2진으로 적을 수 있는 정수의 리터럴이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[반복문(Java)]], [[반복문(Java)]], [[반복문(Java)]], [[반복문(Java)]], [[break 문(Java)]], [[switch 문(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[기본 자료형(Java)]], [[16진 숫자 표기(Java)]], [[필드(Java)]], [[생성자(Java)]], [[참조 값(Java)]], [[null 참조(Java)]], [[final 변수(Java)]], [[기본값(Java)]], [[디폴트 메서드(Java)]], [[인터페이스(Java)]], [[implements 절(Java)]], [[접근 제어(Java)]], [[접근 제어(Java)]], [[protected 접근(Java)]], [[접근 제어(Java)]], [[배열(Java)]], [[배열(Java)]], [[메서드 호출식(Java)]], [[클래스 인스턴스 생성식(Java)]], [[캐스트 식(Java)]], [[오버로딩(Java)]], [[메서드 오버라이딩(Java)]], [[시프트 연산자(Java)]], [[나머지 연산자(Java)]], [[어노테이션(Java)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[형 변환(Java)]]
 - vault#36 5단계, 미룬 키워드에서 정의 근거로 더 쓴 개념 노트: [[final 수식어(Java)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[문(Java)]], [[변수(Java)]], [[값(Java)]], [[식(Java)]], [[클래스 선언(Java)]], [[정수 리터럴(Java)]]

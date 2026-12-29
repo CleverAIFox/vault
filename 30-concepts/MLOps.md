@@ -8,7 +8,7 @@ alt_labels: ["머신러닝 운영"]
 en_label: "MLOps"
 definition: "ML 제품을 운영에 올리려고 ML, 소프트웨어 공학(특히 DevOps), 데이터 공학을 함께 쓰는 공학 실무. 데이터·모델·코드의 버전 관리, CI/CD 자동화, 지속적 학습·평가·감시를 원칙으로 둔다."
 scope_note: "LLM만의 운영은 LLMOps로 따로 부른다."
-no_broader: "상위가 될 개념 노트가 없음: 정의의 상위어 「공학 실무」 노트가 없다. ML·소프트웨어 공학·데이터 공학을 함께 쓴다는 말은 그 종류라는 뜻이 아니다."
+broader_generic: ["[[실무]]"]
 prerequisites: ["[[DevOps]]"]
 related: ["[[CI·CD]]", "[[모델 스테이지(MLflow)]]"]
 derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
@@ -33,7 +33,7 @@ derives_from: ["[[MLOps 개요·정의·구조(Kreuzberger)]]"]
 - 하위(종류): [[LLMOps]]. 자료: LLMOps를 「MLOps의 한 종류」로 정의한다(기존 관계)
 - 관련: [[CI·CD]]. 자료: MLOps 정의가 CI/CD 자동화를 원칙으로 둔다(기존 관계)
 - 관련: [[모델 스테이지(MLflow)]]. 자료: 같은 쪽이 폐기 까닭을 'the inflexibility of model stages for expressing MLOps workflows'로 적는다.
-- 상위 없음: 상위가 될 개념 노트가 없음: 정의의 상위어 「공학 실무」 노트가 없다. ML·소프트웨어 공학·데이터 공학을 함께 쓴다는 말은 그 종류라는 뜻이 아니다.
+- 상위(종류): [[실무]]. 정의 견줌: 정의가 「…함께 쓰는 공학 실무」로 끝나 상위어가 실무(engineering practice)다.
 
 ## 관련
 - [[DevOps]], [[LLMOps]], [[CI·CD]]

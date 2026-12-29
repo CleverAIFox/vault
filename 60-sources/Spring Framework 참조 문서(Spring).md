@@ -33,7 +33,9 @@ checked: 2026-12-28
 9. Annotated Controllers(https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller.html): @Controller나 @RestController를 붙인 Spring MVC 구성 요소로, 애노테이션으로 요청 매핑, 요청 입력, 예외 처리 등을 표현한다.
 10. Using DataSource(https://docs.spring.io/spring-framework/reference/data-access/jdbc/connections.html#jdbc-datasource): JDBC 명세에 속한 일반화된 연결 팩토리로, 컨테이너나 프레임워크가 연결 풀링과 트랜잭션 관리 문제를 응용 코드에서 감추게 한다.
 11. Understanding the Spring Framework Transaction Abstraction: TransactionDefinition – Propagation(https://docs.spring.io/spring-framework/reference/data-access/transaction/strategies.html): 트랜잭션 맥락이 이미 있을 때 트랜잭션 메서드가 실행되면 어떻게 동작할지를 정하는 설정이다. 예를 들어 기존 트랜잭션 안에서 계속 실행하거나, 기존 트랜잭션을 멈추고 새 트랜잭션을 만든다.
+12. Introduction to the Spring IoC Container and Beans(https://docs.spring.io/spring-framework/reference/core/beans/introduction.html): Spring IoC 컨테이너가 인스턴스화하고, 조립하고, 관리하는 객체다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[어드바이스(AOP)]], [[타깃 객체(AOP)]], [[빈 스코프]], [[빈 스코프]], [[의존성 주입]], [[자동 와이어링]], [[지연 초기화 빈]], [[뷰 리졸버]], [[컨트롤러(Spring MVC)]], [[데이터 소스(JDBC)]], [[트랜잭션 전파]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[빈(Spring)]]
