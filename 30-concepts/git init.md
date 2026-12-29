@@ -7,6 +7,7 @@ tags: []
 en_label: "git init"
 definition: "빈 Git 저장소를 만들거나 이미 있는 저장소를 다시 초기화하는 Git 명령이다. 만드는 저장소는 objects, refs/heads, refs/tags 하위 디렉터리와 템플릿 파일을 담은 .git 디렉터리이다."
 scope_note: "이미 있는 저장소에서 다시 실행해도 있는 것을 덮어쓰지 않는다."
+broader_instantial: ["[[명령]]"]
 prerequisites: ["[[저장소(Git)]]"]
 derives_from: ["[[Git 참조 설명서(Git)]]"]
 ---
@@ -22,6 +23,7 @@ derives_from: ["[[Git 참조 설명서(Git)]]"]
 
 ## 관계
 - 먼저 알 것: [[저장소(Git)]]. 자료: NAME 줄이 "Create an empty Git repository"이다.
+- 상위(사례): [[명령]]. 정의 견줌: 정의가 「…Git 명령이다」로 끝나며, 이름 붙은 명령 하나라 명령의 사례다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `git-init`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

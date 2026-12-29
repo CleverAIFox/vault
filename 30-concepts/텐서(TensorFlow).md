@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["tf.Tensor", "래그드 텐서", "tf.RaggedTensor", "희소 텐서", "tf.SparseTensor", "변수(TensorFlow)", "tf.Variable"]
 en_label: "tf.Tensor"
 definition: "원소가 모두 한 가지 형(dtype)을 갖는 다차원 배열이다. 모든 텐서는 불변이어서 내용을 고칠 수 없고 새 텐서를 만들 수만 있다."
+broader_generic: ["[[배열]]"]
 related: ["[[ndarray]]"]
 derives_from: ["[[TensorFlow 안내서(TensorFlow)]]"]
 ---
@@ -31,6 +32,7 @@ derives_from: ["[[TensorFlow 안내서(TensorFlow)]]"]
 
 ## 관계
 - 관련: [[ndarray]]. 자료: TensorFlow 텐서 안내서가 'tensors are (kind of) like np.arrays'라고 적는다.
+- 상위(종류): [[배열]]. 정의 견줌: 정의가 「…다차원 배열이다」로 끝난다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `tensor`, `tensor-container`, `tensor-container`, `tensor-container`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

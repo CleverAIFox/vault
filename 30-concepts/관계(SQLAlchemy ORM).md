@@ -8,6 +8,7 @@ alt_labels: ["relationship()"]
 en_label: "relationship (SQLAlchemy)"
 definition: "매핑된 두 클래스를 잇는 단위로, 데이터베이스의 두 테이블 사이의 어떤 관계에 대응한다."
 scope_note: "같은 항목은 relationship() 함수로 정의하며, SQLAlchemy가 이를 일대다, 다대일, 다대다 가운데 하나로 분류한다고 적는다."
+no_broader: "정의의 상위어 「잇는 단위」에 해당하는 개념 노트가 없고, ORM(SQLAlchemy)의 부분이라는 문장도 정의에 없다."
 related: ["[[ORM(SQLAlchemy)]]"]
 prerequisites: ["[[테이블]]"]
 derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
@@ -26,6 +27,7 @@ derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
 ## 관계
 - 관련: [[ORM(SQLAlchemy)]]. 자료: 같은 용어집의 mapped class 항목이 매핑을 SQLAlchemy ORM에서 클래스를 테이블에 대응시키는 것으로 적고, relationship 정의가 매핑된 클래스를 쓴다.
 - 먼저 알 것: [[테이블]]. 자료: 정의가 'between the two tables in the database'로 테이블을 쓴다.
+- 상위 없음: 정의의 상위어 「잇는 단위」에 해당하는 개념 노트가 없고, ORM(SQLAlchemy)의 부분이라는 문장도 정의에 없다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `orm-relationship`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

@@ -7,6 +7,7 @@ tags: []
 en_label: "git reset"
 definition: "HEAD나 인덱스를 알려진 상태로 맞추는 Git 명령이다. 커밋을 주면 HEAD가 가리키는 커밋을 바꾸어 커밋, 병합, 리베이스, 풀 같은 작업을 되돌릴 수 있게 하고, 파일이나 디렉터리를 주면 그 파일들의 스테이징된 판을 고친다."
 scope_note: "모드(--soft, --mixed, --hard 등)에 따라 작업 디렉터리와 인덱스도 함께 바꾼다. 기본 모드는 --mixed이다."
+broader_instantial: ["[[명령]]"]
 prerequisites: ["[[HEAD]]", "[[스테이징 영역]]"]
 derives_from: ["[[Git 참조 설명서(Git)]]"]
 ---
@@ -23,6 +24,7 @@ derives_from: ["[[Git 참조 설명서(Git)]]"]
 ## 관계
 - 먼저 알 것: [[HEAD]]. 자료: 설명서 NAME 줄이 "Set HEAD or the index to a known state"라고 HEAD를 써서 정의한다.
 - 먼저 알 것: [[스테이징 영역]]. 자료: 같은 줄이 인덱스(스테이징 영역)를 대상으로 든다.
+- 상위(사례): [[명령]]. 정의 견줌: 정의가 「…Git 명령이다」로 끝나며, 이름 붙은 명령 하나라 명령의 사례다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `git-reset`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

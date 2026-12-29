@@ -8,6 +8,7 @@ alt_labels: ["AWS IAM", "Identity and Access Management", "AWS Identity and Acce
 en_label: "AWS Identity and Access Management"
 definition: "AWS 자원에 대한 접근을 안전하게 제어하도록 돕는 AWS 웹 서비스이다. 사용자가 어떤 자원에 접근할 수 있는지 정하는 권한을 관리하고, 누가 인증되고(로그인) 인가되어(권한을 가져) 자원을 쓰는지 제어한다."
 scope_note: "여기서는 AWS의 서비스 이름이다. 일반 개념인 신원·접근 관리와 구별한다."
+broader_instantial: ["[[서비스]]"]
 related: ["[[인증]]", "[[인가]]"]
 derives_from: ["[[IAM 사용 설명서(AWS)]]"]
 ---
@@ -28,6 +29,7 @@ derives_from: ["[[IAM 사용 설명서(AWS)]]"]
 - 이것을 먼저 알아야 하는 것: [[IAM 정책]]. 자료: 문서가 정책을 만들어 IAM 자격이나 자원에 붙여 접근을 관리한다고 쓴다.
 - 관련: [[인가]]. 자료: 같은 문장이 누가 인가되는지 제어한다고 쓴다.
 - 관련: [[인증]]. 자료: 소개가 IAM으로 누가 인증되는지 제어한다고 쓴다.
+- 상위(사례): [[서비스]]. 정의 견줌: 정의가 「…AWS 웹 서비스이다」로 끝나고, IAM은 서비스 부류의 개별 하나다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `iam`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

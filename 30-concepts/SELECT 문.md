@@ -8,6 +8,7 @@ alt_labels: ["SELECT", "SELECT statement", "SELECT 명령"]
 en_label: "SELECT"
 definition: "데이터베이스에 데이터를 요청하는 SQL 명령이다. 보통 데이터베이스를 바꾸지 않지만, 질의 안에서 부른 함수의 부수 효과로 데이터가 바뀔 수는 있다."
 scope_note: "PostgreSQL 문서의 SELECT 명령 쪽(sql-select)은 WITH, FROM, WHERE, GROUP BY, DISTINCT, ORDER BY, LIMIT 같은 절의 처리 순서를 따로 설명한다."
+broader_generic: ["[[명령]]"]
 prerequisites: ["[[데이터베이스]]"]
 related: ["[[뷰(데이터베이스)]]", "[[공통 테이블 식]]", "[[윈도 함수]]"]
 derives_from: ["[[PostgreSQL 용어집(PostgreSQL)]]"]
@@ -30,6 +31,9 @@ derives_from: ["[[PostgreSQL 용어집(PostgreSQL)]]"]
 - 관련: [[뷰(데이터베이스)]]. 정의 견줌: 뷰는 SELECT 문으로 정의하는 관계다.
 - 관련: [[윈도 함수]]. 정의 견줌: 윈도 함수는 질의 안에서 쓰이며, PostgreSQL SELECT 명령 쪽은 WINDOW 절이 SELECT 목록이나 ORDER BY 절의 윈도 함수 동작을 지정한다고 적는다.
 - 이것을 먼저 알아야 하는 것: [[열 별칭(Oracle Database)]]. 자료: 정의가 SELECT 문의 select list item 이름을 바꾸는 것이라 SELECT 문을 먼저 알아야 한다.
+- 하위(부분): [[DISTINCT 절]]. 정의 견줌: 정의가 SELECT 문의 절이라고 적어 언제나 SELECT 문의 한 부분이다.
+- 하위(부분): [[ORDER BY 절]]. 정의 견줌: 정의가 SELECT 문의 절이라고 적어 언제나 SELECT 문의 한 부분이다.
+- 상위(종류): [[명령]]. 정의 견줌: 정의가 「SQL 명령이다」로 끝나 상위어가 명령이다(뼈대 명령 칸의 경계와 같음).
 
 ## 키워드 출처
 - vault#36 교안 키워드 `select-statement`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

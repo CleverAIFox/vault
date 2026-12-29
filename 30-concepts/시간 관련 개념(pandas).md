@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["날짜·시각(pandas)", "date times", "시간 차이(pandas)", "time deltas", "기간(pandas)", "time spans", "날짜 오프셋(pandas)", "date offsets"]
 en_label: "time related concepts (pandas)"
 definition: "pandas가 다루는 네 가지 일반적인 시간 개념으로, 날짜·시각(date times), 시간 차이(time deltas), 기간(time spans), 날짜 오프셋(date offsets)이다."
+no_broader: "정의가 pandas의 네 시간 개념을 나열할 뿐 상위어를 말하지 않는다."
 related: ["[[인덱스(pandas)]]", "[[datetime 모듈]]"]
 derives_from: ["[[pandas 문서(pandas)]]"]
 ---
@@ -30,6 +31,7 @@ derives_from: ["[[pandas 문서(pandas)]]"]
 ## 관계
 - 관련: [[인덱스(pandas)]]. 자료: 같은 쪽이 'Timestamp and Period can serve as an index. Lists of Timestamp and Period are automatically coerced to DatetimeIndex'라고 적는다.
 - 관련: [[datetime 모듈]]. 자료: 같은 쪽이 날짜·시각과 시간 차이를 각각 표준 라이브러리의 datetime.datetime, datetime.timedelta와 비슷하다고 적는다.
+- 상위 없음: 정의가 pandas의 네 시간 개념을 나열할 뿐 상위어를 말하지 않는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `datetime-index`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

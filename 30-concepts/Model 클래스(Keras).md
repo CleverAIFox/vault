@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["keras.Model", "compile 메서드(Keras)", "Model.compile", "fit 메서드(Keras)", "Model.fit", "evaluate 메서드(Keras)", "Model.evaluate", "predict 메서드(Keras)", "Model.predict"]
 en_label: "keras.Model"
 definition: "층(layer)들을 학습·추론 기능을 갖춘 하나의 객체로 묶은 Keras의 모델이다."
+no_broader: "정의의 상위어가 Keras의 「모델」(층을 하나의 객체로 묶은 클래스)이라, 수학적 구성물인 기계학습 모델과 뜻이 다르다."
 prerequisites: ["[[학습(기계학습)]]", "[[추론(기계학습)]]"]
 related: ["[[Keras 모델 구성 방식]]"]
 derives_from: ["[[Keras 3 API 문서(Keras)]]"]
@@ -32,6 +33,7 @@ derives_from: ["[[Keras 3 API 문서(Keras)]]"]
 - 먼저 알 것: [[학습(기계학습)]]. 정의 견줌: 정의가 학습 기능을 써서 Model을 정한다.
 - 먼저 알 것: [[추론(기계학습)]]. 정의 견줌: 정의가 추론 기능을 써서 Model을 정한다.
 - 관련: [[Keras 모델 구성 방식]]. 정의 견줌: Keras 모델 구성 방식은 Model을 만드는 세 방식이고, Model 클래스(Keras) 노트는 그렇게 만든 Model을 학습하고 쓰는 메서드(compile, fit, evaluate, predict)를 담는다.
+- 상위 없음: 정의의 상위어가 Keras의 「모델」(층을 하나의 객체로 묶은 클래스)이라, 수학적 구성물인 기계학습 모델과 뜻이 다르다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `keras-training-loop`, `keras-training-loop`, `keras-training-loop`, `keras-training-loop`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

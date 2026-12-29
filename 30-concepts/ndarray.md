@@ -8,6 +8,7 @@ alt_labels: ["N차원 배열", "N-dimensional array", "배열(NumPy)"]
 en_label: "ndarray (N-dimensional array)"
 definition: "같은 형과 크기의 원소를 담는, 보통 크기가 고정된 다차원 컨테이너다. 차원 수와 원소 수는 각 차원의 크기를 나타내는 음이 아닌 정수 N개의 튜플(shape)로 정해진다."
 scope_note: "NumPy 용어집은 문서에서 array를 ndarray와 같은 뜻으로 쓴다고 적는다. 원소의 형은 ndarray마다 하나씩 딸린 dtype 객체가 정한다."
+broader_generic: ["[[배열]]"]
 related: ["[[자료형 객체(NumPy)]]", "[[리스트(Python)]]", "[[Series(pandas)]]", "[[텐서(TensorFlow)]]"]
 derives_from: ["[[NumPy 문서(NumPy)]]"]
 ---
@@ -30,6 +31,7 @@ derives_from: ["[[NumPy 문서(NumPy)]]"]
 - 관련: [[리스트(Python)]]. 자료: NumPy 용어집 homogeneous 항목이 ndarray는 Python 리스트와 달리 균질하다고 견준다.
 - 관련: [[자료형 객체(NumPy)]]. 자료: 인용문이 원소의 형은 ndarray마다 하나씩 딸린 dtype 객체가 정한다고 적는다.
 - 관련: [[텐서(TensorFlow)]]. 자료: TensorFlow 텐서 안내서가 'tensors are (kind of) like np.arrays'라고 적는다.
+- 상위(종류): [[배열]]. 자료: NumPy 문서가 ndarray를 N차원 배열이라 부르고 같은 형의 항목을 담는 컨테이너라 적어, 정수 인덱스로 접근하는 항목의 모임인 배열의 한 종류다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `ndarray`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

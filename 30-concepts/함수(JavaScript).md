@@ -8,6 +8,7 @@ alt_labels: ["JavaScript function", "자바스크립트 함수", "function objec
 en_label: "function object (ECMAScript)"
 definition: "내부 메서드 Call를 지원하는 객체다."
 scope_note: "같은 문장은 속성으로 객체에 연결된 함수를 메서드라 부른다."
+broader_generic: ["[[객체]]"]
 related: ["[[자바스크립트]]"]
 derives_from: ["[[ECMAScript 언어 명세(Ecma TC39)]]"]
 ---
@@ -23,6 +24,7 @@ derives_from: ["[[ECMAScript 언어 명세(Ecma TC39)]]"]
 
 ## 관계
 - 관련: [[자바스크립트]]. 자료: ECMAScript 명세가 정의하는 함수이고, 「자바스크립트」 노트가 다루는 언어의 구성 요소다.
+- 상위(종류): [[객체]]. 정의 견줌: 정의가 「…지원하는 객체다」로 끝나 상위어가 객체다. 객체 노트는 언어 일반의 뜻으로 쓴다(scope_note, vault#214).
 
 ## 키워드 출처
 - vault#36 교안 키워드 `js-function`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

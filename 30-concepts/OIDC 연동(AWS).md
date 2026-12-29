@@ -8,6 +8,7 @@ alt_labels: ["OIDC federation", "웹 ID 연동"]
 en_label: "OIDC federation"
 definition: "GitHub Actions 같은 응용이 OIDC 호환 IdP로 AWS에 인증하는 방식이다. 응용은 인증 토큰(JWT)을 받아, AWS 계정의 특정 자원을 쓸 권한을 가진 IAM 역할에 대응하는 AWS 임시 보안 자격 증명으로 바꾼다."
 scope_note: "현재 IAM 사용 설명서는 이 방식을 \"OIDC federation\"이라 부른다. \"웹 ID 연동(web identity federation)\"을 이 개념의 옛 이름으로 둔 것은 설명서 본문에서 확인하지 못했다(확인 필요)."
+broader_generic: ["[[방법]]"]
 prerequisites: ["[[IAM OIDC ID 공급자]]"]
 related: ["[[IAM 역할]]", "[[인증]]"]
 derives_from: ["[[IAM 사용 설명서(AWS)]]"]
@@ -27,6 +28,7 @@ derives_from: ["[[IAM 사용 설명서(AWS)]]"]
 - 먼저 알 것: [[IAM OIDC ID 공급자]]. 정의 견줌: 연동은 AWS 계정과 OIDC IdP 사이의 신뢰를 세우는 IAM OIDC ID 공급자를 전제로 한다.
 - 관련: [[IAM 역할]]. 자료: 정의가 임시 자격 증명이 IAM 역할에 대응한다고 쓴다.
 - 관련: [[인증]]. 자료: 정의가 OIDC로 AWS에 인증한다고 쓴다.
+- 상위(종류): [[방법]]. 정의 견줌: 정의가 「…AWS에 인증하는 방식이다」로 끝나 상위어가 방식(방법)이다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `web-identity-federation`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

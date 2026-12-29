@@ -8,6 +8,7 @@ alt_labels: ["access control", "public 접근(Java)", "public", "public access",
 en_label: "access control"
 definition: "패키지나 클래스의 사용자가 그 구현의 불필요한 세부에 의존하지 않게 하는 Java 언어의 장치다. 접근이 허용되면 그 대상을 접근 가능하다고 한다."
 scope_note: "접근 수준의 목록은 §6.6.1에 있다. protected 접근은 패키지 밖의 규칙(§6.6.2)이 따로 있어 노트를 따로 두었다."
+no_broader: "상위가 될 개념 노트가 없음: 정의의 상위어 「Java 언어의 장치」(mechanism)에 해당하는 노트가 없다."
 related: ["[[인터페이스(Java)]]", "[[클래스]]", "[[protected 접근(Java)]]"]
 derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 ---
@@ -34,6 +35,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 - 관련: [[인터페이스(Java)]]. 자료: §6.6.1이 접근 수식어가 없는 인터페이스 멤버는 모두 암묵적으로 public이라고 정한다. (옛 「public 접근(Java)」에서 옮김)
 - 관련: [[클래스]]. 자료: §6.6.1이 private 멤버 접근을 그 선언을 둘러싼 최상위 클래스나 인터페이스 본문 안으로 한정한다. (옛 「private 접근(Java)」에서 옮김)
 - 관련: [[protected 접근(Java)]]. 자료: §6.6.1이 protected 멤버는 같은 패키지 안에서도 접근할 수 있다고 정해, 패키지 접근보다 넓다. (옛 「패키지 접근(Java)」에서 옮김)
+- 상위 없음: 상위가 될 개념 노트가 없음: 정의의 상위어 「Java 언어의 장치」(mechanism)에 해당하는 노트가 없다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `public-modifier`, `private-modifier`, `package-private-access`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.
