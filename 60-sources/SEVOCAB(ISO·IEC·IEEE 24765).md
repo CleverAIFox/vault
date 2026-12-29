@@ -89,6 +89,29 @@ checked: 2026-12-25
 61. information technology (1), ISO/IEC/IEEE 24765c:2014(https://pascal.computer.org/sev_display/search.action?term=information%20technology): 정보를 얻고 처리하고 저장하고 퍼뜨리는 데 필요한 자원이다.
 62. product management (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=product%20management): 개발 주기 동안 제품의 특성을 정의하고 조정하고 통제하는 일이다.
 63. persona (2), ISO/IEC 25063:2014(https://pascal.computer.org/sev_display/search.action?term=persona): 설계에 가장 많은 정보를 주거나 특정 사용자 요구사항을 잘 보여 주는 사용자 특성을 간결하게 요약해 담은, 한 사용자 유형의 표현이다.
+64. process, ISO/IEC/IEEE 12207:2026, 3.1.45; ISO/IEC/IEEE 15288:2023, 3.27(https://pascal.computer.org/sev_display/search.action?term=process): 입력을 출력으로 바꾸는, 서로 관련되거나 상호작용하는 활동들의 집합이다.
+65. method, A Guide to the Project Management Body of Knowledge (PMBOK Guide), 8th ed.(https://pascal.computer.org/sev_display/search.action?term=method): 성과, 산출물, 결과, 또는 프로젝트 인도물을 이루는 수단이다.
+66. system, ISO/IEC/IEEE 12207:2026, 3.1.61; ISO/IEC 25000:2014, 4.38(https://pascal.computer.org/sev_display/search.action?term=system): 하나 이상의 정해진 목적을 이루도록 짜인, 상호작용하는 요소들의 조합이다.
+67. attribute, ISO/IEC 25000:2014, 4.1(https://pascal.computer.org/sev_display/search.action?term=attribute): 사람이나 자동 수단으로 양적 또는 질적으로 구별할 수 있는, 실체의 고유한 성질이나 특성이다.
+68. measure (noun), ISO/IEC 25000:2014, 4.18; ISO/IEC/IEEE 15939:2017, 3.15(https://pascal.computer.org/sev_display/search.action?term=measure): 측정의 결과로 값이 매겨지는 변수다.
+69. function, ISO/IEC/IEEE 31320-2:2012, 3.1.65(https://pascal.computer.org/sev_display/search.action?term=function): 값이 하나로 정해지는 사상이다.
+70. algorithm, ISO/IEC 2382:2015(https://pascal.computer.org/sev_display/search.action?term=algorithm): 문제를 풀기 위한, 잘 정의된 규칙들의 유한하고 순서 있는 집합이다.
+71. data type, ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=data%20type): 그 부류에 드는 원소들과 그 원소들에 적용할 수 있는 연산으로 특징지어지는, 데이터의 부류다.
+72. state, ISO/IEC/IEEE 24641:2023, 3.1.33(https://pascal.computer.org/sev_display/search.action?term=state): 어느 한 시점에 시스템, 시스템 요소, 기능, 그 밖의 실체를 특징짓는 조건이다.
+73. organization, ISO/IEC/IEEE 12207:2026, 3.1.41; ISO/IEC/IEEE 15288:2023, 3.25(https://pascal.computer.org/sev_display/search.action?term=organization): 목표를 이루려고 책임, 권한, 관계를 갖춘 자기 기능을 가진 사람이나 사람의 집단이다.
+74. command, ISO/IEC/IEEE 26514:2022, 3.1.11(https://pascal.computer.org/sev_display/search.action?term=command): 컴퓨터 시스템에 입력해 동작을 시작하게 하거나 컴퓨터 프로그램의 실행에 영향을 줄 수 있는 표현이다.
+75. identifier, ISO/IEC 10746-2:2009, 12.2(https://pascal.computer.org/sev_display/search.action?term=identifier): 주어진 이름 붙이기 맥락에서 모호하지 않은 이름이다.
+76. data format, ISO/IEC/IEEE 24765d:2015(https://pascal.computer.org/sev_display/search.action?term=data%20format): 주고받거나 저장하고 다시 꺼낼 데이터를 위해 정해 둔 배치와 부호화다.
+77. interface, ISO/IEC/IEEE 12207:2026, 3.1.33; ISO/IEC/IEEE 15288:2023, 3.20(https://pascal.computer.org/sev_display/search.action?term=interface): 논리적이거나 물리적인(또는 둘 다인) 시스템 요소나 소프트웨어 시스템 요소 둘 이상이 만나 서로 작용하거나 통신하는 지점이다.
+78. service, ISO/IEC TS 25011:2017, 3.3.1; ISO/IEC 23531:2020, 3.5(https://pascal.computer.org/sev_display/search.action?term=service): 사용자가 이루려는 결과를 쉽게 해 사용자에게 가치를 전달하는 수단이다.
+79. computer program, ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=computer%20program): 컴퓨터 하드웨어가 계산 기능이나 제어 기능을 수행하게 하는, 컴퓨터 명령과 데이터 정의의 조합이다.
+80. module, ISO/IEC 19506:2012, 4(https://pascal.computer.org/sev_display/search.action?term=module): 프로그램에서 논리적으로 떼어 낼 수 있는 부분이다.
+81. data item, ISO/IEC 25024:2015, 4.9(https://pascal.computer.org/sev_display/search.action?term=data%20item): 어떤 맥락 안에서 정의, 식별, 허용 값과 그 밖의 정보를 성질들의 집합으로 지정한, 데이터의 가장 작은 식별 단위다.
+82. file, ISO/IEC 2382:2015(https://pascal.computer.org/sev_display/search.action?term=file): 한 단위로 저장되거나 처리되는, 이름 붙은 레코드들의 집합이다.
+83. document, ISO/IEC/IEEE 15289:2019, 3.1.10(https://pascal.computer.org/sev_display/search.action?term=document): 사람이 쓰도록 고유하게 식별한 정보의 단위다.
+84. standard, ISO/IEC/IEEE 24765h:2019(https://pascal.computer.org/sev_display/search.action?term=standard): 권위, 관습, 일반적 합의로 본보기나 예로 세운 문서다.
+85. programming language, ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=programming%20language): 컴퓨터 프로그램을 표현하는 데 쓰는 언어다.
+86. activity, ISO/IEC/IEEE 12207:2026, 3.1.3; ISO/IEC/IEEE 15288:2023, 3.3(https://pascal.computer.org/sev_display/search.action?term=activity): 한 프로세스를 이루는, 서로 밀접한 작업들의 집합이다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -117,3 +140,4 @@ checked: 2026-12-25
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[변수]], [[상수]], [[연산자]], [[강화학습]], [[인터프리터]], [[상속]], [[통합 개발 환경]], [[캡슐화]], [[추상화]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[데이터]], [[정보]], [[단언]], [[소스 코드]], [[진입점]], [[객체 합성]], [[초기화]], [[컴파일러]], [[컴파일]], [[소프트웨어 도구]], [[프로그래밍]], [[큐]], [[마스크(비트·문자 패턴)]], [[모니터링]], [[바이트(단위)]], [[유스케이스]], [[단위 테스트]], [[요구사항 분석]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[인수 기준]], [[사용자 인터페이스]], [[메타데이터]], [[실행 환경]], [[언어]], [[확률]], [[소프트웨어 공학]], [[자료구조]], [[자연어]], [[통사론]], [[순서도]], [[기술 표준]], [[사용자 경험]], [[컴퓨터 과학]], [[컴퓨터 네트워크]], [[정보 기술]], [[제품 관리]], [[페르소나]]
+- vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[프로세스]], [[방법]], [[시스템]], [[속성]], [[척도]], [[함수(수학)]], [[알고리즘]], [[자료형]], [[상태]], [[조직]], [[명령]], [[식별자]], [[데이터 형식]], [[인터페이스]], [[서비스]], [[컴퓨터 프로그램]], [[소프트웨어 모듈]], [[데이터 항목]], [[파일]], [[문서]], [[표준]], [[프로그래밍 언어]], [[활동]]
