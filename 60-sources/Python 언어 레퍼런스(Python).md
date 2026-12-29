@@ -31,8 +31,10 @@ checked: 2026-12-28
 7. 7.6. The return statement(https://docs.python.org/3/reference/simple_stmts.html#the-return-statement): return 문이 현재 함수 호출을 떠날 때 남기는 값으로, 식 목록이 있으면 그 평가 결과이고 없으면 None이다.
 8. 2.1.3. Comments(https://docs.python.org/3/reference/lexical_analysis.html#comments): 문자열 리터럴에 속하지 않은 해시 문자(#)로 시작해 물리적 줄 끝에서 끝나는, 문법이 무시하는 글이다.
 9. 3.3.1. Basic customization: object.__del__(https://docs.python.org/3/reference/datamodel.html#object.__del__): 인스턴스가 곧 파괴되려 할 때 불리는 메서드로, 파이널라이저라고도 하고 (부정확하게) 소멸자라고도 한다.
+10. 1. Introduction; 1.1 Alternate Implementations(https://docs.python.org/3/reference/introduction.html#alternate-implementations): 언어 레퍼런스가 기술하는 Python 언어를 실제로 구현한 것이다. 구현체마다 여러 내장 모듈과 표준 모듈을 갖추며, 같은 언어라도 구현체마다 다르게 동작할 수 있다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[정수(Python)]], [[예외(Python)]], [[복소수(Python)]], [[식별자(Python)]], [[리터럴(Python)]], [[키워드(Python)]], [[반환값(Python)]], [[주석(Python)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[__del__(Python)]]
+- vault#36 5단계, 미룬 키워드에서 정의 근거로 더 쓴 개념 노트: [[Python 구현체]]

@@ -44,9 +44,12 @@ checked: 2026-12-28
 20. Built-in functions: property(https://docs.python.org/3/library/functions.html#property): 속성 값을 얻는 함수(fget), 설정하는 함수(fset), 지우는 함수(fdel)로 관리되는 속성이다.
 21. pickle — Python object serialization (Warning; Security considerations)(https://docs.python.org/3/library/pickle.html#pickle-security): 악의적으로 만든 pickle 데이터를 언피클링(역직렬화)하면 임의 코드가 실행될 수 있다는, pickle 모듈의 안전하지 않은 점이다. 그래서 믿는 데이터만 언피클링해야 한다.
 22. decimal — Decimal fixed-point and floating-point arithmetic(https://docs.python.org/3/library/decimal.html#module-decimal): 빠르고 정확하게 반올림되는 10진 부동소수점 산술을 지원하는 Python 모듈이다.
+23. Built-in Types, String Methods(str.format 포함)(https://docs.python.org/3/library/stdtypes.html#string-methods): Python 문자열 서식 연산으로, 두 갈래가 있다. str.format()은 문자열 안의 치환 필드(중괄호로 둘러싼 자리)를 대응하는 인자의 문자열 값으로 바꾼 사본을 돌려주며 융통성이 크다. C printf 방식은 다룰 수 있는 형이 좁고 바르게 쓰기 조금 더 어렵지만 흔히 더 빠르다.
+24. collections.abc — Abstract Base Classes for Containers, class collections.abc.Collection(https://docs.python.org/3/library/collections.abc.html#collections.abc.Collection): 크기를 알 수 있고 반복할 수 있는 컨테이너 클래스를 위한 추상 기반 클래스(ABC)다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[내장 함수(Python)]], [[문자열(Python)]], [[None(Python)]], [[집합(Python)]], [[튜플(Python)]], [[sys 모듈]], [[range(Python)]], [[enumerate(Python)]], [[zip(Python)]], [[math 모듈]], [[datetime 모듈]], [[Counter(Python)]], [[__main__ 검사(Python)]], [[불리언(Python)]], [[timedelta(Python)]], [[최빈값]], [[중앙값]], [[산술 평균]], [[분산(통계)]], [[프로퍼티(Python)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[pickle 역직렬화 코드 실행(Python)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[decimal 모듈]]
+- vault#36 5단계, 미룬 키워드에서 정의 근거로 더 쓴 개념 노트: [[문자열 포맷팅(Python)]], [[Collection(Python)]]

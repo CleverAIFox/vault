@@ -8,6 +8,7 @@ alt_labels: ["str", "문자열형"]
 en_label: "str"
 definition: "Python에서 텍스트 데이터를 다루는 str 객체로, 유니코드 코드 포인트의 불변 시퀀스다."
 broader_generic: ["[[시퀀스]]"]
+related: ["[[문자열 포맷팅(Python)]]"]
 derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 ---
 # 문자열(Python)
@@ -19,6 +20,7 @@ derives_from: ["[[Python 표준 라이브러리 문서(Python)]]"]
 
 ## 관계
 - 상위(종류): [[시퀀스]]. 자료: 문서가 'Strings are immutable sequences'라고 적는다.
+- 관련: [[문자열 포맷팅(Python)]]. 자료: String Methods 절이 문자열(str)이 두 방식의 문자열 포맷팅을 지원한다고 적는다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `string-type`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

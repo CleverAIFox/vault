@@ -8,7 +8,7 @@ alt_labels: ["Vega-Lite type", "temporal(Vega-Lite)"]
 en_label: "data type (Vega-Lite)"
 definition: "필드를 지정한 Vega-Lite 채널 정의가 측정 수준에 따라 기술해야 하는, 인코딩되는 데이터의 유형이다. quantitative, temporal, ordinal, nominal, geojson이 있다."
 no_broader: "정의의 상위어 「데이터의 유형」은 측정 수준(quantitative, nominal 등)으로, 원소와 연산으로 특징짓는 자료형과 뜻이 달라 잇지 않는다. 채널 정의의 부분이라는 상위 개념 노트(Vega-Lite 채널 정의)도 없다."
-related: ["[[인코딩(Vega-Lite)]]"]
+related: ["[[인코딩(Vega-Lite)]]", "[[날짜·시간 변수]]"]
 derives_from: ["[[Vega-Lite 문서(Vega)]]"]
 ---
 # 자료형(Vega-Lite)
@@ -28,3 +28,4 @@ derives_from: ["[[Vega-Lite 문서(Vega)]]"]
 ## 관계
 - 관련: [[인코딩(Vega-Lite)]]. 자료: Encoding 문서가 'the channel’s field definition must describe the field name and its data type'이라고 적는다.
 - 상위 없음: 정의의 상위어 「데이터의 유형」은 측정 수준(quantitative, nominal 등)으로, 원소와 연산으로 특징짓는 자료형과 뜻이 달라 잇지 않는다. 채널 정의의 부분이라는 상위 개념 노트(Vega-Lite 채널 정의)도 없다.
+- 관련: [[날짜·시간 변수]]. 자료: Vega-Lite 문서가 temporal을 날짜·시각 값을 받는 데이터 유형으로 적어, 같은 종류의 값을 채널 쪽에서 부르는 이름이다.
