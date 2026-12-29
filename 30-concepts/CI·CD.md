@@ -8,7 +8,7 @@ alt_labels: ["CI/CD", "지속적 통합·지속적 전달", "지속적 통합", 
 en_label: "CI/CD"
 definition: "변경을 적어도 하루에 한 번 공동 코드베이스에 합쳐 자동으로 빌드·시험하고(CI), 그 결과를 언제든 운영에 내보낼 수 있는 상태로 지키는(CD) DevOps의 실무."
 scope_note: "CD는 보통 지속적 전달을 뜻한다. 모든 변경이 자동으로 운영에 나가는 지속적 배포와 구별한다."
-no_broader: "정의가 「DevOps의 실무」라 하나, 노트가 이미 지속적 통합은 DevOps 밖(XP, Fowler)에도 있어 부분 관계로 두지 않는다고 정했다(vault#214). 「실무(practice)」에 해당하는 노트도 없다."
+broader_generic: ["[[실무]]"]
 related: ["[[상태 검사]]", "[[워크플로(GitHub Actions)]]", "[[MLOps]]", "[[DevOps]]"]
 derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "[[DevOps 개념과 과제 조사(Leite)]]"]
 ---
@@ -35,7 +35,7 @@ derives_from: ["[[지속적 통합(Fowler)]]", "[[지속적 전달(Fowler)]]", "
 - 관련: [[MLOps]]. 자료: MLOps 정의가 CI/CD 자동화를 원칙으로 둔다(기존 관계)
 - 관련: [[상태 검사]]. 자료: GitHub 용어집이 상태 검사의 예로 지속적 통합 빌드를 든다
 - 관련: [[워크플로(GitHub Actions)]]. 정의 견줌: 워크플로는 설정할 수 있는 자동 과정이고, CI·CD의 자동 빌드·시험을 돌리는 데 쓴다. GitHub 문서의 CI/CD 표현은 이번에 확인하지 않아 정의 견줌으로 둔다
-- 상위 없음: 정의가 「DevOps의 실무」라 하나, 노트가 이미 지속적 통합은 DevOps 밖(XP, Fowler)에도 있어 부분 관계로 두지 않는다고 정했다(vault#214). 「실무(practice)」에 해당하는 노트도 없다.
+- 상위(종류): [[실무]]. 정의 견줌: 정의가 「…지키는(CD) DevOps의 실무」로 끝나 상위어가 실무다. DevOps의 부분으로 두지 않은 vault#214 결정은 그대로다.
 
 ## 관련
 - [[DevOps]], [[MLOps]]

@@ -8,7 +8,7 @@ alt_labels: ["iteration statement", "기본 for 문(Java)", "basic for statement
 en_label: "iteration statement"
 definition: "while 문, do 문, for 문을 함께 이르는 Java 문(statement)의 갈래다."
 scope_note: "JLS는 이 이름을 continue 문 절에서 정의한다. for 문에는 기본 for 문과 향상된 for 문이 모두 든다(§14.14)."
-no_broader: "상위가 될 개념 노트가 없음: 정의의 상위어 「Java 문」 노트(문(Java))가 없고, 구문 노트는 Python 정의라 잇지 않는다."
+broader_generic: ["[[문(Java)]]"]
 prerequisites: ["[[배열(Java)]]"]
 related: ["[[break 문(Java)]]", "[[이터러블]]"]
 derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
@@ -37,7 +37,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 - 관련: [[break 문(Java)]]. 자료: §14.15가 레이블 없는 break 문은 가장 안쪽의 switch, while, do, for 문으로 제어를 넘긴다고 정한다.
 - 먼저 알 것: [[배열(Java)]]. 자료: §14.14.2가 식의 자료형이 배열 자료형이거나 Iterable의 하위 자료형이어야 한다고 정한다. (옛 「향상된 for 문(Java)」에서 옮김)
 - 관련: [[이터러블]]. 정의 견줌: 향상된 for 문이 도는 대상인 Iterable은 원소를 하나씩 돌려주는 객체라는 점에서 이터러블과 같은 생각이다. (옛 「향상된 for 문(Java)」에서 옮김)
-- 상위 없음: 상위가 될 개념 노트가 없음: 정의의 상위어 「Java 문」 노트(문(Java))가 없고, 구문 노트는 Python 정의라 잇지 않는다.
+- 상위(종류): [[문(Java)]]. 정의 견줌: 정의가 「while 문, do 문, for 문을 함께 이르는 Java 문(statement)의 갈래다」라 상위어가 Java 문이다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `loop-statement`, `for-loop`, `enhanced-for-loop`, `continue-statement`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

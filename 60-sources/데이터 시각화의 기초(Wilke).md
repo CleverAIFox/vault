@@ -36,7 +36,9 @@ checked: 2026-12-29
 11. 18.1 Partial transparency and jittering(https://clauswilke.com/dataviz/overlapping-points.html#partial-transparency-and-jittering): 점을 부분적으로 투명하게 그려, 겹친 점이 더 어둡게 보이고 점의 명암이 그 위치의 점 밀도를 나타내게 하는 처리다.
 12. 18.1 Partial transparency and jittering(https://clauswilke.com/dataviz/overlapping-points.html#partial-transparency-and-jittering): 점마다 작은 흔들림(jitter)을 더해, 그래프의 메시지를 크게 왜곡하지 않고 겹친 점이 더 잘 보이게 하는 처리다.
 13. 18.3 Contour lines(https://clauswilke.com/dataviz/overlapping-points.html#contour-lines): 그래프 영역 전체의 점 밀도를 추정하고 밀도가 다른 영역을 등고선으로 나타내는 처리다. 점 밀도가 x와 y 두 방향으로 천천히 바뀔 때 잘 맞는다.
+14. 1 Introduction; 2 Visualizing data: Mapping data onto aesthetics(https://clauswilke.com/dataviz/aesthetic-mapping.html): 데이터 값을 결과 그래픽의 정량화할 수 있는 특징(미적 요소)에 대응시킨 그래픽으로, 무엇보다 데이터를 정확히 전해야 한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 5단계, 미룬 키워드).
 - [[막대 그래프]], [[그림 제목]], [[추정치(통계)]], [[점 그래프]], [[눈 그림(데이터 시각화)]], [[날짜·시간 변수]], [[오차 막대]], [[겹침 처리 기법]], [[함수 곡선 적합]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[데이터 시각화]]

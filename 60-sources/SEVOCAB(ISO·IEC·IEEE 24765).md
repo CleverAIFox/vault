@@ -122,6 +122,13 @@ checked: 2026-12-29
 93. crash (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=crash): 컴퓨터 시스템이나 구성 요소의 갑작스럽고 완전한 실패다.
 94. restart point (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=restart%20point): 장애 뒤에 실행을 다시 시작할 수 있는 컴퓨터 프로그램 안의 지점이다. 동의어: rescue point.
 95. 같은 날 orphan 검색은 orphan page(ISO/IEC/IEEE 23026:2023, 3.1.18, 다른 쪽에서 링크가 없는 웹 쪽)만 돌려주었고, in-doubt 검색은 결과가 없었다.
+96. operation (2), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=operation): 프로그래밍에서, 컴퓨터 시스템이 수행할 수 있는 정해진 동작이다.
+97. technique (1), ISO/IEC 25001:2014, 4.5(https://pascal.computer.org/sev_display/search.action?term=technique): 특정 활동을 해내는 데 필요한 방법과 기술(skill)이다.
+98. practice (2), ISO/IEC 33202:2024, 3.20(https://pascal.computer.org/sev_display/search.action?term=practice): 특정 목적을 이루는 데 이바지하는, 활동을 일관되게 수행하는 방식이다.
+99. control flow diagram (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=control%20flow%20diagram): 시스템이나 프로그램이 실행되는 동안 연산이 수행될 수 있는 모든 순서의 집합을 그린 도표다.
+100. architectural style (2), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=architectural%20style): 구조적 성질과 의미적 성질을 함께 지녀 서로 관련된 시스템 부류를 특징지은 것이다. 파이프와 필터, 계층, 규칙 기반 시스템, 블랙보드가 그 예다.
+101. release (4), IEEE 828-2012, 2.1(https://pascal.computer.org/sev_display/search.action?term=release): 더 넓은 공동체에 공식적으로 내놓은 소프트웨어 판이다.
+102. server (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=server): 클라이언트에 서비스를 제공하는 하드웨어 시스템이나 소프트웨어 프로그램이다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -152,3 +159,4 @@ checked: 2026-12-29
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[인수 기준]], [[사용자 인터페이스]], [[메타데이터]], [[실행 환경]], [[언어]], [[확률]], [[소프트웨어 공학]], [[자료구조]], [[자연어]], [[통사론]], [[순서도]], [[기술 표준]], [[사용자 경험]], [[컴퓨터 과학]], [[컴퓨터 네트워크]], [[정보 기술]], [[제품 관리]], [[페르소나]]
 - vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[프로세스]], [[방법]], [[시스템]], [[속성]], [[척도]], [[함수(수학)]], [[알고리즘]], [[자료형]], [[상태]], [[조직]], [[명령]], [[식별자]], [[데이터 형식]], [[인터페이스]], [[서비스]], [[컴퓨터 프로그램]], [[소프트웨어 모듈]], [[데이터 항목]], [[파일]], [[문서]], [[표준]], [[프로그래밍 언어]], [[활동]]
 - vault#239에서 정의 근거로 더 쓴 개념 노트: [[내결함성]], [[복구]], [[체크포인트]], [[재시작 지점]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[연산(프로그래밍)]], [[기법]], [[실무]], [[제어 흐름도]], [[아키텍처 스타일]], [[릴리스]], [[서버]]

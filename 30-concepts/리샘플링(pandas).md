@@ -6,7 +6,7 @@ subject: ["ccs/information-systems"]
 tags: []
 en_label: "resampling (pandas)"
 definition: "빈도 변환(예: 초 단위 데이터를 5분 단위 데이터로 바꾸기) 중에 pandas가 수행하는 연산이다. resample()은 시간 기반 groupby 뒤에 각 그룹에 축약 메서드를 적용한다."
-no_broader: "정의의 상위어 「연산」에 해당하는 개념 노트가 없다."
+broader_generic: ["[[연산(프로그래밍)]]"]
 related: ["[[그룹 집계(pandas)]]"]
 derives_from: ["[[pandas 문서(pandas)]]"]
 ---
@@ -22,7 +22,7 @@ derives_from: ["[[pandas 문서(pandas)]]"]
 
 ## 관계
 - 관련: [[그룹 집계(pandas)]]. 자료: pandas 문서가 resample()을 시간 기반 groupby라고 적는다.
-- 상위 없음: 정의의 상위어 「연산」에 해당하는 개념 노트가 없다.
+- 상위(종류): [[연산(프로그래밍)]]. 정의 견줌: 정의가 「…pandas가 수행하는 연산이다」로 끝나 상위어가 연산이다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `resampling`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

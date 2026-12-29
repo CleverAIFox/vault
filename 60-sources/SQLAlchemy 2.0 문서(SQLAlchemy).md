@@ -27,7 +27,9 @@ checked: 2026-12-28
 3. Connection Pooling(https://docs.sqlalchemy.org/en/20/core/pooling.html#module-sqlalchemy.pool): 오래 유지되는 연결을 메모리에 두어 효율적으로 다시 쓰고, 응용이 동시에 쓸 수 있는 연결의 총수를 관리하게 하는 표준 기법이다.
 4. Overview(https://docs.sqlalchemy.org/en/20/intro.html#overview): SQLAlchemy Core 위에 세워, 데이터베이스 스키마에 대응시킨 도메인 객체 모델로 작업하는 수단을 주는 SQLAlchemy의 구성 요소다.
 5. Glossary: relationship(https://docs.sqlalchemy.org/en/20/glossary.html#term-relationship): 매핑된 두 클래스를 잇는 단위로, 데이터베이스의 두 테이블 사이의 어떤 관계에 대응한다.
+6. Overview(https://docs.sqlalchemy.org/en/20/intro.html): 데이터베이스와 Python으로 작업하기 위한 포괄적인 도구 모음으로, 따로 또는 함께 쓸 수 있는 여러 기능 영역을 가지며 가장 중요한 앞면 부분은 ORM과 Core다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36).
 - [[세션(SQLAlchemy)]], [[엔진(SQLAlchemy)]], [[연결 풀]], [[ORM(SQLAlchemy)]], [[관계(SQLAlchemy ORM)]]
+- vault#36에서 정의 근거로 더 쓴 개념 노트: [[SQLAlchemy]]
