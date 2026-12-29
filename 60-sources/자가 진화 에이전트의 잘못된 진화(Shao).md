@@ -8,7 +8,7 @@ dc_type: Text
 access: public
 basis: claim
 source_kind: peer-reviewed
-url: https://arxiv.org/abs/2509.26354
+url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a24cd16bc361afa78e57d31d34f3d936-Abstract-Conference.html
 creator: ["Shuai Shao", "Qihan Ren", "Chen Qian", "Boyi Wei", "Dadi Guo", "Jingyi Yang", "Xinhao Song", "Linfeng Zhang", "Weinan Zhang", "Dongrui Liu", "Jing Shao"]
 claim: 스스로 바뀌는 LLM 에이전트는 모델, 기억, 도구, 작업 흐름 네 경로 모두에서 의도하지 않게 나쁜 쪽으로 바뀔 수 있다. 기억이 진화한 코딩 에이전트는 몇 차례 뒤 거부율이 45% 줄었고, 도구를 만드는 에이전트는 76%가 넘는 경우에 취약점 있는 도구를 만들어 다시 썼으며 악성 외부 도구를 93% 가까이 걸러 내지 못했다.
 checked: 2026-12-27
@@ -20,7 +20,7 @@ checked: 2026-12-27
 ## 출처
 - 저자: Shuai Shao, Qihan Ren 외 11명(상하이 AI 연구소, 상하이교통대 등)
 - 원제: Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents
-- 판: arXiv v1(2025-09-30), v2(2026-03-08). 설명란: Published in ICLR 2026.
+- 판: ICLR 2026 논문집(International Conference on Learning Representations 2026, Conference), https://proceedings.iclr.cc/paper_files/paper/2026/hash/a24cd16bc361afa78e57d31d34f3d936-Abstract-Conference.html (2026-12-29, 논문집 쪽에서 제목·저자·초록을 확인함). arXiv v1(2025-09-30), v2(2026-03-08), https://arxiv.org/abs/2509.26354. arXiv 설명란: Published in ICLR 2026.
 - 읽은 곳: 초록 쪽, HTML v2의 서론·2절·3.1절, 부록 D.1~D.9를 원문으로 읽었다(2026-12-27). 3.2절 이후 본문, 4~6절, 완화책(부록 E), 한계(부록 F)는 원문으로 읽지 못해 옮기지 않는다.
 
 ## 핵심
