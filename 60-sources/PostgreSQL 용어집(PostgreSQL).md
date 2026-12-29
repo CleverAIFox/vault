@@ -11,7 +11,7 @@ source_kind: official-docs
 url: https://www.postgresql.org/docs/current/glossary.html
 creator: ["PostgreSQL Global Development Group"]
 claim: PostgreSQL 공식 문서의 용어집은 트랜잭션, 잠금, 튜플(행), 열, 뷰, 테이블, 스키마, 데이터베이스, 조인, 기본 키, 외래 키, ACID 같은 데이터베이스 용어의 뜻을 정한다.
-checked: 2026-12-28
+checked: 2026-12-29
 ---
 # PostgreSQL 용어집(PostgreSQL)
 
@@ -20,6 +20,7 @@ checked: 2026-12-28
 ## 출처
 - PostgreSQL Global Development Group, PostgreSQL 19 문서, 부록 「Glossary」.
 - 읽은 곳: https://www.postgresql.org/docs/current/glossary.html (2026-12-28. 보조 에이전트가 읽고 보고한 뒤, 쪽을 직접 받아 항목 원문을 대조했다)
+- 읽은 곳: 2026-12-29
 
 ## 핵심
 1. Transaction: 하나의 원자적 명령처럼 움직여야 하는 명령들의 묶음. 모두 성공하거나 모두 실패하며, 끝나기 전에는(격리 수준에 따라서는 그 뒤에도) 다른 세션에서 효과가 보이지 않는다.
@@ -45,6 +46,9 @@ checked: 2026-12-28
 21. Instance (Database server: See Instance)(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-INSTANCE): 공통 공유 메모리 영역으로 통신하는 백엔드 프로세스와 보조 프로세스의 묶음이다. postmaster 프로세스 하나가 인스턴스를 관리하고, 인스턴스 하나는 데이터베이스 클러스터 하나와 그 안의 모든 데이터베이스를 관리한다.
 22. Key(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-KEY): 테이블이나 다른 관계 안의 행을, 그 관계의 속성 하나 이상에 담긴 값으로 식별하는 수단이다.
 23. Relation(https://www.postgresql.org/docs/current/glossary.html): 수학에서 관계는 튜플의 집합이고, 「관계형 데이터베이스」라는 말의 관계도 이 뜻이다. PostgreSQL에서는 흔히 이름과, 정해진 순서로 정의된 속성들의 목록을 가진 SQL 객체를 뜻하는 말로 쓰며, 테이블, 시퀀스, 뷰, 외래 테이블, 구체화된 뷰, 복합 자료형, 인덱스가 모두 이 뜻의 관계다.
+24. Checkpoint(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-CHECKPOINT): WAL 순서의 한 지점으로, 그 앞에 공유 메모리에서 바뀐 정보가 힙과 인덱스 데이터 파일에 모두 반영됐음이 보장되는 곳이다. 그 지점을 표시하려고 체크포인트 레코드를 WAL에 쓰고 내린다. 그 지점에 이르는 일 자체도 체크포인트라 한다. 정해진 시간이 지나거나 일정량의 기록이 쓰이면 시작되고, CHECKPOINT 명령으로도 부를 수 있다.
+25. Savepoint(https://www.postgresql.org/docs/current/glossary.html#GLOSSARY-SAVEPOINT): 트랜잭션 단계의 순서 안에 둔 특별한 표시로, 그 뒤의 데이터 변경을 그 시점으로 되돌릴 수 있다.
+26. 함께 읽은 곳: 28.5 WAL Configuration(https://www.postgresql.org/docs/current/wal-configuration.html): 크래시가 나면 크래시 복구 절차는 가장 새 체크포인트 레코드를 보고 REDO를 시작할 WAL의 지점(redo record)을 정한다. 그 앞의 데이터 파일 변경은 이미 디스크에 있음이 보장된다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
@@ -52,3 +56,4 @@ checked: 2026-12-28
 - vault#36 2차에서 정의 근거로 더 쓴 개념 노트: [[SELECT 문]], [[윈도 함수]], [[트리거(데이터베이스)]], [[인덱스(데이터베이스)]], [[널(SQL)]], [[롤(데이터베이스)]], [[제약 조건(데이터베이스)]], [[세션(데이터베이스)]], [[인스턴스(PostgreSQL)]]
 - vault#224에서 정의 근거로 더 쓴 개념 노트: [[키(데이터베이스)]]
 - vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[관계(데이터베이스)]]
+- vault#239: 개념 [[체크포인트]]의 「헷갈리기 쉬운 것」(PostgreSQL의 WAL 체크포인트와 세이브포인트).

@@ -11,7 +11,7 @@ source_kind: standard
 url: https://csrc.nist.gov/glossary
 creator: ["NIST Computer Security Resource Center"]
 claim: NIST CSRC 용어집은 FIPS, NIST SP, CNSSI 같은 표준 문서의 보안 용어 정의를 모아 용어마다 출처 문서와 함께 싣는다.
-checked: 2026-12-28
+checked: 2026-12-29
 ---
 # NIST CSRC 용어집(NIST)
 
@@ -20,6 +20,7 @@ checked: 2026-12-28
 ## 출처
 - NIST Computer Security Resource Center, Glossary. 용어 쪽 주소는 https://csrc.nist.gov/glossary/term/<용어> 꼴이다. 개념 노트에는 용어 쪽에서 맨 앞에 실린 정의와 그 출처 표준을 적는다.
 - 읽은 곳: 용어별 쪽(2026-12-28, 보조 에이전트가 읽고 보고). 「signature-based detection」 쪽은 없었다(404).
+- 읽은 곳: 아래 각 용어 쪽(2026-12-29 직접 받아 읽음). NIST SP 800-113 원문(https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-113.pdf) 3.3절도 읽음(2026-12-29).
 
 ## 핵심
 1. authentication (FIPS 200): 사용자, 프로세스, 장치의 신원을 확인하는 일. 흔히 자원 접근을 허락하기 전에 거친다.
@@ -54,6 +55,9 @@ checked: 2026-12-28
 30. privilege, CNSSI 4009-2022 (NIST SP 800-162에서 고쳐 씀)(https://csrc.nist.gov/glossary/term/privilege): 실체에 주어지면, 그렇지 않으면 제한되는 객체, 상태, 자원에 그 실체가 접근하거나 인가받을 수 있게 하는 권리다.
 31. attack, CNSSI 4009-2022 (NIST IR 8401에서 인용)(https://csrc.nist.gov/glossary/term/attack): 정보 시스템 자원이나 정보 자체를 수집하거나, 방해하거나, 거부하거나, 저하시키거나, 파괴하려 하는 모든 종류의 악의적 활동이다.
 32. installation (NISTIR 8011 Vol. 3)(https://csrc.nist.gov/glossary/term/installation): 설치 프로그램을 실행해 소프트웨어를 적재하는 것, 운영체제의 소프트웨어 디렉터리에 소프트웨어를 올리는 것, 설치 프로그램이나 디렉터리 등록 없이 실행 가능한 소프트웨어를 실행할 수 있는 매체에 두는 것, 그 밖에 실행 가능한 소프트웨어 파일을 CPU에 적재할 수 있게 하는 모든 동작(소프트웨어를 내려받는 웹사이트 열람, 첨부 파일 열기 등) 가운데 어느 하나다.
+33. fault tolerance, CNSSI 4009-2022(NIST SP 1500-1r2에서 고쳐 씀)(https://csrc.nist.gov/glossary/term/fault_tolerance): 시스템의 구성 요소 하나 이상이 실패해도 시스템이 계속 돌아가는 능력이다. 같은 쪽의 다른 정의(NISTIR 8202)는 구성 요소가 실패해도 제대로 동작하게 하는 시스템의 성질이라고 적는다.
+34. fault tolerant, NIST SP 800-160 Vol. 2 Rev. 1(NIST SP 800-82r3에서)(https://csrc.nist.gov/glossary/term/fault_tolerant): 시스템에 대해, 하드웨어나 소프트웨어 결함이 있어도 맡은 기능을 계속 올바르게 실행하는 능력을 내장한 것이다.
+35. high availability, NIST SP 800-113(https://csrc.nist.gov/glossary/term/high_availability): 장치나 구성 요소가 멈춘 동안에도 가용성을 보장하는 장애 조치(failover) 기능이다. 이 정의는 SP 800-113 3.3절이 SSL VPN 제품의 흔한 기능을 나열하며 적은 것이다. 같은 절은 확장성이 여러 SSL VPN 장치에 부하를 나눠 고가용성과 함께 묶이는 일이 많다고 적는다. 일반 정의가 아니라 SSL VPN 맥락의 정의다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
