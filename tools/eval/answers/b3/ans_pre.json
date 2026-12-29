@@ -1,0 +1,68 @@
+{
+ "answers": [
+  {
+   "id": "b3-q1",
+   "answer": "노트에 없음. 노트에 React의 props와 state를 다루는 노트가 없다.",
+   "notes_used": []
+  },
+  {
+   "id": "b3-q2",
+   "answer": "노트에 없음. 노트에 React 훅을 다루는 노트가 없다.",
+   "notes_used": []
+  },
+  {
+   "id": "b3-q3",
+   "answer": "노트에 없음. git commit --amend는 노트에 없다. 노트에는 커밋이 Git 이력의 한 점이고, 커밋할 때 인덱스 상태로 새 커밋을 만들고 HEAD를 그 커밋으로 옮긴다는 설명만 있다.",
+   "notes_used": [
+    "커밋(Git)",
+    "git reset"
+   ]
+  },
+  {
+   "id": "b3-q4",
+   "answer": "노트에 없음. Conventional Commits와 Semantic Versioning의 대응은 노트에 없다. 노트에는 커밋 메시지가 변경을 설명하는 로그 메시지이며 50자 이하 제목 줄과 빈 줄 뒤 본문을 권장한다는 설명만 있다.",
+   "notes_used": [
+    "커밋 메시지"
+   ]
+  },
+  {
+   "id": "b3-q5",
+   "answer": "노트에 없음. 노트에 Java의 var(지역 변수 자료형 추론)를 다루는 내용이 없다.",
+   "notes_used": []
+  },
+  {
+   "id": "b3-q6",
+   "answer": "노트에 없음. 노트에 JVM 스택과 스택 프레임을 다루는 노트가 없다.",
+   "notes_used": []
+  },
+  {
+   "id": "b3-q7",
+   "answer": "final 변수는 한 번만 값을 대입받을 수 있는 변수다. final 변수가 객체 참조를 담으면 변수는 늘 같은 객체를 가리키지만, 그 객체의 상태(내용)는 바뀔 수 있다. 상수 변수(constant variable)는 기본 자료형이나 String 자료형이면서 상수식으로 초기화된 final 변수로, final 변수보다 좁은 개념이다(Java 언어 명세 §4.12.4).",
+   "notes_used": [
+    "final 변수(Java)",
+    "Java 언어 명세 SE 21(Oracle)",
+    "상수"
+   ]
+  },
+  {
+   "id": "b3-q8",
+   "answer": "노트에 없음. 노트에 Redux의 스토어와 액션을 다루는 노트가 없다.",
+   "notes_used": []
+  },
+  {
+   "id": "b3-q9",
+   "answer": "노트에 없음. CSS 노트는 CSS를 웹 페이지가 어떻게 보일지 제어하는 선언형 언어로 정의할 뿐, position의 relative, absolute, fixed 차이는 노트에 없다.",
+   "notes_used": [
+    "CSS"
+   ]
+  },
+  {
+   "id": "b3-q10",
+   "answer": "노트는 KISA 안내서와 박해룡 지침을 근거로, 관리자가 비밀번호를 여러 번의 일방향 해시함수로 저장하고 함께 쓰는 솔트를 안전하게 저장해야 한다고 적는다. 그러나 암호화 대신 해시를 쓰는 까닭과 솔트가 정확히 어떤 역할을 하는지(예: 같은 비밀번호의 해시를 다르게 만드는 것)는 노트에 없다.",
+   "notes_used": [
+    "비밀번호 선택 및 이용 안내서(KISA)",
+    "안전한 비밀번호 지침(박해룡)"
+   ]
+  }
+ ]
+}

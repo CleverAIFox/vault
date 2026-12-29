@@ -1,0 +1,66 @@
+{
+ "answers": [
+  {
+   "id": "b1-q1",
+   "answer": "노트에 없음",
+   "notes_used": []
+  },
+  {
+   "id": "b1-q2",
+   "answer": "노트에 없음",
+   "notes_used": []
+  },
+  {
+   "id": "b1-q3",
+   "answer": "노트에 pickle 역직렬화 위험을 직접 다룬 노트는 없음. 다만 PyYAML 자료 노트는 yaml.load가 pickle.load만큼 강력해 임의의 파이썬 함수를 부를 수 있으므로 믿을 수 없는 입력에 쓰지 말라고 경고한다고 적는다. 이로 미루어 pickle.load도 신뢰할 수 없는 데이터에서 임의의 파이썬 함수(코드)를 실행시킬 수 있어 위험하다. 모델 파일에 특유한 설명은 노트에 없음.",
+   "notes_used": [
+    "PyYAML LibYAML 로더(PyYAML)"
+   ]
+  },
+  {
+   "id": "b1-q4",
+   "answer": "비밀값 방식은 장기 자격 증명을 GitHub에 저장하므로 관리할 자격 증명이 하나 더 생기고, 원하는 것보다 널리 접근될 수 있으며, 클라우드와 GitHub에 자격 증명을 중복해 두어야 할 수 있다. 장기 자격 증명은 누가 지울 때까지 살아 있어 유출되면 오래 악용된다. OIDC 방식은 클라우드에 OIDC 신뢰 관계(AWS에서는 IAM OIDC ID 공급자와 역할 신뢰 정책)를 만들고, 작업마다 GitHub OIDC 공급자가 발급한 JWT를 클라우드에 내면 클라우드가 신뢰 조건(aud, sub 등)을 확인한 뒤 그 작업 동안만 유효한 단기 접근 토큰(AWS에서는 IAM 역할에 대응하는 임시 보안 자격 증명)을 준다. 따라서 클라우드 비밀값을 GitHub에 보관하지 않고, 토큰이 저절로 만료되며, 클라우드 쪽 인가 도구로 더 잘게 통제할 수 있다. 작업에는 permissions: id-token: write가 필요하고, 신뢰 정책에 적어도 하나의 조건(sub 등)을 걸어야 신뢰할 수 없는 저장소가 토큰을 받지 못한다.",
+   "notes_used": [
+    "GitHub Actions OIDC 연동(GitHub)",
+    "OIDC 연동(AWS)",
+    "IAM OIDC ID 공급자",
+    "임시 자격 증명 쓰기(AWS)"
+   ]
+  },
+  {
+   "id": "b1-q5",
+   "answer": "노트에 없음 (RAG를 쓰는 법률 AI도 환각을 일으켰다는 자료와 법령 Graph RAG 자료는 있으나, RAG가 보완하는 한계와 두 종류의 메모리에 대한 설명은 노트에 없음)",
+   "notes_used": [
+    "법률 AI 환각 평가(Magesh)",
+    "법령 시점 Graph RAG(de Martim)"
+   ]
+  },
+  {
+   "id": "b1-q6",
+   "answer": "노트에 없음",
+   "notes_used": []
+  },
+  {
+   "id": "b1-q7",
+   "answer": "노트에 없음",
+   "notes_used": []
+  },
+  {
+   "id": "b1-q8",
+   "answer": "노트에 없음",
+   "notes_used": []
+  },
+  {
+   "id": "b1-q9",
+   "answer": "노트에는 MITRE ATT&CK T1557(중간자)이 공격자가 기기 사이에 끼어 통신을 자기 시스템으로 지나가게 하는 '기법'이라는 예만 있음. 전술, 기법, 하위 기법, 절차 각각의 정의는 노트에 없음.",
+   "notes_used": [
+    "중간자 피싱"
+   ]
+  },
+  {
+   "id": "b1-q10",
+   "answer": "노트에 없음",
+   "notes_used": []
+  }
+ ]
+}

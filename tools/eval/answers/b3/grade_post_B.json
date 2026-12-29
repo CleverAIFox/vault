@@ -1,0 +1,12 @@
+{"grades": [
+{"id": "b3-q1", "score": 0.5, "why": "props 불변·부모 전달, state 사용, 컴포넌트별 state는 있으나 렌더링 간 유지·setter 재렌더링 빠짐"},
+{"id": "b3-q2", "score": 0.5, "why": "use 접두와 렌더링 중 호출은 있으나 최상위 호출 규칙 빠짐"},
+{"id": "b3-q3", "score": 0, "why": "노트에 없음"},
+{"id": "b3-q4", "score": 0, "why": "fix/feat/BREAKING CHANGE와 SemVer 대응 노트에 없음"},
+{"id": "b3-q5", "score": 0.5, "why": "초기화식 있는 지역 변수는 맞으나 for 문 허용과 불가 목록 빠짐"},
+{"id": "b3-q6", "score": 0.5, "why": "스레드별 스택·프레임 생성/소멸은 맞으나 지역 변수 배열·피연산자 스택 빠짐"},
+{"id": "b3-q7", "score": 1, "why": "한 번 대입, 참조 고정·객체 상태 변경 가능, 상수 변수 정의 모두 맞음"},
+{"id": "b3-q8", "score": 0.5, "why": "스토어 상태 트리·액션 평범한 객체는 맞으나 type 필드, dispatch·리듀서 계산 빠짐"},
+{"id": "b3-q9", "score": 0, "why": "relative/absolute/fixed 차이 노트에 없음"},
+{"id": "b3-q10", "score": 0.5, "why": "일방향 해시·솔트·비용 인자는 있으나 암호화와의 대비, 솔트의 사전 계산 방지 역할 빠짐"}
+], "total": 4.0}
