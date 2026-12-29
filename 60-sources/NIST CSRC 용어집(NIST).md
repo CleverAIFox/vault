@@ -58,6 +58,7 @@ checked: 2026-12-29
 33. fault tolerance, CNSSI 4009-2022(NIST SP 1500-1r2에서 고쳐 씀)(https://csrc.nist.gov/glossary/term/fault_tolerance): 시스템의 구성 요소 하나 이상이 실패해도 시스템이 계속 돌아가는 능력이다. 같은 쪽의 다른 정의(NISTIR 8202)는 구성 요소가 실패해도 제대로 동작하게 하는 시스템의 성질이라고 적는다.
 34. fault tolerant, NIST SP 800-160 Vol. 2 Rev. 1(NIST SP 800-82r3에서)(https://csrc.nist.gov/glossary/term/fault_tolerant): 시스템에 대해, 하드웨어나 소프트웨어 결함이 있어도 맡은 기능을 계속 올바르게 실행하는 능력을 내장한 것이다.
 35. high availability, NIST SP 800-113(https://csrc.nist.gov/glossary/term/high_availability): 장치나 구성 요소가 멈춘 동안에도 가용성을 보장하는 장애 조치(failover) 기능이다. 이 정의는 SP 800-113 3.3절이 SSL VPN 제품의 흔한 기능을 나열하며 적은 것이다. 같은 절은 확장성이 여러 SSL VPN 장치에 부하를 나눠 고가용성과 함께 묶이는 일이 많다고 적는다. 일반 정의가 아니라 SSL VPN 맥락의 정의다.
+36. codec (NIST SP 800-58)(https://csrc.nist.gov/glossary/term/codec): 아날로그 음성을 디지털 데이터로 바꾸고 다시 되돌리며, 더 효율적인 전송을 위해 데이터를 압축하고 풀기도 하는 코더·디코더(coder/decoder)다. 줄임말 풀이는 Coder Decoder, Coder-Decoder(NIST SP 800-72). 같은 날 sampling_rate, bit_rate, lossy_compression, lossless_compression, compression, data_compression, sample_rate, encoding, bitrate, data_rate, transmission_rate 쪽은 404였다(2026-12-29, vault#248).
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
@@ -68,3 +69,4 @@ checked: 2026-12-29
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[비트]], [[표준 개발 기구]], [[클라우드 제공자]]
 - vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[권한]], [[공격]]
 - vault#36 5단계, 미룬 키워드에서 정의 근거로 더 쓴 개념 노트: [[소프트웨어 설치]]
+- vault#248에서 범위 주석으로 쓴 개념 노트: [[코덱]](정의는 ITU-T G.701에서 가져오고, 이 항목은 음성 통신 쪽의 뜻으로 견준다).
