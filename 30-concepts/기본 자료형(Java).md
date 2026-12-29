@@ -8,6 +8,7 @@ alt_labels: ["primitive type", "byte 자료형(Java)", "byte", "byte type", "sho
 en_label: "primitive type"
 definition: "Java 언어가 미리 정의하고 예약된 키워드로 이름을 붙인 자료형이다."
 scope_note: "§4.2는 수치 자료형(정수 계열과 부동소수점)과 boolean을 기본 자료형으로 든다. boolean은 따로 노트가 없다."
+broader_generic: ["[[자료형]]"]
 related: ["[[16진 숫자 표기(Java)]]", "[[시프트 연산자(Java)]]", "[[나머지 연산자(Java)]]"]
 derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 ---
@@ -40,6 +41,7 @@ derives_from: ["[[Java 언어 명세 SE 21(Oracle)]]"]
 - 관련: [[16진 숫자 표기(Java)]]. 자료: §3.10.1이 정수 리터럴에 접미사 L이나 l이 붙으면 long 자료형이라고 정한다. (옛 「long 자료형(Java)」에서 옮김)
 - 관련: [[시프트 연산자(Java)]]. 자료: §4.2.2가 시프트 연산자를 결과가 int나 long인 정수 연산자로 든다. (옛 「long 자료형(Java)」에서 옮김)
 - 관련: [[나머지 연산자(Java)]]. 자료: §15.17.3이 Java의 나머지 연산자는 C·C++과 달리 부동소수점 피연산자도 받는다고 적는다. (옛 「float 자료형(Java)」에서 옮김)
+- 상위(종류): [[자료형]]. 정의 견줌: 정의가 「…이름을 붙인 자료형이다」로 끝나 상위어가 자료형이다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `byte-type`, `short-type`, `int-type`, `long-type`, `char-type`, `float-type`, `double-type`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["SQLAlchemy Session", "ORM 세션"]
 en_label: "Session (SQLAlchemy ORM)"
 definition: "SQLAlchemy ORM에서 데이터베이스와의 모든 대화를 맡고, 수명 동안 읽어 오거나 연결한 모든 객체를 담아 두는 「보관 구역」이다. ORM에 매핑된 객체를 돌려주고 고치는 SELECT 등 질의를 하는 인터페이스를 준다."
+no_broader: "정의의 상위어 「보관 구역」에 해당하는 개념 노트가 없다. SQLAlchemy ORM의 부분이라는 문장은 정의에 없다."
 related: ["[[트랜잭션]]"]
 derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
 ---
@@ -22,6 +23,7 @@ derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
 
 ## 관계
 - 관련: [[트랜잭션]]. 자료: 같은 절이 세션이 연결을 얻은 뒤 「establishes a transaction on that connection」이라고 적는다.
+- 상위 없음: 정의의 상위어 「보관 구역」에 해당하는 개념 노트가 없다. SQLAlchemy ORM의 부분이라는 문장은 정의에 없다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `orm-session`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

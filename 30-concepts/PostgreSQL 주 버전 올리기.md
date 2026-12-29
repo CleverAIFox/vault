@@ -8,6 +8,7 @@ alt_labels: [PostgreSQL major version upgrade, 주 버전 업그레이드]
 en_label: PostgreSQL major version upgrade
 definition: 내부 저장 형식이 바뀔 수 있는 PostgreSQL 주 버전 사이에서 데이터를 새 버전 서버로 옮기는 일. 내보내고 다시 넣기, pg_upgrade, 논리 복제의 세 방법이 있다.
 scope_note: 부 버전 올리기(실행 파일만 바꾸면 되는 것)는 다루지 않는다.
+broader_generic: ["[[프로세스]]"]
 related: ["[[데이터베이스]]"]
 derives_from: ["[[PostgreSQL 주 버전 올리기(PostgreSQL)]]", "[[RDS PostgreSQL 주 버전 올리기와 블루·그린 배포(AWS)]]"]
 ---
@@ -48,6 +49,7 @@ derives_from: ["[[PostgreSQL 주 버전 올리기(PostgreSQL)]]", "[[RDS Postgre
 
 ## 관계
 - 관련: [[데이터베이스]]. 정의 견줌: 주 버전 올리기는 데이터베이스의 데이터를 새 버전 서버로 옮기는 일이다
+- 상위(종류): [[프로세스]]. 정의 견줌: 정의가 데이터를 새 버전 서버로 옮기는 「일」이고 세 방법(절차)으로 이루어져, 뼈대가 「~하는 일」로 정의된 노트를 모으는 프로세스의 종류다.
 
 ## 관련
 - [[PostgreSQL 주 버전 올리기(PostgreSQL)]]

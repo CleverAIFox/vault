@@ -8,6 +8,7 @@ alt_labels: ["LOB", "large object", "대형 객체", "BLOB", "binary large objec
 en_label: "large object (LOB)"
 definition: "크기가 큰 데이터를 저장하도록 설계한 SQL 자료형들로, BLOB, CLOB, NCLOB, BFILE이 여기에 든다."
 scope_note: "Oracle Database의 용어 정의다. PostgreSQL 문서는 SQL 표준이 BLOB 또는 BINARY LARGE OBJECT라는 이진 문자열 형을 정의하며 PostgreSQL의 bytea와 입력 형식이 다르다고 적는다(8.4절)."
+broader_generic: ["[[자료형]]"]
 derives_from: ["[[Oracle Database 개념 안내서 용어집(Oracle)]]", "[[Oracle Database 대형 객체 개발 안내서 용어집(Oracle)]]"]
 ---
 # LOB(데이터베이스)
@@ -28,3 +29,6 @@ derives_from: ["[[Oracle Database 개념 안내서 용어집(Oracle)]]", "[[Orac
 | --- | --- | --- | --- | --- |
 | BLOB | Binary Large Object (BLOB) | 내용이 이진 데이터로 이루어진 대형 객체 자료형으로, 보통 비정형 데이터를 담는 데 쓴다. 데이터베이스 안에 있으므로 영속 LOB에 든다. | [[Oracle Database 대형 객체 개발 안내서 용어집(Oracle)]] https://docs.oracle.com/en/database/oracle/oracle-database/19/adlob/glossary.html#GUID-06EB9C5A-C864-49F5-9098-03ED7FA0AA3A |  |
 | CLOB | Character Large Object (CLOB) | 내용이 데이터베이스 문자 집합의 문자 데이터로 이루어진 LOB 자료형이다. Oracle Text 검색 엔진으로 색인하고 검색할 수 있다. | [[Oracle Database 대형 객체 개발 안내서 용어집(Oracle)]] https://docs.oracle.com/en/database/oracle/oracle-database/19/adlob/glossary.html |  |
+
+## 관계
+- 상위(종류): [[자료형]]. 정의 견줌: 정의가 LOB를 「SQL 자료형들」이라 적어 상위어가 자료형이다.

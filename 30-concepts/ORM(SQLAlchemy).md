@@ -8,6 +8,7 @@ alt_labels: ["SQLAlchemy ORM"]
 en_label: "SQLAlchemy Object Relational Mapper"
 definition: "SQLAlchemy Core 위에 세워, 데이터베이스 스키마에 대응시킨 도메인 객체 모델로 작업하는 수단을 주는 SQLAlchemy의 구성 요소다."
 scope_note: "SQLAlchemy의 ORM만 다룬다. 같은 절은 ORM이 작업 단위(unit of work) 패턴으로 객체의 상태 변화를 INSERT, UPDATE, DELETE로 바꾼다고 적는다. 제품을 가리지 않는 일반 ORM 개념은 공식 정의를 찾지 못해 이 노트에 넣지 않는다."
+no_broader: "상위가 될 개념 노트가 없음: SQLAlchemy(정의가 「SQLAlchemy의 구성 요소」라 적음, SQLAlchemy 2.0 문서 Overview)."
 related: ["[[관계(SQLAlchemy ORM)]]"]
 derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
 ---
@@ -23,6 +24,7 @@ derives_from: ["[[SQLAlchemy 2.0 문서(SQLAlchemy)]]"]
 
 ## 관계
 - 관련: [[관계(SQLAlchemy ORM)]]. 자료: 같은 용어집의 mapped class 항목이 매핑을 SQLAlchemy ORM에서 클래스를 테이블에 대응시키는 것으로 적고, relationship 정의가 매핑된 클래스를 쓴다.
+- 상위 없음: 상위가 될 개념 노트가 없음: SQLAlchemy(정의가 「SQLAlchemy의 구성 요소」라 적음, SQLAlchemy 2.0 문서 Overview).
 
 ## 키워드 출처
 - vault#36 교안 키워드 `orm`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

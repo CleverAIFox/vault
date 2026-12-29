@@ -8,6 +8,7 @@ alt_labels: ["데브옵스"]
 en_label: "DevOps"
 definition: "새 소프트웨어 판의 지속적 전달을 자동화하면서 그 정확성과 신뢰성을 보장하려는, 조직 안의 협업적·다분야 노력."
 scope_note: "특정 도구나 직무 이름이 아니다. ML 시스템에 넓힌 것은 MLOps다."
+no_broader: "상위가 될 개념 노트가 없음: 정의의 상위어 「협업적·다분야 노력」에 해당하는 노트가 없다."
 related: ["[[CI·CD]]"]
 derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 ---
@@ -31,6 +32,7 @@ derives_from: ["[[DevOps 개념과 과제 조사(Leite)]]", "[[SWEBOK v4.0a]]"]
 ## 관계
 - 이것을 먼저 알아야 하는 것: [[MLOps]]. 자료: MLOps를 소프트웨어 공학(특히 DevOps)을 함께 쓰는 실무로 정의한다(기존 관계)
 - 관련: [[CI·CD]]. 자료: Leite는 지속적 통합을 DevOps의 전달 개념 가운데 하나로 든다. 지속적 통합은 DevOps 밖(XP, Fowler)에도 있어 부분 관계로 두지 않는다(vault#214 관계 표본 검사에서 고침)
+- 상위 없음: 상위가 될 개념 노트가 없음: 정의의 상위어 「협업적·다분야 노력」에 해당하는 노트가 없다.
 
 ## 관련
 - [[CI·CD]], [[MLOps]], [[LLMOps]], [[06 운영]]
