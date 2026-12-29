@@ -1,0 +1,207 @@
+{
+ "batch": "h1",
+ "questions": [
+  {
+   "id": "h1-q1",
+   "kind": "kind",
+   "question": "보팅 분류기(Voting Classifier)는 어떤 기법의 종류이며, 그 기법 안에서 어느 갈래(평균 방식과 부스팅 가운데)에 속하는가? 같은 갈래의 형제 기법을 하나 이상 들라.",
+   "answer": "보팅 분류기는 여러 기반 추정기의 예측을 결합하는 앙상블 방법의 한 종류이다. scikit-learn 문서는 보팅을 배깅, 모델 스태킹과 함께 평균 방식(averaging methods)의 앙상블로 분류하고, 부스팅(AdaBoost 등)과 구별한다. 형제 기법은 배깅과 스태킹이다.",
+   "must_have": [
+    "앙상블 방법의 종류",
+    "평균 방식(부스팅이 아님)",
+    "형제: 배깅 또는 스태킹"
+   ],
+   "evidence": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "quote": "Ensemble methods combine the predictions of several base estimators built with a given learning algorithm in order to improve generalizability / robustness over a single estimator."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "quote": "More generally, ensemble models can be applied to any base learner beyond trees, in averaging methods such as Bagging methods, model stacking, or Voting, or in boosting, as AdaBoost."
+    }
+   ]
+  },
+  {
+   "id": "h1-q2",
+   "kind": "kind",
+   "question": "다중 인증은 무엇의 종류이며, 그것을 이루는 인증 요소는 어떤 갈래로 나뉘는가?",
+   "answer": "다중 인증은 인증의 한 종류(방식)로, 서로 다른 인증 요소를 둘 이상 써서 인증하는 것이다. 인증 요소는 아는 것(PIN, 비밀번호), 가진 것(암호 식별 장치, 토큰), 그 사람 자체인 것(생체 정보)의 세 갈래로 나뉜다.",
+   "must_have": [
+    "인증의 종류",
+    "서로 다른 요소 둘 이상",
+    "아는 것·가진 것·그 사람 자체인 것(생체)"
+   ],
+   "evidence": [
+    {
+     "url": "https://csrc.nist.gov/glossary/term/multi_factor_authentication",
+     "quote": "Authentication using two or more different factors to achieve authentication. Factors include something you know (e.g., PIN, password); something you have (e.g., cryptographic identification device, token); or something you are (e.g., biometric)."
+    }
+   ]
+  },
+  {
+   "id": "h1-q3",
+   "kind": "kind",
+   "question": "다층 퍼셉트론(MLP)은 학습 방식으로 보면 어떤 학습의 알고리즘인가? 또 어떤 개념 아래에 놓이는가(신경망 계열인지)?",
+   "answer": "다층 퍼셉트론은 지도 학습 알고리즘의 한 종류이다. 입력 특성과 목표값으로 이루어진 데이터셋으로 훈련해 입력에서 출력으로 가는 함수를 배운다. scikit-learn은 이를 지도 학습 아래의 신경망 모델(Neural network models (supervised))로 다룬다.",
+   "must_have": [
+    "지도 학습 알고리즘",
+    "특성과 목표값으로 함수를 학습",
+    "신경망 모델의 하나"
+   ],
+   "evidence": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+     "quote": "Multi-layer Perceptron (MLP) is a supervised learning algorithm that learns a function \\(f: R^m \\rightarrow R^o\\) by training on a dataset, where \\(m\\) is the number of dimensions for input and \\(o\\) is the number of dimensions for output."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+     "quote": "1.17. Neural network models (supervised)"
+    }
+   ]
+  },
+  {
+   "id": "h1-q4",
+   "kind": "part",
+   "question": "조각 식별자(fragment identifier)는 무엇의 부분인가? 같은 전체를 이루는 다른 부분(형제)을 모두 들라.",
+   "answer": "조각 식별자는 URI의 구성 요소(부분) 가운데 하나로, \"#\" 문자로 시작해 URI 끝까지 이어진다. RFC 3986의 일반 URI 문법은 scheme, authority, path, query, fragment의 다섯 구성 요소로 이루어지므로 형제는 scheme, authority, path, query이다. 조각 식별자는 주 자원에 대한 참조로 부차 자원을 간접 식별한다.",
+   "must_have": [
+    "URI의 구성 요소(부분)",
+    "형제: scheme, authority, path, query",
+    "# 로 시작"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+     "quote": "The generic URI syntax consists of a hierarchical sequence of components referred to as the scheme, authority, path, query, and fragment."
+    },
+    {
+     "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+     "quote": "The fragment identifier component of a URI allows indirect identification of a secondary resource by reference to a primary resource and additional identifying information."
+    }
+   ]
+  },
+  {
+   "id": "h1-q5",
+   "kind": "part",
+   "question": "공통 테이블 식(CTE)은 SQL 질의의 어느 부분이며, 그 부분 안에 어떤 문이 들어갈 수 있는가?",
+   "answer": "공통 테이블 식은 WITH 절 안에 쓰는 보조 문(auxiliary statement)으로, 더 큰 질의의 부분이다. 그 질의 하나 동안만 존재하는 임시 테이블을 정의하는 것으로 볼 수 있다. WITH 절의 각 보조 문은 SELECT, INSERT, UPDATE, DELETE, MERGE 가운데 하나일 수 있다.",
+   "must_have": [
+    "WITH 절의 보조 문",
+    "더 큰 질의의 부분(그 질의 동안만 있는 임시 테이블)",
+    "SELECT·INSERT·UPDATE·DELETE·MERGE"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.postgresql.org/docs/current/queries-with.html",
+     "quote": "WITH provides a way to write auxiliary statements for use in a larger query. These statements, which are often referred to as Common Table Expressions or CTEs, can be thought of as defining temporary tables that exist just for one query. Each auxiliary statement in a WITH clause can be a SELECT, INSERT, UPDATE, DELETE, or MERGE"
+    }
+   ]
+  },
+  {
+   "id": "h1-q6",
+   "kind": "multi",
+   "question": "컨테이너 이미지 이름 docker.io/library/node:22-slim에서 레지스트리, 저장소(repository), 이미지 태그는 서로 어떤 포함 관계에 있는가?",
+   "answer": "레지스트리(예: docker.io, Docker Hub)가 저장소를 담고, 저장소(예: library/node)가 태그 붙은 이미지를 담는다. 태그(예: 22-slim)는 저장소 안의 이미지 하나를 가리키는 이름이며, 한 이미지가 태그를 여럿 가질 수 있다. 세 가지는 모두 이미지 전체 이름의 부분이다.",
+   "must_have": [
+    "레지스트리 ⊃ 저장소 ⊃ 태그 붙은 이미지",
+    "태그는 저장소 안 이미지 하나의 이름",
+    "셋이 이미지 전체 이름의 부분"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.docker.com/learn/content/what-is-a-container/",
+     "quote": "A repository is one named collection of images inside a registry, usually for one app."
+    },
+    {
+     "url": "https://docs.docker.com/learn/content/what-is-a-container/",
+     "quote": "A tag names one image inside a repository, usually a version or variant: 22, 22-slim, 1.0, latest. One image can carry several tags. A registry holds repositories, and a repository holds tagged images"
+    },
+    {
+     "url": "https://docs.docker.com/learn/content/what-is-a-container/",
+     "quote": "Put together, those parts make an image’s full name"
+    }
+   ]
+  },
+  {
+   "id": "h1-q7",
+   "kind": "instance",
+   "question": "CPython은 무엇의 사례인가? 같은 상위 개념에 속하는 다른 사례를 하나 이상 들라.",
+   "answer": "CPython은 파이썬 프로그래밍 언어의 구현체(파이썬 구현체)의 한 사례로, python.org에서 배포하는 표준(정본) 구현이다. 같은 상위 개념의 다른 사례로 Jython과 IronPython이 있다.",
+   "must_have": [
+    "파이썬 구현체의 사례",
+    "정본(표준) 구현",
+    "다른 사례: Jython 또는 IronPython"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/glossary.html",
+     "quote": "The canonical implementation of the Python programming language, as distributed on python.org. The term “CPython” is used when necessary to distinguish this implementation from others such as Jython or IronPython."
+    }
+   ]
+  },
+  {
+   "id": "h1-q8",
+   "kind": "multi",
+   "question": "Java에서 클래스 타입, 인터페이스 타입, 배열 타입의 공통 상위 개념은 무엇이며, 그 상위 개념과 나란한 형제 개념은 무엇인가?",
+   "answer": "셋의 공통 상위 개념은 참조 타입(reference type)이다. 참조 타입에는 클래스 타입, 인터페이스 타입, 타입 변수, 배열 타입의 네 종류가 있다. Java의 타입은 기본 타입(primitive type)과 참조 타입 두 종류로 나뉘므로, 참조 타입의 형제는 기본 타입이다.",
+   "must_have": [
+    "공통 상위: 참조 타입",
+    "참조 타입의 네 종류(타입 변수 포함)",
+    "형제: 기본 타입"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html",
+     "quote": "There are two kinds of types in the Java programming language: primitive types (§4.2) and reference types (§4.3)."
+    },
+    {
+     "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html",
+     "quote": "There are four kinds of reference types: class types (§8.1), interface types (§9.1), type variables (§4.4), and array types (§10.1)."
+    }
+   ]
+  },
+  {
+   "id": "h1-q9",
+   "kind": "multi",
+   "question": "파이썬의 리스트, 튜플, range 객체는 서로 어떤 관계이며, 공통 상위 개념은 무엇인가?",
+   "answer": "리스트, 튜플, range 객체는 파이썬의 기본 시퀀스 자료형 세 가지로, 시퀀스 자료형이라는 공통 상위 개념 아래의 형제이다. 이진 데이터와 텍스트 문자열을 다루는 시퀀스 자료형은 따로 있다.",
+   "must_have": [
+    "공통 상위: 시퀀스 자료형",
+    "셋은 형제(기본 시퀀스 자료형)",
+    "문자열·이진 시퀀스는 별도의 시퀀스 자료형"
+   ],
+   "evidence": [
+    {
+     "url": "https://docs.python.org/3/library/stdtypes.html",
+     "quote": "There are three basic sequence types: lists, tuples, and range objects. Additional sequence types tailored for processing of binary data and text strings are described in dedicated sections."
+    }
+   ]
+  },
+  {
+   "id": "h1-q10",
+   "kind": "multi",
+   "question": "선형 회귀와 로지스틱 회귀의 공통 상위 개념은 무엇인가? 로지스틱 회귀는 이름과 달리 회귀 모델과 분류 모델 가운데 어느 쪽의 종류인가?",
+   "answer": "둘의 공통 상위 개념은 선형 모델이다. 선형 모델은 예측이 특성들의 선형 결합(또는 그 함수)인 모델로, 대부분 회귀기이지만 중요한 분류기도 있다. 선형 회귀(최소제곱)는 선형 예측자로 목표값을 예측하는 회귀기이고, 로지스틱 회귀는 이름과 달리 회귀가 아니라 분류용 선형 모델이다.",
+   "must_have": [
+    "공통 상위: 선형 모델",
+    "선형 회귀는 회귀기",
+    "로지스틱 회귀는 분류용 선형 모델"
+   ],
+   "evidence": [
+    {
+     "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "quote": "Linear models cover a wide range of different models, most of them regressors but also some important classifiers. What they all have in common is that their predictions are a linear combination of the \\(p=n_{\\text{features}}\\) features, or a function thereof."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "quote": "LinearRegression predicts the conditional expectation \\(E(y|X)\\) by the linear predictor \\(Xw\\)."
+    },
+    {
+     "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "quote": "Despite its name, it is implemented as a linear model for classification rather than regression in terms of the scikit-learn/ML nomenclature."
+    }
+   ]
+  }
+ ]
+}
