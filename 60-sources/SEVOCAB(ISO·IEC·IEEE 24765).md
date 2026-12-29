@@ -11,7 +11,7 @@ source_kind: standard
 url: https://pascal.computer.org/
 creator: ["IEEE Computer Society", "ISO/IEC JTC 1/SC 7"]
 claim: 시스템·소프트웨어 공학 용어의 국제 표준 어휘는 ISO/IEC/IEEE 24765:2017이고, 그 정의는 SEVOCAB에서 로그인 없이 찾아볼 수 있다.
-checked: 2026-12-25
+checked: 2026-12-29
 ---
 # SEVOCAB(ISO·IEC·IEEE 24765)
 
@@ -24,6 +24,7 @@ checked: 2026-12-25
   - ISO 페이지(https://www.iso.org/standard/71952.html)는 자동 접속이 막혀(403) 직접 읽지 못했다.
 - SEVOCAB(Software and Systems Engineering Vocabulary): https://pascal.computer.org/ → https://pascal.computer.org/sev_display/index.action 로 넘어가며 열린다. 첫 화면에 IEEE Computer Society와 ISO/IEC JTC 1/SC7의 프로젝트라고 적혀 있다.
 - 확인한 방법: 2026-12-25에 위 페이지를 직접 읽음. SEVOCAB에서 "requirement"를 실제로 검색해 결과를 받음.
+- 읽은 곳: https://pascal.computer.org/sev_display/search.action 이 돌려준 SEVOCAB 전체 용어 쪽에서 아래 용어를 찾아 읽음(2026-12-29). 각 줄의 term= 주소는 기존 줄의 표기를 따른 것이다.
 
 ## 핵심
 1. 최신 발행 판은 2017년 2판이다. IEEE SA에는 개정 초안 P24765가 "Active PAR"(개정 작업 승인 상태)로 올라 있다. 새 판의 발행일은 나와 있지 않다.
@@ -112,6 +113,15 @@ checked: 2026-12-25
 84. standard, ISO/IEC/IEEE 24765h:2019(https://pascal.computer.org/sev_display/search.action?term=standard): 권위, 관습, 일반적 합의로 본보기나 예로 세운 문서다.
 85. programming language, ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=programming%20language): 컴퓨터 프로그램을 표현하는 데 쓰는 언어다.
 86. activity, ISO/IEC/IEEE 12207:2026, 3.1.3; ISO/IEC/IEEE 15288:2023, 3.3(https://pascal.computer.org/sev_display/search.action?term=activity): 한 프로세스를 이루는, 서로 밀접한 작업들의 집합이다.
+87. fault tolerance (1), ISO/IEC 25010:2023(https://pascal.computer.org/sev_display/search.action?term=fault%20tolerance): 하드웨어나 소프트웨어 결함이 있어도 제품이 의도대로 동작하는 능력이다. SEVOCAB에 high availability 항목은 없다.
+88. recovery (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=recovery): 시스템, 프로그램, 데이터베이스, 그 밖의 시스템 자원을 요구된 기능을 수행할 수 있는 상태로 되돌리는 일이다.
+89. backward recovery (2), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=backward%20recovery): 시스템, 프로그램, 데이터베이스, 그 밖의 시스템 자원을 요구된 기능을 수행할 수 있었던 앞의 상태로 되돌리는 복구의 한 종류다. 뜻 (1)은 파일을 어떤 상태 이후의 모든 변경을 거꾸로 되돌려 그 상태로 다시 만드는 것이다.
+90. forward recovery (2), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=forward%20recovery): 시스템, 프로그램, 데이터베이스, 그 밖의 시스템 자원을 앞서 있던 적이 없는 새 상태, 곧 요구된 기능을 수행할 수 있는 상태에 이르게 하는 복구의 한 종류다. 뜻 (1)은 변경을 시간 순서로 적은 기록을 써서 파일의 앞 판을 갱신해 어떤 상태로 다시 만드는 것이다.
+91. checkpoint (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=checkpoint): 프로그램 상태, 상황, 결과를 검사하거나 기록하는 컴퓨터 프로그램 안의 지점이다.
+92. restart (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=restart): 체크포인트에 기록한 상황과 결과를 써서, 실패 뒤에 컴퓨터 프로그램이 실행을 다시 이어 가게 하는 것이다.
+93. crash (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=crash): 컴퓨터 시스템이나 구성 요소의 갑작스럽고 완전한 실패다.
+94. restart point (1), ISO/IEC/IEEE 24765:2017(https://pascal.computer.org/sev_display/search.action?term=restart%20point): 장애 뒤에 실행을 다시 시작할 수 있는 컴퓨터 프로그램 안의 지점이다. 동의어: rescue point.
+95. 같은 날 orphan 검색은 orphan page(ISO/IEC/IEEE 23026:2023, 3.1.18, 다른 쪽에서 링크가 없는 웹 쪽)만 돌려주었고, in-doubt 검색은 결과가 없었다.
 
 ## 절별 요약
 | 항목 | 확인한 값 | 어디서 |
@@ -141,3 +151,4 @@ checked: 2026-12-25
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[데이터]], [[정보]], [[단언]], [[소스 코드]], [[진입점]], [[객체 합성]], [[초기화]], [[컴파일러]], [[컴파일]], [[소프트웨어 도구]], [[프로그래밍]], [[큐]], [[마스크(비트·문자 패턴)]], [[모니터링]], [[바이트(단위)]], [[유스케이스]], [[단위 테스트]], [[요구사항 분석]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[인수 기준]], [[사용자 인터페이스]], [[메타데이터]], [[실행 환경]], [[언어]], [[확률]], [[소프트웨어 공학]], [[자료구조]], [[자연어]], [[통사론]], [[순서도]], [[기술 표준]], [[사용자 경험]], [[컴퓨터 과학]], [[컴퓨터 네트워크]], [[정보 기술]], [[제품 관리]], [[페르소나]]
 - vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[프로세스]], [[방법]], [[시스템]], [[속성]], [[척도]], [[함수(수학)]], [[알고리즘]], [[자료형]], [[상태]], [[조직]], [[명령]], [[식별자]], [[데이터 형식]], [[인터페이스]], [[서비스]], [[컴퓨터 프로그램]], [[소프트웨어 모듈]], [[데이터 항목]], [[파일]], [[문서]], [[표준]], [[프로그래밍 언어]], [[활동]]
+- vault#239에서 정의 근거로 더 쓴 개념 노트: [[내결함성]], [[복구]], [[체크포인트]], [[재시작 지점]]
