@@ -33,8 +33,10 @@ checked: 2026-12-28
 9. Overview(https://pandas.pydata.org/docs/user_guide/timeseries.html#overview): 절대적인 시간 길이다. 스칼라 클래스는 Timedelta, 배열 클래스는 TimedeltaIndex이고, pandas 자료형은 timedelta64[us]이며, to_timedelta나 timedelta_range로 만든다.
 10. Overview(https://pandas.pydata.org/docs/user_guide/timeseries.html#overview): 한 시점과 그에 딸린 빈도로 정해지는 시간의 폭이다. 스칼라 클래스는 Period, 배열 클래스는 PeriodIndex이고, pandas 자료형은 period[freq]이며, Period나 period_range로 만든다.
 11. Overview(https://pandas.pydata.org/docs/user_guide/timeseries.html#overview): 달력 산술을 따르는 상대적인 시간 길이다. 스칼라 클래스는 DateOffset이고 배열 클래스와 pandas 자료형은 없으며, DateOffset으로 만든다.
+12. Essential basic functionality, dtypes(https://pandas.pydata.org/docs/user_guide/basics.html#dtypes): pandas의 Series나 DataFrame의 열 하나가 담는 값의 자료형이다. 대부분 NumPy의 dtype(float, int, bool, timedelta64[ns], datetime64[ns] 등)을 쓰고, pandas와 제3자 라이브러리가 NumPy의 형 체계를 넓힌 확장 자료형을 더한다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
 - [[Series(pandas)]], [[인덱스(pandas)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[리샘플링(pandas)]], [[함수 적용(pandas)]], [[라벨·위치 기반 선택(pandas)]], [[그룹 집계(pandas)]], [[시간 관련 개념(pandas)]]
+- vault#36 5단계, 미룬 키워드에서 정의 근거로 더 쓴 개념 노트: [[pandas 자료형]]

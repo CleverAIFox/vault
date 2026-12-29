@@ -93,7 +93,7 @@ fields:
   access: {kind: enum, values: [public, restricted]}
   basis: {kind: enum, values: [claim, definition]}
   # 자료의 품질 종류. 뜻과 쓰는 범위는 00-schema.md와 docs/guides/notes.md 「자료 고르기」
-  source_kind: {kind: enum, values: [law, standard, peer-reviewed, preprint, official-docs, originator, vendor]}
+  source_kind: {kind: enum, values: [law, standard, peer-reviewed, preprint, official-docs, originator, book, vendor]}
   creator: {kind: texts}
   part_of: {kind: links, target_types: [source]}
   url: {kind: url}
