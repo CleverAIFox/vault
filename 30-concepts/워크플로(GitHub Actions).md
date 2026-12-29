@@ -7,6 +7,7 @@ tags: []
 alt_labels: ["GitHub Actions 워크플로", "workflow"]
 en_label: "workflow"
 definition: "잡을 하나 이상 실행하는, 설정할 수 있는 자동 과정."
+broader_generic: ["[[프로세스]]"]
 related: ["[[이벤트(GitHub Actions)]]", "[[CI·CD]]"]
 derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 ---
@@ -23,6 +24,7 @@ derives_from: ["[[GitHub Actions 이해하기(GitHub)]]"]
 - 이것을 먼저 알아야 하는 것: [[시크릿(GitHub Actions)]]. 자료: 문서가 시크릿을 "variables that you create to use in GitHub Actions workflows"라고 정의한다.
 - 관련: [[CI·CD]]. 정의 견줌: 워크플로는 설정할 수 있는 자동 과정이고, CI·CD의 자동 빌드·시험을 돌리는 데 쓴다. GitHub 문서의 CI/CD 표현은 이번에 확인하지 않아 정의 견줌으로 둔다
 - 관련: [[이벤트(GitHub Actions)]]. 자료: 트리거(event)를 워크플로 실행을 일으키는 활동으로 정의한다
+- 상위(종류): [[프로세스]]. 정의 견줌: 정의가 「설정할 수 있는 자동 과정」이다.
 
 ## 키워드 출처
 - vault#36 교안 키워드 `workflow`. 뜻과 관계는 교안이 아니라 위 자료에서 가져왔다.

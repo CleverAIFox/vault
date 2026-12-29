@@ -30,7 +30,7 @@
 | --- | --- | --- | --- |
 | area | — | derives_from | — |
 | principle | — | derives_from, enforced_by | — |
-| concept | — | alt_labels, en_label, definition, scope_note, broader_generic, broader_partitive, broader_instantial, related, prerequisites, derives_from | 위계 순환 금지 |
+| concept | — | alt_labels, en_label, definition, scope_note, broader_generic, broader_partitive, broader_instantial, no_broader, related, prerequisites, derives_from | 위계 순환 금지 |
 | decision | status, derives_from | supersedes | derives_from에 주장 근거 자료가 하나 이상 |
 | incident | detected_by | project, prevented_by, derives_from | — |
 | source | dc_type, access, basis, source_kind, url, claim | creator, part_of, checked, archive | basis가 claim이면 checked 필수 |
@@ -56,11 +56,13 @@
 | broader_generic | skos:broader (BTG) | 종류 관계: 이 개념은 상위 개념의 한 종류다 |
 | broader_partitive | skos:broader (BTP) | 부분 관계: 이 개념은 상위 개념의 한 부분이다 |
 | broader_instantial | skos:broader (BTI) | 사례 관계: 이 개념은 상위 개념의 한 사례다 |
+| no_broader | — | 「상위 없음」의 까닭(글 하나). 상위 개념(broader_*)이 없을 때만 쓴다 |
 | related | skos:related | 위계가 아닌 연관 |
 | prerequisites | — | 먼저 알아야 하는 개념(학습 순서) |
 | derives_from | prov:wasDerivedFrom | 정의 근거. **선택**이다 |
 
 - **위계는 종류별로 둔다.** [[ANSI·NISO Z39.19]] 8.3절의 BTG·BTP·BTI를 따른다. 표준은 세 관계를 논리적으로 다르고 서로 배타적인 경우로 보므로 하나로 뭉치지 않는다. 같은 위계를 두는 국제표준은 [[ISO 25964-1]]이다.
+- **모든 개념 노트는 부모를 적는다.** 상위 개념(broader_*)을 적거나, 근거 있는 부모가 없으면 `no_broader`에 까닭을 적는다. 뼈대(맨 위 개념과 중간 개념)는 [00-hierarchy.md](00-hierarchy.md)에 있다([[개념 위계 뼈대와 상위 없음]]).
 - **위계는 순환하지 않는다.** 세 위계 필드를 한 그래프로 보고 검사기가 순환을 막는다(`acyclic`).
 - **대표 이름은 겹치지 않는다.** 노트 이름과 `alt_labels`가 다른 노트의 이름과 겹치면 검사기가 막는다(`unique_labels`). 대소문자·공백·하이픈·밑줄·가운뎃점은 무시하고 비교한다.
 - **정의 형식:** [[ISO 704]]의 내포 정의. "구별 특성 + 상위 개념" 한 문장으로 쓴다. 예: "평면을 칸으로 나눠 칸마다 점 개수를 색으로 나타내는 **겹침 처리 기법**." 상위 개념은 broader_generic이 가리키는 개념과 맞춘다.

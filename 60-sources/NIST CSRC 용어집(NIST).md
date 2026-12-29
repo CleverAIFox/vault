@@ -51,6 +51,8 @@ checked: 2026-12-28
 27. bit (FIPS 197)(https://csrc.nist.gov/glossary/term/bit): 0 또는 1인 이진 숫자다.
 28. standards developing organization (NISTIR 8074 Vol. 2)(https://csrc.nist.gov/glossary/term/standards_developing_organization): 참여자 사이의 합의를 이루는 여러 방법으로 표준을 개발하고 승인하는 조직이다.
 29. Cloud Provider (NIST SP 500-292, NISTIR 8006)(https://csrc.nist.gov/glossary/term/cloud_provider): 관심 있는 당사자들이 서비스를 쓸 수 있게 하는 책임을 지는 개체(개인이나 조직)다.
+30. privilege, CNSSI 4009-2022 (NIST SP 800-162에서 고쳐 씀)(https://csrc.nist.gov/glossary/term/privilege): 실체에 주어지면, 그렇지 않으면 제한되는 객체, 상태, 자원에 그 실체가 접근하거나 인가받을 수 있게 하는 권리다.
+31. attack, CNSSI 4009-2022 (NIST IR 8401에서 인용)(https://csrc.nist.gov/glossary/term/attack): 정보 시스템 자원이나 정보 자체를 수집하거나, 방해하거나, 거부하거나, 저하시키거나, 파괴하려 하는 모든 종류의 악의적 활동이다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 시범). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
@@ -59,3 +61,4 @@ checked: 2026-12-28
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[생성형 AI]], [[영향(보안)]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[의사 무작위]]
 - vault#36에서 정의 근거로 더 쓴 개념 노트: [[비트]], [[표준 개발 기구]], [[클라우드 제공자]]
+- vault#36 뼈대에서 정의 근거로 더 쓴 개념 노트: [[권한]], [[공격]]
