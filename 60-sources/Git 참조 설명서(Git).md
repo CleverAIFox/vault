@@ -21,7 +21,7 @@ checked: 2026-12-30
 - git-scm.com 최신판. 쪽마다 last updated 표시: git-reset 2.54.0, git-status 2.53.0, git-commit 2.55.0, 나머지 2.98.0
 - 읽은 곳: https://git-scm.com/docs/git-reset, git-status, git-add, git-clone, git-init, git-config, git-merge, git-commit, git-branch, gitignore, 2026-12-28
 - 읽은 곳(더함): https://git-scm.com/docs/git-gc (git-gc last updated in 2.98.0; --prune, gc.pruneExpire, gc.worktreePruneExpire, NOTES), https://git-scm.com/docs/git-prune (--expire), 2026-12-29
-- 읽은 곳(더함): https://git-scm.com/docs/git-tag (git-tag last updated in 2.55.0, 2026-06-29; 2.55.1 → 2.98.0 no changes) 의 DESCRIPTION, OPTIONS(-f, -d), DISCUSSION의 On Re-tagging, 2026-12-29
+- 읽은 곳(더함): https://git-scm.com/docs/git-tag (git-tag last updated in 2.55.0, 2026-06-29; 2.55.1 → 2.98.0 no changes) 의 DESCRIPTION, OPTIONS(-f, -d), DISCUSSION의 On Re-tagging, 2026-12-29. 2026-12-30에 DESCRIPTION을 다시 읽었다(last updated 2.55.0 그대로).
 - 읽은 곳(더함): https://git-scm.com/docs/git-tag 의 OPTIONS(--cleanup=<mode>, -m), https://git-scm.com/docs/git-commit (2.55.0)의 OPTIONS(--cleanup=<mode>), 2026-12-30
 
 ## 핵심
@@ -53,3 +53,4 @@ checked: 2026-12-30
 - 릴리스 태그를 바꾸지 않는 규칙의 근거(aind·ptah 릴리스): 내보낸 태그는 다시 붙이지 않고 새 이름을 쓴다(git-tag On Re-tagging). 실증은 [[Git 태그 변경의 대규모 실증 연구(Rapaport 외)]].
 - 경량 태그와 주석 태그의 정의 근거(git-tag DESCRIPTION).
 - 실패 기록 [[릴리스 태그 설명에서 제목 줄이 지워짐]]: git tag의 기본 정리(strip)가 # 줄을 지우는 근거(핵심 19, 20).
+- 개념 [[태그(Git)]], [[주석 태그(Git)]], [[경량 태그(Git)]]의 정의 근거(2026-12-30).
