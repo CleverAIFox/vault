@@ -11,7 +11,7 @@ source_kind: standard
 url: https://doi.org/10.6028/NIST.SP.800-88r2
 creator: [Ramaswamy Chandramouli, Eric A. Hibbard, NIST]
 claim: 암호 소거(cryptographic erase)는 암호화된 대상 데이터를 보호하는 키를 소거해 복호화된 데이터의 복구를 불가능하게 하는 제거(purge) 소거 기법이며, 평문이 저장된 적이 없고 키의 모든 사본을 소거할 수 있을 때만 쓸 수 있다.
-checked: 2026-12-29
+checked: 2026-12-30
 ---
 # 매체 소거 지침(NIST SP 800-88r2)
 
@@ -21,7 +21,7 @@ checked: 2026-12-29
 - 원제: NIST SP 800-88r2, Guidelines for Media Sanitization
 - 저자·기관: Ramaswamy Chandramouli(NIST), Eric A. Hibbard(Samsung Semiconductor), NIST
 - 판/날짜: Revision 2, 2025년 9월. SP 800-88r1(2014년 12월)을 대체한다(표지 뒤 서지 정보).
-- 읽은 곳: https://csrc.nist.gov/pubs/sp/800/88/r2/final (서지·초록), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf 1.1절, 3.1절, 3.2절, 부록 A(용어), 부록 D(변경 기록) (2026-12-29 읽음)
+- 읽은 곳: https://csrc.nist.gov/pubs/sp/800/88/r2/final (서지·초록), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf 1.1절, 3.1절, 3.2절, 부록 A(용어), 부록 D(변경 기록) (2026-12-29 읽음). 2026-12-30에 CSRC 쪽에서 Rev. 2(2025년 9월)가 최신판이고 Rev. 1(2014-12-17)을 대체함을 다시 확인하고, PDF의 3.1~3.2.3절과 부록 A를 다시 읽었다. CSRC 쪽에 2026-07-17자 「Planning Note」가 있으나 내용은 FAQ로 넘기며 읽지 않았다(확인 필요).
 - 종류: 표준(NIST 특별 간행물). 더 좋은 자료: 원자료다. 문서가 기법 세부는 IEEE 2883과 ISO/IEC 27040을 따르라고 하나 두 표준은 읽지 않았다(유료, 확인 필요).
 
 ## 핵심
@@ -36,3 +36,4 @@ checked: 2026-12-29
 
 ## 어디에 쓸까
 - 삭제·보존 기간 설계의 근거: 키를 지워 데이터를 못 읽게 하기(암호 소거)의 정의와 조건. AWS KMS의 동작은 [[KMS 키 삭제와 대기 기간(AWS KMS)]]에 따로 둔다.
+- 개념 [[암호 소거]]의 정의 근거(부록 A, 2026-12-30).
