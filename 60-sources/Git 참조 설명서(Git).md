@@ -11,7 +11,7 @@ source_kind: official-docs
 url: https://git-scm.com/docs
 creator: ["Git 프로젝트"]
 claim: "Git 명령 설명서는 git reset, status, add, clone, init, config, merge, commit, branch, tag와 gitignore의 동작과 형식을 정의한다."
-checked: 2026-12-29
+checked: 2026-12-30
 ---
 # Git 참조 설명서(Git)
 
@@ -22,6 +22,7 @@ checked: 2026-12-29
 - 읽은 곳: https://git-scm.com/docs/git-reset, git-status, git-add, git-clone, git-init, git-config, git-merge, git-commit, git-branch, gitignore, 2026-12-28
 - 읽은 곳(더함): https://git-scm.com/docs/git-gc (git-gc last updated in 2.98.0; --prune, gc.pruneExpire, gc.worktreePruneExpire, NOTES), https://git-scm.com/docs/git-prune (--expire), 2026-12-29
 - 읽은 곳(더함): https://git-scm.com/docs/git-tag (git-tag last updated in 2.55.0, 2026-06-29; 2.55.1 → 2.98.0 no changes) 의 DESCRIPTION, OPTIONS(-f, -d), DISCUSSION의 On Re-tagging, 2026-12-29
+- 읽은 곳(더함): https://git-scm.com/docs/git-tag 의 OPTIONS(--cleanup=<mode>, -m), https://git-scm.com/docs/git-commit (2.55.0)의 OPTIONS(--cleanup=<mode>), 2026-12-30
 
 ## 핵심
 1. git-reset NAME, DESCRIPTION(https://git-scm.com/docs/git-reset#_description): HEAD나 인덱스를 알려진 상태로 맞추는 Git 명령이다. 커밋을 주면 HEAD가 가리키는 커밋을 바꾸어 커밋, 병합, 리베이스, 풀 같은 작업을 되돌릴 수 있게 하고, 파일이나 디렉터리를 주면 그 파일들의 스테이징된 판을 고친다.
@@ -42,6 +43,8 @@ checked: 2026-12-29
 16. git-tag DESCRIPTION(https://git-scm.com/docs/git-tag#_description): -a, -s, -u로 만든 태그 객체를 주석(annotated) 태그라 한다. 주석 태그는 만든 날짜, 태그한 사람의 이름과 메일, 태그 메시지, 선택적인 암호 서명을 담는다. 경량 태그는 객체(보통 커밋 객체)에 붙인 이름일 뿐이다. 주석 태그는 릴리스용이고 경량 태그는 개인용이나 임시 표시용이다. 그래서 git describe 같은 일부 명령은 기본으로 경량 태그를 무시한다.
 17. git-tag OPTIONS(https://git-scm.com/docs/git-tag#_options): -f(--force)는 같은 이름의 태그가 있으면 실패하지 않고 바꾼다. -d(--delete)는 주어진 이름의 태그를 지운다. -s와 -u <key-id>는 암호 서명된 태그를 만든다.
 18. git-tag On Re-tagging(https://git-scm.com/docs/git-tag#_on_re_tagging): 잘못된 커밋에 태그를 붙였을 때, 아직 아무것도 내보내지 않았으면 -f로 다시 붙이면 된다. 이미 내보냈으면(또는 남이 저장소를 바로 읽을 수 있으면) 남들이 옛 태그를 이미 보았으므로, 같은 이름을 쓰면 두 사람이 서로 다른 「버전 X」를 갖게 된다. 그래서 다른 이름(예: X.1)을 쓰는 것을 권한다. Git은 사용자 몰래 태그를 바꾸지 않으며, git pull이 이미 받은 옛 태그를 덮어쓰지 않는다. 사람들이 태그 이름을 믿을 수 있어야 하므로 이를 큰 보안 문제로 다룬다. 같은 이름을 꼭 다시 써야 하면 공개로 알리고, 받은 사람이 git tag -d X와 git fetch origin tag X로 직접 바꾸게 해야 한다.
+19. git-tag --cleanup=<mode>(https://git-scm.com/docs/git-tag#_options): 태그 메시지를 어떻게 정리할지 정한다. verbatim, whitespace, strip 가운데 하나이고 기본은 strip이다. verbatim은 메시지를 바꾸지 않고, whitespace는 앞뒤 빈 줄만 지우며, strip은 공백과 주석을 함께 지운다. -m을 여러 번 주면 값을 문단으로 이어 붙인다.
+20. git-commit --cleanup=<mode>(https://git-scm.com/docs/git-commit#_options): strip은 앞뒤 빈 줄, 줄 끝 공백, 주석을 지우고 이어진 빈 줄을 하나로 줄인다. whitespace는 strip과 같되 #주석을 남긴다. 주석 문자 "#"는 core.commentChar로 바꾼다. default는 메시지를 편집하면 strip, 아니면 whitespace이고 commit.cleanup으로 바꾼다.
 
 ## 어디에 쓸까
 - 아래 개념 노트의 정의 근거(vault#36 2차). 교안에서는 키워드만 가져왔고, 뜻은 이 자료에서 가져왔다.
@@ -49,3 +52,4 @@ checked: 2026-12-29
 - vault#239: 개념 [[유예 기간(Git)]]의 정의 근거(고아 파일과 유예 기간).
 - 릴리스 태그를 바꾸지 않는 규칙의 근거(aind·ptah 릴리스): 내보낸 태그는 다시 붙이지 않고 새 이름을 쓴다(git-tag On Re-tagging). 실증은 [[Git 태그 변경의 대규모 실증 연구(Rapaport 외)]].
 - 경량 태그와 주석 태그의 정의 근거(git-tag DESCRIPTION).
+- 실패 기록 [[릴리스 태그 설명에서 제목 줄이 지워짐]]: git tag의 기본 정리(strip)가 # 줄을 지우는 근거(핵심 19, 20).
